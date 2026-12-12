@@ -9,6 +9,8 @@
 > 这是**壳子**：单进程 + 本地 JSON 文件持久化，够跑活动；正式上线前请按文末 TODO 加固。
 > MC 服务器侧的插件以后再做，本服务只约定接口。
 
+> 🔌 玩法服是 **LeviLamina + LSE** 插件时，请先看 [LSE-ADAPTER.md](LSE-ADAPTER.md)（队列上报 + 幂等 + XUID 适配）。
+
 ## 快速开始
 
 ```bash
@@ -42,7 +44,7 @@ curl http://127.0.0.1:8787/api/leaderboard
 单个：
 
 ```json
-{ "player": "Tongzi_Jun", "board": "parkour", "delta": 5, "reason": "跑酷第1名" }
+{ "player": "Tongzi_Jun", "board": "parkour", "delta": 5, "reason": "跑酷第1名", "eventId": "evt-20270205-0001", "xuid": "2535000000001" }
 ```
 
 批量（数组，最多 200 条）：
@@ -57,6 +59,8 @@ curl http://127.0.0.1:8787/api/leaderboard
 - `board`：只能是 `parkour` / `werewolf` / `minigame`
 - `delta`：整数，可为负（用于纠错），累加结果不会小于 0
 - `player`：1~32 字符，允许中英文、数字、`_ . - *`
+- `eventId`（推荐）：唯一事件 ID，7 天内同一个 ID 只记一次 → **插件重试/队列重投不会重复加分**
+- `xuid`（可选）：基岩版玩家 XUID，会随玩家记录保存，便于多服身份对齐
 
 返回：
 
@@ -64,7 +68,7 @@ curl http://127.0.0.1:8787/api/leaderboard
 {
   "ok": true,
   "count": 1,
-  "results": [{ "player": "Tongzi_Jun", "board": "parkour", "before": 0, "after": 5, "total": 5 }]
+  "results": [{ "player": "Tongzi_Jun", "board": "parkour", "before": 0, "after": 5, "total": 5, "duplicate": false }]
 }
 ```
 
@@ -87,7 +91,7 @@ curl http://127.0.0.1:8787/api/leaderboard
 ### `GET /api/players/:name` — 单个玩家
 
 ```json
-{ "name": "Tongzi_Jun", "scores": { "parkour": 5, "werewolf": 0, "minigame": 0 }, "total": 5 }
+{ "name": "Tongzi_Jun", "scores": { "parkour": 5, "werewolf": 0, "minigame": 0 }, "total": 5, "xuid": "2535000000001" }
 ```
 
 ### `GET /health` — 健康检查

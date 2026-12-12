@@ -33,10 +33,13 @@ const RATE_LIMIT_PER_MIN = Number(process.env.RATE_LIMIT_PER_MIN || 120)
 /** 允许上报的榜单 */
 const BOARDS = ['parkour', 'werewolf', 'minigame']
 
-/** 内存态：{ updatedAt, players: { [name]: { parkour, werewolf, minigame } } } */
-let store = { updatedAt: null, players: {} }
+/** 内存态：{ updatedAt, players: { [name]: { parkour, werewolf, minigame, xuid? } }, seen: { [eventId]: ts } } */
+let store = { updatedAt: null, players: {}, seen: {} }
 let writeQueue = Promise.resolve()
 const rateBuckets = new Map()
+
+/** 幂等去重窗口：同一个 eventId 在 7 天内只记一次 */
+const IDEMPOTENCY_TTL_MS = 7 * 24 * 60 * 60 * 1000
 
 /* ------------------------------- 存储 ------------------------------- */
 
@@ -45,12 +48,25 @@ function loadStore() {
     const raw = fs.readFileSync(DATA_FILE, 'utf8')
     const parsed = JSON.parse(raw)
     if (parsed && typeof parsed === 'object' && parsed.players && typeof parsed.players === 'object') {
-      store = { updatedAt: parsed.updatedAt || null, players: parsed.players }
+      store = {
+        updatedAt: parsed.updatedAt || null,
+        players: parsed.players,
+        seen: parsed.seen && typeof parsed.seen === 'object' ? parsed.seen : {}
+      }
+      pruneSeen()
     }
   } catch (err) {
     if (err.code !== 'ENOENT') {
       console.warn(`[rank] 读取数据文件失败，将以空数据启动：${err.message}`)
     }
+  }
+}
+
+/** 清理过期的幂等记录 */
+function pruneSeen() {
+  const now = Date.now()
+  for (const [key, ts] of Object.entries(store.seen)) {
+    if (!ts || now - ts > IDEMPOTENCY_TTL_MS) delete store.seen[key]
   }
 }
 
@@ -181,19 +197,32 @@ function normalizePoint(input) {
   const delta = Number(input.delta)
   if (!Number.isFinite(delta) || !Number.isInteger(delta)) throw new Error('delta 需为整数')
   if (Math.abs(delta) > 1_000_000) throw new Error('delta 超出允许范围')
-  return { name, board, delta, reason: String(input.reason || '').slice(0, 120) }
+  const eventId = input.eventId ? String(input.eventId).slice(0, 64) : ''
+  const xuid = input.xuid ? String(input.xuid).slice(0, 32) : ''
+  return { name, board, delta, reason: String(input.reason || '').slice(0, 120), eventId, xuid }
 }
 
-function applyPoint({ name, board, delta, reason }) {
+function applyPoint({ name, board, delta, reason, eventId, xuid }) {
+  // 幂等：插件重试 / 队列重投同一事件时只记一次
+  if (eventId && store.seen[eventId]) {
+    console.log(`[rank] 跳过重复事件 ${eventId}`)
+    return { player: name, board, duplicate: true }
+  }
+
   const player = store.players[name] || { parkour: 0, werewolf: 0, minigame: 0 }
   const before = Number(player[board]) || 0
   const after = Math.max(0, before + delta)
   player[board] = after
+  if (xuid) player.xuid = xuid // 记录 XUID，便于多服身份对齐
   store.players[name] = player
   store.updatedAt = new Date().toISOString()
+  if (eventId) store.seen[eventId] = Date.now()
   // TODO: 正式环境把这条写进审计日志（谁在什么时候加了多少分）
-  console.log(`[rank] +${delta} ${board} -> ${name} (${before} => ${after})${reason ? ` | ${reason}` : ''}`)
-  return { player: name, board, before, after, total: totalOf(player) }
+  console.log(
+    `[rank] +${delta} ${board} -> ${name} (${before} => ${after})` +
+      `${xuid ? ` | xuid=${xuid}` : ''}${reason ? ` | ${reason}` : ''}`
+  )
+  return { player: name, board, before, after, total: totalOf(player), duplicate: false }
 }
 
 /* ------------------------------- 路由 ------------------------------- */
@@ -233,7 +262,8 @@ async function handle(req, res) {
     json(res, 200, {
       name,
       scores: { parkour: scores.parkour || 0, werewolf: scores.werewolf || 0, minigame: scores.minigame || 0 },
-      total: totalOf(scores)
+      total: totalOf(scores),
+      ...(scores.xuid ? { xuid: scores.xuid } : {})
     })
     return
   }
@@ -263,6 +293,7 @@ async function handle(req, res) {
       const list = Array.isArray(body) ? body : [body]
       if (list.length === 0 || list.length > 200) throw new Error('单次上报条数需在 1~200 之间')
       const results = list.map((item) => applyPoint(normalizePoint(item)))
+      pruneSeen()
       await persist()
       json(res, 200, { ok: true, count: results.length, results })
     } catch (err) {
