@@ -75,6 +75,8 @@ rank: {
 
 积分服务（接收各服上报、输出排行榜 JSON）的壳子在 `rank-service/` 目录，使用方式见 [rank-service/README.md](rank-service/README.md)。
 
+> 活动积分只用于本次活动排名与奖励评定，**不是服务器货币**，不可交易或兑换。
+
 ### 数据格式
 
 接口 / 文件需返回如下 JSON（`overall` 用于总榜，其余三个用于分榜；分数按名次排序由后端排好）：

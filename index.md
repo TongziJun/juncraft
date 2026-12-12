@@ -46,7 +46,7 @@ features:
 
   - icon: 🏅
     title: 活动积分榜
-    details: 跑酷 / 狼人杀 / 小游戏积分全服互通<br>总榜与分榜实时更新
+    details: 跑酷 / 狼人杀 / 小游戏积分互通<br>活动专属排名，非服务器货币
     link: /rank
     linkText: 查看排行榜
 
