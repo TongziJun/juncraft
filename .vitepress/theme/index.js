@@ -4,6 +4,7 @@ import DefaultTheme from 'vitepress/theme'
 import './style.css'
 import NewYearBanner from './components/NewYearBanner.vue'
 import Countdown from './components/Countdown.vue'
+import RankBoard from './components/RankBoard.vue'
 
 /** @type {import('vitepress').Theme} */
 export default {
@@ -17,5 +18,7 @@ export default {
   enhanceApp({ app }) {
     // 在 md 里直接使用 <Countdown target="..." date-text="..." />
     app.component('Countdown', Countdown)
+    // 在 md 里直接使用 <RankBoard />
+    app.component('RankBoard', RankBoard)
   }
 }

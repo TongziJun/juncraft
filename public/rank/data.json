@@ -1,0 +1,10 @@
+{
+  "updatedAt": null,
+  "note": "榜单数据尚未接入。接入方式见仓库 README 的「活动积分排行榜接入」一节。",
+  "boards": {
+    "overall": [],
+    "parkour": [],
+    "werewolf": [],
+    "minigame": []
+  }
+}

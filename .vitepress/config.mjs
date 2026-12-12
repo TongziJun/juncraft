@@ -32,9 +32,9 @@ export default defineConfig({
       { text: '首页', link: '/' },
       { text: '庆典活动', link: '/event' },
       { text: '服务器信息', link: '/join' },
+      { text: '排行榜', link: '/rank' },
       { text: '游戏规则', link: '/tos' },
       { text: '社区公告', link: '/notice' },
-      { text: '链接公示', link: '/lj' },
       {
         text: '玩家举报',
         link: 'https://docs.qq.com/form/page/DR1FOUE5FUmRUY0Ju'
@@ -50,6 +50,7 @@ export default defineConfig({
         items: [
           { text: '庆典活动', link: '/event' },
           { text: '服务器信息', link: '/join' },
+          { text: '活动积分榜', link: '/rank' },
           { text: '管理条例', link: '/tos' },
           { text: '管理规范', link: '/optos' }
         ]
@@ -120,6 +121,12 @@ export default defineConfig({
     footer: {
       message: 'JUNCRAFT 2027 新年庆典 · 限时特别活动服务器',
       copyright: 'Copyright © 2023-2027 JUNCRAFT 管理组'
+    },
+
+    // 活动积分榜数据源：默认读静态 JSON；接入游戏服实时接口时改这里
+    rank: {
+      dataUrl: '/rank/data.json',
+      refreshMs: 60000
     },
 
     socialLinks: [

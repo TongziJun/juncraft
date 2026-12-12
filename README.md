@@ -18,14 +18,17 @@
 │       ├── style.css              # 新年主题：中国红 + 鎏金配色与节日元素
 │       └── components/
 │           ├── NewYearBanner.vue  # 全站顶部庆典横幅
-│           └── Countdown.vue      # 庆典倒计时组件
+│           ├── Countdown.vue      # 庆典倒计时组件
+│           └── RankBoard.vue      # 活动积分榜（总榜 / 分榜 + 自动刷新）
 ├── public/                        # 静态资源（原样拷贝到站点根目录）
 │   ├── images/                    # 站点图片（本地化，不依赖外部图床）
+│   ├── rank/data.json             # 积分榜数据（默认静态快照，可换成外部接口）
 │   ├── die.html                   # 旧「停服公告」地址 → /event 的重定向
 │   ├── CNAME                      # 自定义域名
 │   └── .nojekyll                  # 关闭 Jekyll 处理
 ├── index.md                       # 首页（庆典主题）
 ├── event.md                       # ⭐ 庆典活动页：流程 / 规则 / 奖励
+├── rank.md                        # 活动积分榜页面（总榜 / 跑酷 / 狼人杀 / 小游戏）
 ├── join.md                        # 服务器连接指南（juncraft.xyz:42001）
 ├── notice.md, tos.md, optos.md    # 公告与规范
 ├── lj.md, team.md, picture.md     # 链接公示 / 管理团队 / 往昔影像
@@ -55,6 +58,55 @@
 **改服务器地址/端口**：`join.md` 与首页 `index.md`（特性卡「服务器信息」、tagline），以及 `.vitepress/theme/components/NewYearBanner.vue`、`.vitepress/config.mjs` 的 `description`。
 
 **新增页面**：新建 `xxx.md`，再到 `config.mjs` 的 `nav` / `sidebar` 里加一项即可。
+
+## 活动积分排行榜接入
+
+榜单页面 `/rank` 由 `RankBoard.vue` 渲染，数据源可配置（`config.mjs` → `themeConfig.rank`）：
+
+```js
+rank: {
+  dataUrl: '/rank/data.json', // 默认读仓库里的静态快照；可改成游戏服 HTTP 接口
+  refreshMs: 60000            // 页面自动刷新间隔（毫秒）
+}
+```
+
+### 数据格式
+
+接口 / 文件需返回如下 JSON（`overall` 用于总榜，其余三个用于分榜；分数按名次排序由后端排好）：
+
+```json
+{
+  "updatedAt": "2027-02-05T21:30:00+08:00",
+  "boards": {
+    "overall":  [{ "name": "玩家A", "parkour": 12, "werewolf": 8, "minigame": 6, "total": 26 }],
+    "parkour":  [{ "name": "玩家A", "score": 12 }],
+    "werewolf": [{ "name": "玩家B", "score": 8 }],
+    "minigame": [{ "name": "玩家C", "score": 6 }]
+  }
+}
+```
+
+### 两种接入方式
+
+| 方式 | 做法 | 实时性 | 需要什么 |
+|:---|:---|:---|:---|
+| **A. 静态快照**（默认） | 定时把最新数据写入 `public/rank/data.json` 并提交，CI 自动发布 | 延迟 = 一次构建+发布（约 1~2 分钟） | 无额外服务 |
+| **B. 外部实时接口** | 把 `dataUrl` 改成 `https://<你的服务器>/api/leaderboard` | 页面每 60 秒拉取一次 | 接口允许跨域（CORS） |
+
+### 服务器侧建议流程（方案 B）
+
+1. 各玩法服（跑酷 / 狼人杀 / 小游戏）的 LeviLamina 插件在玩家按规则获得积分时，`POST` 到积分服务：
+   ```bash
+   curl -X POST https://<积分服务>/api/points \
+     -H "Content-Type: application/json" \
+     -H "Authorization: Bearer <SERVICE_TOKEN>" \
+     -d '{"player":"玩家A","board":"parkour","delta":5,"reason":"跑酷第1名"}'
+   ```
+2. 积分服务负责鉴权、去重、累计，并持久化（SQLite / MySQL 均可）；
+3. 对外提供 `GET /api/leaderboard`，返回上面的 JSON 结构，并设置 `Access-Control-Allow-Origin`；
+4. 页面把 `dataUrl` 指向该接口即可实时展示。
+
+> 如果三服积分能直接做成「全服互通统一积分库」，则第 1 步可以省掉，直接由积分库导出排行榜 JSON 给页面读取。
 
 ## 如何改内容并发布
 

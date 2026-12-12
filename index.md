@@ -44,6 +44,12 @@ features:
     link: /event
     linkText: 活动规则
 
+  - icon: 🏅
+    title: 活动积分榜
+    details: 跑酷 / 狼人杀 / 小游戏积分全服互通<br>总榜与分榜实时更新
+    link: /rank
+    linkText: 查看排行榜
+
   - icon: 📜
     title: 加入须知
     details: 加入本服默认同意《管理条例》<br>本活动无任何氪金充值内容<br>遇到问题可在官方群 @ 在线管理
