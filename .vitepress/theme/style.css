@@ -1,8 +1,8 @@
 /**
- * JUNCRAFT 官方站点样式
+ * JUNCRAFT 2027 新年庆典 · 主题样式
  *
- * 品牌色：主色 #5B8CFF → #A864FF 渐变
- * 以 VitePress 官方的 CSS 变量体系覆盖，浅色/深色两套都做了适配。
+ * 主色：中国红（#E53935 / #C62828） + 鎏金（#FFB300 / #FFD54F）
+ * 基于 VitePress 官方 CSS 变量覆盖，浅色 / 深色两套均适配。
  * 变量含义参见：
  * https://github.com/vuejs/vitepress/blob/main/src/client/theme-default/styles/vars.css
  */
@@ -12,11 +12,17 @@
  * -------------------------------------------------------------------------- */
 
 :root {
+  /* 节日辅助色 */
+  --jf-red: #e53935;
+  --jf-red-deep: #b71c1c;
+  --jf-gold: #ffb300;
+  --jf-gold-light: #ffe082;
+
   /* 品牌色（浅色模式）——XXX-1 需在 soft 背景上满足对比度 */
-  --vp-c-brand-1: #3F6BE0;
-  --vp-c-brand-2: #5B8CFF;
-  --vp-c-brand-3: #5B8CFF;
-  --vp-c-brand-soft: rgba(91, 140, 255, 0.14);
+  --vp-c-brand-1: #c62828;
+  --vp-c-brand-2: #e53935;
+  --vp-c-brand-3: #d32f2f;
+  --vp-c-brand-soft: rgba(211, 47, 47, 0.12);
 
   /* 兼容 VitePress 的次级品牌色变量 */
   --vp-c-brand: var(--vp-c-brand-3);
@@ -32,10 +38,15 @@
 }
 
 .dark {
-  --vp-c-brand-1: #93B0FF;
-  --vp-c-brand-2: #7C9CFF;
-  --vp-c-brand-3: #6E90FF;
-  --vp-c-brand-soft: rgba(124, 156, 255, 0.18);
+  --jf-red: #ff6f60;
+  --jf-red-deep: #ff8a80;
+  --jf-gold: #ffc94d;
+  --jf-gold-light: #ffe082;
+
+  --vp-c-brand-1: #ff8a80;
+  --vp-c-brand-2: #ff6f60;
+  --vp-c-brand-3: #e53935;
+  --vp-c-brand-soft: rgba(255, 111, 96, 0.16);
 
   --vp-c-tip-1: var(--vp-c-brand-1);
   --vp-c-tip-2: var(--vp-c-brand-2);
@@ -67,14 +78,15 @@
   --vp-home-hero-name-color: transparent;
   --vp-home-hero-name-background: -webkit-linear-gradient(
     120deg,
-    #5b8cff 30%,
-    #a864ff
+    #e53935 20%,
+    #ff8f00 55%,
+    #ffb300 85%
   );
 
   --vp-home-hero-image-background-image: linear-gradient(
     -45deg,
-    #5b8cff 50%,
-    #a864ff 50%
+    #e53935 50%,
+    #ffb300 50%
   );
   --vp-home-hero-image-filter: blur(44px);
 }
@@ -89,6 +101,61 @@
   :root {
     --vp-home-hero-image-filter: blur(68px);
   }
+}
+
+/* 首页：暖色节日光晕 + 极淡的星点 */
+.VPHome {
+  position: relative;
+}
+
+.VPHome::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  width: 100%;
+  height: 640px;
+  background:
+    radial-gradient(680px 320px at 12% -6%, rgba(255, 179, 0, 0.16), transparent 70%),
+    radial-gradient(560px 280px at 88% -2%, rgba(229, 57, 53, 0.14), transparent 72%),
+    radial-gradient(2px 2px at 18% 22%, rgba(255, 179, 0, 0.9), transparent 100%),
+    radial-gradient(2px 2px at 72% 12%, rgba(255, 179, 0, 0.75), transparent 100%),
+    radial-gradient(2px 2px at 44% 34%, rgba(229, 57, 53, 0.65), transparent 100%),
+    radial-gradient(2px 2px at 86% 30%, rgba(255, 179, 0, 0.7), transparent 100%);
+  background-repeat: no-repeat;
+  pointer-events: none;
+  content: "";
+}
+
+.dark .VPHome::before {
+  background:
+    radial-gradient(680px 320px at 12% -6%, rgba(255, 179, 0, 0.12), transparent 70%),
+    radial-gradient(560px 280px at 88% -2%, rgba(255, 111, 96, 0.14), transparent 72%),
+    radial-gradient(2px 2px at 18% 22%, rgba(255, 201, 77, 0.9), transparent 100%),
+    radial-gradient(2px 2px at 72% 12%, rgba(255, 201, 77, 0.75), transparent 100%),
+    radial-gradient(2px 2px at 44% 34%, rgba(255, 111, 96, 0.7), transparent 100%),
+    radial-gradient(2px 2px at 86% 30%, rgba(255, 201, 77, 0.7), transparent 100%);
+  background-repeat: no-repeat;
+}
+
+.VPHome > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* 首页特性卡片：悬停时红金描边 */
+.VPFeature {
+  border: 1px solid transparent !important;
+  transition:
+    border-color 0.25s,
+    box-shadow 0.25s,
+    transform 0.25s;
+}
+
+.VPFeature:hover {
+  border-color: var(--vp-c-brand-2) !important;
+  box-shadow: 0 10px 24px -12px rgba(198, 40, 40, 0.45);
+  transform: translateY(-2px);
 }
 
 /**
@@ -111,10 +178,191 @@
 }
 
 /**
- * 自定义细节
+ * 节日元素
  * -------------------------------------------------------------------------- */
 
-/* 引用块（公告、说明）的左边线统一用品牌色 */
+/* 顶部庆典横幅（只在首页显示，紧贴固定导航栏下方） */
+.ny-banner {
+  margin-top: var(--vp-nav-height);
+  background: linear-gradient(
+    100deg,
+    #b71c1c 0%,
+    #d32f2f 38%,
+    #e53935 60%,
+    #c62828 100%
+  );
+  color: #fff;
+}
+
+.ny-banner__inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  align-items: center;
+  justify-content: center;
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 8px 24px;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  transition: opacity 0.25s;
+}
+
+.ny-banner__inner:hover {
+  color: #fff;
+  opacity: 0.85;
+}
+
+.ny-banner__gold {
+  color: var(--jf-gold-light);
+  font-weight: 600;
+}
+
+.ny-banner__cta {
+  padding: 1px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 999px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* 正文里的节日分隔条（在 md 里用 <div class="ny-divider">） */
+.ny-divider {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  margin: 28px 0;
+  color: var(--vp-c-brand-1);
+  font-size: 14px;
+  letter-spacing: 0.18em;
+  user-select: none;
+}
+
+.ny-divider::before,
+.ny-divider::after {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--vp-c-brand-soft),
+    var(--vp-c-brand-2)
+  );
+  content: "";
+}
+
+.ny-divider::after {
+  background: linear-gradient(
+    to left,
+    transparent,
+    var(--vp-c-brand-soft),
+    var(--vp-c-brand-2)
+  );
+}
+
+/* 庆典页顶部大卡片 */
+.ny-hero-card {
+  margin: 8px 0 28px;
+  padding: 40px 28px;
+  border-radius: 18px;
+  background:
+    radial-gradient(420px 220px at 15% 0%, rgba(255, 211, 79, 0.28), transparent 70%),
+    linear-gradient(135deg, #b71c1c 0%, #d32f2f 45%, #e53935 100%);
+  box-shadow: 0 18px 40px -22px rgba(183, 28, 28, 0.75);
+  color: #fff;
+  text-align: center;
+}
+
+.ny-hero-card__year {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--jf-gold-light);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.42em;
+}
+
+.ny-hero-card__title {
+  display: block;
+  margin: 0;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+}
+
+.ny-hero-card__sub {
+  display: block;
+  margin-top: 12px;
+  font-size: 14px;
+  opacity: 0.92;
+}
+
+@media (max-width: 640px) {
+  .ny-hero-card {
+    padding: 30px 18px;
+  }
+
+  .ny-hero-card__title {
+    font-size: 26px;
+  }
+}
+
+/* 倒计时 */
+.ny-countdown {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  margin: 18px 0 6px;
+}
+
+.ny-countdown__cell {
+  min-width: 82px;
+  padding: 12px 10px;
+  border: 1px solid var(--vp-c-brand-soft);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  text-align: center;
+}
+
+.ny-countdown__num {
+  display: block;
+  color: var(--vp-c-brand-1);
+  font-size: 28px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.ny-countdown__label {
+  display: block;
+  margin-top: 4px;
+  color: var(--vp-c-text-2);
+  font-size: 12px;
+}
+
+.ny-countdown__tip {
+  width: 100%;
+  color: var(--vp-c-text-3);
+  font-size: 12px;
+  text-align: center;
+}
+
+/* 正文细节：标题分隔线用品牌浅色，表格表头带节日底色 */
+.vp-doc h2 {
+  border-top-color: var(--vp-c-brand-soft);
+}
+
+.vp-doc tr:nth-child(2n) {
+  background-color: var(--vp-c-bg-soft);
+}
+
 .vp-doc blockquote {
   border-left: 3px solid var(--vp-c-brand-2);
   padding-left: 1rem;

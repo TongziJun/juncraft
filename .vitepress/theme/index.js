@@ -2,16 +2,20 @@
 import { h } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import './style.css'
+import NewYearBanner from './components/NewYearBanner.vue'
+import Countdown from './components/Countdown.vue'
 
 /** @type {import('vitepress').Theme} */
 export default {
   extends: DefaultTheme,
   Layout: () => {
     return h(DefaultTheme.Layout, null, {
-      // https://vitepress.dev/guide/extending-default-theme#layout-slots
+      // 全站顶部庆典横幅
+      'layout-top': () => h(NewYearBanner)
     })
   },
-  enhanceApp({ app, router, siteData }) {
-    // ...
+  enhanceApp({ app }) {
+    // 在 md 里直接使用 <Countdown target="..." date-text="..." />
+    app.component('Countdown', Countdown)
   }
 }

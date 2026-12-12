@@ -3,13 +3,13 @@ import { defineConfig } from 'vitepress'
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   lang: 'zh-CN',
-  title: 'JUNCRAFT官方网站',
+  title: 'JUNCRAFT · 2027 新年庆典',
   description:
-    '欢迎来到JUNCRAFT，在这里你可以查阅服务器条例、管理规范、社区公告与服务留下的各类记录，希望能对你有所帮助！',
+    'JUNCRAFT 2027 新年庆典 · 基岩版特别活动服务器。地址 juncraft.xyz，端口 42001，欢迎回家过年！',
 
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
-    ['meta', { name: 'theme-color', content: '#5B8CFF' }],
+    ['meta', { name: 'theme-color', content: '#C62828' }],
     ['meta', { name: 'author', content: 'JUNCRAFT 管理组' }]
   ],
 
@@ -30,9 +30,9 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
-      { text: '停服公告', link: '/die' },
+      { text: '庆典活动', link: '/event' },
+      { text: '服务器信息', link: '/join' },
       { text: '游戏规则', link: '/tos' },
-      { text: '管理规范', link: '/optos' },
       { text: '社区公告', link: '/notice' },
       { text: '链接公示', link: '/lj' },
       {
@@ -46,26 +46,32 @@ export default defineConfig({
         items: [{ text: '首页', link: '/' }]
       },
       {
+        text: '2027 新年庆典',
+        items: [
+          { text: '庆典活动', link: '/event' },
+          { text: '服务器信息', link: '/join' },
+          { text: '管理条例', link: '/tos' },
+          { text: '管理规范', link: '/optos' }
+        ]
+      },
+      {
         text: '信息公示',
         items: [
-          { text: '停服公告', link: '/die' },
           { text: '社区公告', link: '/notice' },
-          { text: '管理条例', link: '/tos' },
-          { text: '管理规范', link: '/optos' },
           { text: '链接公示', link: '/lj' }
         ]
       },
       {
         text: '附加内容',
         items: [
-          { text: '服务器信息（已停运）', link: '/join' },
           {
             text: '玩家举报',
             link: 'https://docs.qq.com/form/page/DR1FOUE5FUmRUY0Ju'
           },
           { text: '赞助列表', link: '/zanzhu' },
           { text: '管理团队', link: '/team' },
-          { text: '往昔影像', link: '/picture' }
+          { text: '往昔影像', link: '/picture' },
+          { text: '田园筑梦', link: '/builder' }
         ]
       }
     ],
@@ -106,14 +112,14 @@ export default defineConfig({
 
     notFound: {
       title: '页面不存在',
-      quote: '这里曾经有一座建筑，如今只剩空气方块。',
+      quote: '主城还在原地，先回去看看烟花吧。',
       linkLabel: '不小心迷路了？',
-      linkText: '回到首页'
+      linkText: '回到主城'
     },
 
     footer: {
-      message: '本站为 JUNCRAFT 纪念站点 · 服务器已于 2026 年 4 月 13 日停运',
-      copyright: 'Copyright © 2023-2026 JUNCRAFT 管理组'
+      message: 'JUNCRAFT 2027 新年庆典 · 限时特别活动服务器',
+      copyright: 'Copyright © 2023-2027 JUNCRAFT 管理组'
     },
 
     socialLinks: [

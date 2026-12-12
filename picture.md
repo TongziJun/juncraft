@@ -5,8 +5,21 @@ pageClass: page-picture
 # 🎉 庆典活动合照展示
 
 <div class="intro-text">
-  时光流转，欢聚依旧。以下两张珍贵的合照，定格了JUNCRAFT团队在2025年和2026年除夕夜的温馨与欢乐。让我们一起重温那些美好时刻。
+  时光流转，欢聚依旧。这里收录了 JUNCRAFT 从 2022 年初代主城合影，到 2025、2026 除夕夜的珍贵合照。让我们一起重温那些美好时刻。
 </div>
+
+## 🌄 2022 · 初代主城合影
+
+<div class="image-container">
+  <figure>
+    <img src="/images/gallery/2022-group.jpg" alt="JUNCRAFT 2022 年初代主城合影" loading="lazy">
+    <figcaption>✨ 2022年 · 出发的地方 ✨</figcaption>
+  </figure>
+</div>
+
+> **出发的地方**：那时候的主城还不大，人也不算多，但我们的故事就是从这里开始的。
+
+---
 
 ## 🎆 2025 除夕庆典
 
@@ -36,12 +49,12 @@ pageClass: page-picture
 /* 针对此页面的自定义样式，提升视觉效果 */
 .page-picture .intro-text {
   font-size: 1.1em;
-  color: #4a5568;
-  background: #f7fafc;
+  color: #5d4037;
+  background: #fff8e1;
   padding: 1rem 1.5rem;
   border-radius: 12px;
   margin: 1rem 0 2rem 0;
-  border-left: 4px solid #9f7aea;
+  border-left: 4px solid #e53935;
   line-height: 1.6;
 }
 
@@ -88,9 +101,9 @@ pageClass: page-picture
   font-style: italic;
   margin: 1rem 0 2rem 0;
   padding: 0.5rem 1.5rem;
-  background: #f0eefb;
+  background: #fff3e0;
   border-radius: 30px;
-  color: #553c9a;
+  color: #b71c1c;
   border: none;
   text-align: center;
 }

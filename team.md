@@ -69,7 +69,7 @@ const coreMembers = [
 <VPTeamPage>
   <VPTeamPageTitle>
     <template #title>
-      <span style="font-size: 36px; background: linear-gradient(120deg, #5B8CFF, #A864FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+      <span style="font-size: 36px; background: linear-gradient(120deg, #E53935, #FFB300); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
         管理团队
       </span>
     </template>
@@ -121,7 +121,7 @@ const coreMembers = [
 
 .VPTeamMembers .member:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 25px rgba(91, 140, 255, 0.15);
+  box-shadow: 0 12px 25px rgba(229, 57, 53, 0.18);
 }
 
 /* 团队介绍区块样式 */

@@ -2,16 +2,19 @@
 # https://vitepress.dev/reference/default-theme-home-page
 layout: home
 
-# 品牌色已统一定义在 .vitepress/theme/style.css（--vp-c-brand-* 与 hero 渐变）
+# 品牌色与节日配色统一定义在 .vitepress/theme/style.css
 
 hero:
   name: "JUNCRAFT"
-  text: "一个寿终正寝的Minecraft游戏社区"
-  tagline: "官群：837940467"
+  text: "2027 新年庆典"
+  tagline: "🎆 限时特别活动服务器 · juncraft.xyz : 42001"
   actions:
     - theme: brand
-      text: ☠️ 停服公告
-      link: /die
+      text: 🎊 庆典详情
+      link: /event
+    - theme: alt
+      text: 🎮 连接服务器
+      link: /join
     - theme: alt
       text: 📢 社区公告
       link: /notice
@@ -19,45 +22,59 @@ hero:
       text: 💬 官方群聊
       link: https://qun.qq.com/universal-share/share?ac=1&authKey=3ID4PgpDdKq1Q%2F55ls1NeJqU1IAnFPSXBd%2BsQZdSJBM2twfFWnmxdB5dj1qGFVqb&busi_data=eyJncm91cENvZGUiOiI4Mzc5NDA0NjciLCJ0b2tlbiI6IktZbjJBQ0h1aEdQRWNNSmtqOHp1VW1nSTA5ZU5sZWJwZG9kYnNwWlZ0MlRDU0VsRENsZ0x3bnpNYWsyZmFQNzMiLCJ1aW4iOiIzMjY5OTUzMjMifQ%3D%3D&data=hDPoh39KFgsExrIH5D00tWAvWTKb9y2e2jemCIN2oydfm8CYHfEKdu3KvWnzB4hbL94ZLv8paIUYo9Xz1ZSWjQ&svctype=4&tempid=h5_group_info
     - theme: alt
-      text: 🧧 赞助列表
-      link: /zanzhu
-    - theme: alt
-      text: 🏯 田园筑梦
-      link: /builder
+      text: 📜 管理条例
+      link: /tos
 
 features:
   - icon: 🗓️
-    title: 开服历史
-    details: 2023.06-2023.08 第一周目<br>2023.11-2024.02 第二周目<br>2024.02-2024.07 第三周目<br>2024.07-2025.01 第四周目<br>2025.01-2025.07 第五周目<br>2025.07-2026.01 第六周目<br>2026.01-2026.04.13 最终周目
-    link: /picture
-    linkText: 历史影像
+    title: 活动时间
+    details: 预计 2026.12.31 20:00 开服<br>跨年狂欢至 2027.01.01<br>具体场次与流程正在整理，见庆典页
+    link: /event
+    linkText: 查看安排
 
-  - icon: 👥
-    title: 管理团队
-    details: tongzijun233（服主）<br>BAILING（超管）<br>NakiboManager（管理）<br>wuw111（管理）<br>YunNuoo（管理）<br>KuMuMu114514（管理）<br>GeZi1917（管理）
-    link: /team
-    linkText: 查看详情
+  - icon: 🎮
+    title: 服务器信息
+    details: 地址：juncraft.xyz<br>端口：42001<br>版本：基岩版 Minecraft（最新版本）
+    link: /join
+    linkText: 连接指南
+
+  - icon: 🎁
+    title: 活动与奖励
+    details: 跨年合影 · 跑酷竞速 · 速建比赛 · BOSS 挑战<br>奖励清单与规则将陆续公布
+    link: /event
+    linkText: 活动规则
 
   - icon: 📜
     title: 加入须知
-    details: 1. 加入本服默认您同意本服《管理条例》<br>2. 如有问题请咨询管理员<br>3. 获取建筑师权限请填表后联系服务器建筑师审核<br>4. 本服没有任何氪金充值内容，切勿上当受骗
+    details: 加入本服默认同意《管理条例》<br>本活动无任何氪金充值内容<br>遇到问题可在官方群 @ 在线管理
     link: /tos
     linkText: 游戏规则
 ---
 
-### 🌟 欢迎来到 JUNCRAFT 的纯粹世界
+<div class="ny-divider">2027 · 新年快乐</div>
 
-我们致力于打造一个**公平、自由、长期稳定**的Minecraft生存服务器。自 2023 年夏天开服以来，我们与众多玩家一同走过了七个周目，每一次重启都是为了更好的开始。
+### 🎆 欢迎回家，一起跨年
 
-在这里，你可以：
-- 享受**原汁原味**的生存建造乐趣
-- 结识一群**友善热心**的伙伴
-- 参与社区建设，甚至成为**管理团队**的一员
+2023 年的那个夏天，我们在方块世界里第一次见面；2027 年的第一缕阳光，也想和大家一起看。
 
-**无需担心氪金，无需担心速朽**
+**JUNCRAFT 2027 新年庆典** 是一场限时特别活动：老朋友回主城看看，新朋友来一起倒数、放烟花、拍下新一年的第一张合影。
 
-我们相信，社区的活力来自于每一位玩家的热爱与创造。
+<div class="ny-divider">🏮 · 🎇 · 🧧</div>
 
-如今服务器已正式停运，这段旅程在这里收尾。你可以从上方按钮查阅停服公告、社区公告与历年资料。
+### 🎯 你能在这里做什么
 
-> 💡 **小贴士**：遇到问题？先看看群公告，或随时在群里@在线管理寻求帮助。
+- 🎇 **跨年仪式**：主城集合，一起倒数、看烟花、拍全家福
+- 🏃 **跑酷竞速**：限时竞速地图，按名次计分
+- 🏗️ **速建比赛**：限时主题建造，玩家投票评选
+- ⚔️ **BOSS 挑战**：组队挑战活动 BOSS，拼输出也拼存活
+- 👥 **重逢**：在群里喊一声，说不定当年的邻居也在
+
+> 💡 **提示**：活动流程、时间表与规则正在筹备中，请在[庆典活动页](/event)查看最新安排；本页也会随筹备进度更新。
+
+### 🚀 三步进服
+
+1. 把基岩版客户端更新到**最新版本**；
+2. 服务器列表添加 `juncraft.xyz`，端口 `42001`；
+3. 保存并进入，下载完资源包就可以开始玩了。
+
+[➡️ 查看完整连接指南](/join)
