@@ -33,7 +33,14 @@ export default defineConfig({
       { text: '庆典活动', link: '/event' },
       { text: '服务器信息', link: '/join' },
       { text: '排行榜', link: '/rank' },
-      { text: '游戏规则', link: '/tos' },
+      {
+        text: '规则',
+        items: [
+          { text: '管理条例', link: '/tos' },
+          { text: '玩家规则', link: '/player-rules' },
+          { text: '管理规范', link: '/optos' }
+        ]
+      },
       { text: '社区公告', link: '/notice' },
       {
         text: '玩家举报',
@@ -52,6 +59,7 @@ export default defineConfig({
           { text: '服务器信息', link: '/join' },
           { text: '活动积分榜', link: '/rank' },
           { text: '管理条例', link: '/tos' },
+          { text: '玩家规则', link: '/player-rules' },
           { text: '管理规范', link: '/optos' }
         ]
       },

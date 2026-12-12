@@ -23,8 +23,8 @@ const coreMembers = [
   {
     avatar: '/images/team/bailing.jpg',
     name: 'BAILING',
-    title: '超级管理员',
-    desc: '负责技术维护，插件编辑与服务器事物管理，代行服主权利等。',
+    title: '管理员 | 技术',
+    desc: '负责技术维护、插件编辑与服务器事务管理，经服主授权持有后台权限。',
 
   },
   {

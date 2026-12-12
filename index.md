@@ -40,7 +40,7 @@ features:
 
   - icon: 🎁
     title: 活动与奖励
-    details: 集体合影 · 跑酷竞速 · 狼人杀 · 小游戏<br>奖品含少量新年红包，清单待公布
+    details: 集体合影 · 跑酷竞速 · 狼人杀 · 小游戏<br>奖品含新年红包（总额 30 元），清单待公布
     link: /event
     linkText: 活动规则
 

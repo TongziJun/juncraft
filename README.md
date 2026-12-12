@@ -29,6 +29,7 @@
 ├── index.md                       # 首页（庆典主题）
 ├── event.md                       # ⭐ 庆典活动页：流程 / 规则 / 奖励
 ├── rank.md                        # 活动积分榜页面（总榜 / 跑酷 / 狼人杀 / 小游戏）
+├── player-rules.md                # 玩家大会订立的《玩家规则》公示页（独立于管理条例）
 ├── join.md                        # 服务器连接指南（juncraft.xyz:42001）
 ├── notice.md, tos.md, optos.md    # 公告与规范
 ├── lj.md, team.md, picture.md     # 链接公示 / 管理团队 / 往昔影像
