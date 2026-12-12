@@ -181,9 +181,25 @@
  * 节日元素
  * -------------------------------------------------------------------------- */
 
-/* 顶部庆典横幅（只在首页显示，紧贴固定导航栏下方） */
+/* 顶部庆典横幅（固定在最顶部，高度通过 VitePress 官方变量告知框架） */
+:root {
+  --vp-layout-top-height: 40px;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --vp-layout-top-height: 44px;
+  }
+}
+
 .ny-banner {
-  margin-top: var(--vp-nav-height);
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 41;
+  height: var(--vp-layout-top-height);
+  overflow: hidden;
   background: linear-gradient(
     100deg,
     #b71c1c 0%,
@@ -196,24 +212,30 @@
 
 .ny-banner__inner {
   display: flex;
-  flex-wrap: wrap;
-  gap: 6px 10px;
+  gap: 8px;
   align-items: center;
   justify-content: center;
-  max-width: 1152px;
-  margin: 0 auto;
-  padding: 8px 24px;
+  height: 100%;
+  padding: 0 14px;
   color: #fff;
   font-size: 13px;
-  line-height: 1.5;
-  text-align: center;
+  line-height: 1.2;
   text-decoration: none;
+  white-space: nowrap;
   transition: opacity 0.25s;
 }
 
 .ny-banner__inner:hover {
   color: #fff;
-  opacity: 0.85;
+  opacity: 0.86;
+}
+
+.ny-banner__text {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .ny-banner__gold {
@@ -222,11 +244,25 @@
 }
 
 .ny-banner__cta {
+  flex-shrink: 0;
   padding: 1px 10px;
   border: 1px solid rgba(255, 255, 255, 0.55);
   border-radius: 999px;
   font-size: 12px;
   white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .ny-banner__inner {
+    font-size: 12px;
+    padding: 0 10px;
+  }
+
+  /* 手机屏幕窄：隐藏品牌前缀与按钮，只保留活动名 + 服务器地址 */
+  .ny-banner__brand,
+  .ny-banner__cta {
+    display: none;
+  }
 }
 
 /* 正文里的节日分隔条（在 md 里用 <div class="ny-divider">） */
@@ -352,6 +388,22 @@
   color: var(--vp-c-text-3);
   font-size: 12px;
   text-align: center;
+}
+
+/* 手机端让四个倒计时格排成一行 */
+@media (max-width: 640px) {
+  .ny-countdown {
+    gap: 6px;
+  }
+
+  .ny-countdown__cell {
+    min-width: 64px;
+    padding: 8px 4px;
+  }
+
+  .ny-countdown__num {
+    font-size: 22px;
+  }
 }
 
 /* 正文细节：标题分隔线用品牌浅色，表格表头带节日底色 */

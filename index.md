@@ -7,7 +7,7 @@ layout: home
 hero:
   name: "JUNCRAFT"
   text: "2027 新年庆典"
-  tagline: "🎆 限时特别活动服务器 · juncraft.xyz : 42001"
+  tagline: '🎆 限时特别活动服务器 · <span style="white-space:nowrap">juncraft.xyz : 42001</span>'
   actions:
     - theme: brand
       text: 🎊 庆典详情
