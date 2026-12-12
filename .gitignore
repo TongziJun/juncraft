@@ -5,6 +5,10 @@ node_modules/
 .vitepress/cache/
 .vitepress/dist/
 
+# 积分服务的本地数据与配置（运行时生成，不入库）
+rank-service/data/*.json
+rank-service/.env
+
 # 编辑器 / 系统
 .DS_Store
 Thumbs.db

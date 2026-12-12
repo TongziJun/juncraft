@@ -39,6 +39,10 @@ jobs:
           fi
 
       - name: 构建站点
+        env:
+          # 在仓库 Settings → Variables 里配置 RANK_DATA_URL 即可接上积分服务；
+          # 不配置则使用仓库内的静态快照 /rank/data.json
+          RANK_DATA_URL: ${{ vars.RANK_DATA_URL }}
         run: npm run docs:build
 
       - name: 发布到 gh-pages

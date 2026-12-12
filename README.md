@@ -33,6 +33,7 @@
 ├── notice.md, tos.md, optos.md    # 公告与规范
 ├── lj.md, team.md, picture.md     # 链接公示 / 管理团队 / 往昔影像
 ├── zanzhu.md, builder.md          # 赞助榜 / 田园筑梦（存档）
+├── rank-service/                  # 积分服务壳子（Node.js，接收各服上报并输出排行榜 JSON）
 ├── package.json
 └── package-lock.json
 ```
@@ -65,10 +66,13 @@
 
 ```js
 rank: {
-  dataUrl: '/rank/data.json', // 默认读仓库里的静态快照；可改成游戏服 HTTP 接口
-  refreshMs: 60000            // 页面自动刷新间隔（毫秒）
+  // 优先读环境变量 RANK_DATA_URL（GitHub 仓库 Variables 配置），否则用静态快照
+  dataUrl: process.env.RANK_DATA_URL || '/rank/data.json',
+  refreshMs: 60000 // 页面自动刷新间隔（毫秒）
 }
 ```
+
+积分服务（接收各服上报、输出排行榜 JSON）的壳子在 `rank-service/` 目录，使用方式见 [rank-service/README.md](rank-service/README.md)。
 
 ### 数据格式
 
@@ -91,7 +95,7 @@ rank: {
 | 方式 | 做法 | 实时性 | 需要什么 |
 |:---|:---|:---|:---|
 | **A. 静态快照**（默认） | 定时把最新数据写入 `public/rank/data.json` 并提交，CI 自动发布 | 延迟 = 一次构建+发布（约 1~2 分钟） | 无额外服务 |
-| **B. 外部实时接口** | 把 `dataUrl` 改成 `https://<你的服务器>/api/leaderboard` | 页面每 60 秒拉取一次 | 接口允许跨域（CORS） |
+| **B. 实时接口**（推荐） | 部署 `rank-service`，然后在仓库 Variables 配置 `RANK_DATA_URL=https://<你的域名>/api/leaderboard` | 页面每 60 秒拉取一次 | 一台常开的服务器 + 允许跨域 |
 
 ### 服务器侧建议流程（方案 B）
 

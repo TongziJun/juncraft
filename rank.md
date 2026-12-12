@@ -26,9 +26,12 @@ description: JUNCRAFT 2027 新年庆典活动积分排行榜 · 总榜 / 跑酷�
 
 ## 🔌 数据接入
 
-- 榜单页面读取 `themeConfig.rank.dataUrl`（默认 `/rank/data.json`），默认每 60 秒自动刷新一次；
-- 如果接入游戏服的实时接口，把 `dataUrl` 指向该接口即可（接口需允许跨域访问，并返回下文的 JSON 结构）；
-- 接入方式与 JSON 字段说明见仓库 README 的「活动积分排行榜接入」一节。
+本榜单走「**各服插件上报 → 积分服务 → 网页实时读取**」的方案：
+
+- 积分服务壳子在仓库 `rank-service/` 目录（Node.js，无第三方依赖），提供 `POST /api/points`（上报）与 `GET /api/leaderboard`（排行榜 JSON）；
+- 榜单页面读取 `themeConfig.rank.dataUrl`，默认 `/rank/data.json`（静态快照），默认每 60 秒自动刷新；
+- 部署好积分服务后，在 GitHub 仓库 Variables 里配置 `RANK_DATA_URL=https://<你的域名>/api/leaderboard`，重新构建即切换为实时接口；
+- 接口需允许跨域访问，返回下文的 JSON 结构。
 
 ```json
 {

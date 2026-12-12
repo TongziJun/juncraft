@@ -123,9 +123,12 @@ export default defineConfig({
       copyright: 'Copyright © 2023-2027 JUNCRAFT 管理组'
     },
 
-    // 活动积分榜数据源：默认读静态 JSON；接入游戏服实时接口时改这里
+    // 活动积分榜数据源
+    //   默认读仓库内的静态快照 /rank/data.json；
+    //   接入积分服务后，在 GitHub 仓库 Variables 里配置 RANK_DATA_URL，
+    //   构建时会自动替换成实时接口地址（见 rank-service/README.md）。
     rank: {
-      dataUrl: '/rank/data.json',
+      dataUrl: process.env.RANK_DATA_URL || '/rank/data.json',
       refreshMs: 60000
     },
 

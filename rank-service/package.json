@@ -1,0 +1,15 @@
+{
+  "name": "juncraft-rank-service",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JUNCRAFT 活动积分排行榜服务（壳子，无第三方依赖）",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
