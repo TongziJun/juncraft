@@ -3,10 +3,10 @@ import { computed, onMounted, onUnmounted, ref } from 'vue'
 
 const props = defineProps({
   /** 目标时间，ISO 8601，带时区 */
-  target: { type: String, default: '2026-12-31T20:00:00+08:00' },
+  target: { type: String, default: '2027-02-05T20:00:00+08:00' },
   /** 页面上展示给玩家看的时间文案 */
-  dateText: { type: String, default: '2026.12.31 20:00' },
-  label: { type: String, default: '预计开服' }
+  dateText: { type: String, default: '2027.02.05 20:00' },
+  label: { type: String, default: '预计开服（除夕）' }
 })
 
 const mounted = ref(false)

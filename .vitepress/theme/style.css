@@ -238,6 +238,11 @@
   text-overflow: ellipsis;
 }
 
+/* 精简版文案只在手机端出现 */
+.ny-banner__text--short {
+  display: none;
+}
+
 .ny-banner__gold {
   color: var(--jf-gold-light);
   font-weight: 600;
@@ -258,10 +263,19 @@
     padding: 0 10px;
   }
 
-  /* 手机屏幕窄：隐藏品牌前缀与按钮，只保留活动名 + 服务器地址 */
-  .ny-banner__brand,
+  /* 手机屏幕窄：只保留「🎊 2027 新年庆典 →」 */
+  .ny-banner__text--full,
   .ny-banner__cta {
     display: none;
+  }
+
+  .ny-banner__text--short {
+    display: inline-flex;
+    font-size: 13px;
+  }
+
+  .ny-banner__inner {
+    gap: 6px;
   }
 }
 

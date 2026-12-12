@@ -49,7 +49,7 @@
 **改倒计时时间**：`event.md` 顶部这一行，两个参数分别是机器可读时间和页面上显示的时间文案：
 
 ```md
-<Countdown target="2026-12-31T20:00:00+08:00" date-text="2026.12.31 20:00" label="预计开服" />
+<Countdown target="2027-02-05T20:00:00+08:00" date-text="2027.02.05 20:00" label="预计开服（除夕）" />
 ```
 
 **改服务器地址/端口**：`join.md` 与首页 `index.md`（特性卡「服务器信息」、tagline），以及 `.vitepress/theme/components/NewYearBanner.vue`、`.vitepress/config.mjs` 的 `description`。
