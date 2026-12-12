@@ -34,7 +34,7 @@ features:
 
   - icon: 🎮
     title: 服务器信息
-    details: 地址：juncraft.xyz<br>端口：42001<br>版本：基岩版 Minecraft（最新版本）
+    details: 地址：juncraft.xyz<br>端口：42001<br>版本：基岩版 1.26（26.x）或更新版本
     link: /join
     linkText: 连接指南
 
