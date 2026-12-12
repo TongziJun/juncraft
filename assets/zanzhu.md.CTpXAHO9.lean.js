@@ -1,1 +1,0 @@
-import{_ as t,c as r,o,ag as l}from"./chunks/framework.ko2zIC2c.js";const c=JSON.parse('{"title":"🏆 JUNCRAFT 赞助榜单","description":"","frontmatter":{},"headers":[],"relativePath":"zanzhu.md","filePath":"zanzhu.md"}'),n={name:"zanzhu.md"};function i(e,a,s,h,g,u){return o(),r("div",null,a[0]||(a[0]=[l("",20)]))}const b=t(n,[["render",i]]);export{c as __pageData,b as default};

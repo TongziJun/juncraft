@@ -1,0 +1,13 @@
+# 依赖
+node_modules/
+
+# VitePress 构建产物与缓存（部署时由 CI 或本地重新生成）
+.vitepress/cache/
+.vitepress/dist/
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/

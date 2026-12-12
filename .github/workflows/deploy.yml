@@ -1,0 +1,54 @@
+name: Build & Deploy
+
+# 触发条件：推送到 main（改内容/改配置）或手动运行
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# 部署需要把构建产物推送到 gh-pages 分支
+permissions:
+  contents: write
+
+# 同一时间只跑一个部署，新的推送会取消正在进行的旧任务
+concurrency:
+  group: deploy-pages
+  cancel-in-progress: true
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出源码
+        uses: actions/checkout@v4
+        with:
+          # 站点启用了 lastUpdated，需要完整 git 历史才能取到每个文件的最后提交时间
+          fetch-depth: 0
+
+      - name: 安装 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 安装依赖
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci || npm install --no-audit --no-fund
+          else
+            npm install --no-audit --no-fund
+          fi
+
+      - name: 构建站点
+        run: npm run docs:build
+
+      - name: 发布到 gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./.vitepress/dist
+          publish_branch: gh-pages
+          # 每次都重建 gh-pages（历史没有意义，避免仓库膨胀）
+          force_orphan: true
+          enable_jekyll: false
+          user_name: 'github-actions[bot]'
+          user_email: 'github-actions[bot]@users.noreply.github.com'

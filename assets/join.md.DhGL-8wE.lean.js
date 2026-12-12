@@ -1,1 +1,0 @@
-import{_ as e,c as a,o as l,ag as o}from"./chunks/framework.ko2zIC2c.js";const f=JSON.parse('{"title":"🌍 服务器信息（存档）","description":"","frontmatter":{},"headers":[],"relativePath":"join.md","filePath":"join.md"}'),r={name:"join.md"};function d(n,t,s,i,c,h){return l(),a("div",null,t[0]||(t[0]=[o("",15)]))}const x=e(r,[["render",d]]);export{f as __pageData,x as default};
