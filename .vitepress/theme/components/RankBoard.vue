@@ -13,7 +13,6 @@ const refreshMs = computed(() => cfg.value.refreshMs ?? 60000)
 const boards = [
   { key: 'overall', label: '总榜', icon: '🏅' },
   { key: 'parkour', label: '跑酷榜', icon: '🏃' },
-  { key: 'werewolf', label: '狼人杀榜', icon: '🐺' },
   { key: 'minigame', label: '小游戏榜', icon: '🎲' }
 ]
 
@@ -96,7 +95,6 @@ onUnmounted(() => {
           <th class="rank__col-name">玩家</th>
           <template v-if="isOverall">
             <th class="rank__col-num">跑酷</th>
-            <th class="rank__col-num">狼人杀</th>
             <th class="rank__col-num">小游戏</th>
             <th class="rank__col-num">总积分</th>
           </template>
@@ -109,7 +107,6 @@ onUnmounted(() => {
           <td class="rank__col-name">{{ row.name }}</td>
           <template v-if="isOverall">
             <td class="rank__col-num">{{ row.parkour ?? 0 }}</td>
-            <td class="rank__col-num">{{ row.werewolf ?? 0 }}</td>
             <td class="rank__col-num">{{ row.minigame ?? 0 }}</td>
             <td class="rank__col-num rank__col-total">{{ row.total ?? row.score ?? 0 }}</td>
           </template>

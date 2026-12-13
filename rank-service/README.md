@@ -2,8 +2,8 @@
 
 给官网排行榜页面（<https://mc.juncraft.xyz/rank>）提供数据的后端壳子：
 
-- 接收各玩法服（跑酷 / 狼人杀 / 小游戏）上报的积分；
-- 聚合后对外提供排行榜 JSON（总榜 / 跑酷榜 / 狼人杀榜 / 小游戏榜）；
+- 接收各玩法服（跑酷 / 小游戏）上报的积分；
+- 聚合后对外提供排行榜 JSON（总榜 / 跑酷榜 / 小游戏榜）；
 - 官网页面默认每 60 秒拉取一次，实现「实时更新」。
 
 > 这是**壳子**：单进程 + 本地 JSON 文件持久化，够跑活动；正式上线前请按文末 TODO 加固。
@@ -53,11 +53,11 @@ curl http://127.0.0.1:8787/api/leaderboard
 ```json
 [
   { "player": "A", "board": "parkour", "delta": 5 },
-  { "player": "B", "board": "werewolf", "delta": 3 }
+  { "player": "B", "board": "minigame", "delta": 3 }
 ]
 ```
 
-- `board`：只能是 `parkour` / `werewolf` / `minigame`
+- `board`：只能是 `parkour` / `minigame`
 - `delta`：整数，可为负（用于纠错），累加结果不会小于 0
 - `player`：1~32 字符，允许中英文、数字、`_ . - *`
 - `eventId`（推荐）：唯一事件 ID，7 天内同一个 ID 只记一次 → **插件重试/队列重投不会重复加分**
@@ -79,10 +79,9 @@ curl http://127.0.0.1:8787/api/leaderboard
 {
   "updatedAt": "2027-02-05T21:30:00.000Z",
   "boards": {
-    "overall":  [{ "name": "Tongzi_Jun", "parkour": 5, "werewolf": 0, "minigame": 0, "total": 5 }],
+    "overall":  [{ "name": "Tongzi_Jun", "parkour": 5, "minigame": 0, "total": 5 }],
     "parkour":  [{ "name": "Tongzi_Jun", "score": 5 }],
-    "werewolf": [],
-    "minigame": []
+        "minigame": []
   }
 }
 ```
@@ -92,7 +91,7 @@ curl http://127.0.0.1:8787/api/leaderboard
 ### `GET /api/players/:name` — 单个玩家
 
 ```json
-{ "name": "Tongzi_Jun", "scores": { "parkour": 5, "werewolf": 0, "minigame": 0 }, "total": 5, "xuid": "2535000000001" }
+{ "name": "Tongzi_Jun", "scores": { "parkour": 5, "minigame": 0 }, "total": 5, "xuid": "2535000000001" }
 ```
 
 ### `GET /health` — 健康检查
@@ -148,7 +147,7 @@ docker run -d --name juncraft-rank -p 8787:8787 \
 
 ```text
 玩家完成跑酷第 1 名 → POST /api/points { player, board: "parkour", delta: 5, reason: "跑酷第1名" }
-狼人杀阵营胜利     → POST /api/points { player, board: "werewolf", delta: 6, reason: "狼人阵营胜利" }
+小游戏名次     → POST /api/points { player, board: "minigame", delta: 6, reason: "小游戏名次" }
 小游戏单局第 2 名   → POST /api/points { player, board: "minigame", delta: 4, reason: "小游戏-抢凳子" }
 ```
 
