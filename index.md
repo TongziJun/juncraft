@@ -7,7 +7,7 @@ layout: home
 hero:
   name: "JUNCRAFT"
   text: "2027 新年庆典"
-  tagline: '🎆 限时特别活动服务器 · <span style="white-space:nowrap">juncraft.xyz : 42001</span>'
+  tagline: '🎆 限时特别活动服务器 · <span style="white-space:nowrap">110.42.109.24 : 42001</span>'
   actions:
     - theme: brand
       text: 🎊 庆典详情
@@ -34,7 +34,7 @@ features:
 
   - icon: 🎮
     title: 服务器信息
-    details: 地址：juncraft.xyz<br>端口：42001<br>版本：基岩版 1.26.60（大厅支持 1.20.60+）
+    details: 地址：110.42.109.24<br>端口：42001<br>版本：基岩版 1.26.60（大厅支持 1.20.60+）
     link: /join
     linkText: 连接指南
 
@@ -80,7 +80,7 @@ features:
 ### 🚀 三步进服
 
 1. 把基岩版客户端更新到**最新版本**；
-2. 服务器列表添加 `juncraft.xyz`，端口 `42001`；
+2. 服务器列表添加 `110.42.109.24`，端口 `42001`；
 3. 保存并进入，下载完资源包就可以开始玩了。
 
 [➡️ 查看完整连接指南](/join)

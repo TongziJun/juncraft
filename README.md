@@ -4,7 +4,7 @@
 
 当前站点主题：**2027 新年庆典**（限时特别活动），使用 [VitePress](https://vitepress.dev) 构建，托管在 GitHub Pages（自定义域名 `mc.juncraft.xyz`）。
 
-- 活动服务器：`juncraft.xyz`，端口 `42001`，基岩版 Minecraft（最新版本）
+- 活动服务器：`110.42.109.24`，端口 `42001`，基岩版 Minecraft（最新版本）
 
 ## 目录结构
 
@@ -30,7 +30,7 @@
 ├── event.md                       # ⭐ 庆典活动页：流程 / 规则 / 奖励
 ├── rank.md                        # 活动积分榜页面（总榜 / 跑酷 / 小游戏）
 ├── player-rules.md                # 玩家大会订立的《玩家规则》公示页（独立于管理条例）
-├── join.md                        # 服务器连接指南（juncraft.xyz:42001）
+├── join.md                        # 服务器连接指南（110.42.109.24:42001）
 ├── notice.md, tos.md, optos.md    # 公告与规范
 ├── lj.md, team.md, picture.md     # 链接公示 / 管理团队 / 往昔影像
 ├── zanzhu.md, builder.md          # 赞助榜 / 田园筑梦（存档）
