@@ -5,19 +5,19 @@ pageClass: page-picture
 # 🎉 庆典活动合照展示
 
 <div class="intro-text">
-  时光流转，欢聚依旧。这里收录了 JUNCRAFT 从 2022 年初代主城合影，到 2025、2026 除夕夜的珍贵合照。让我们一起重温那些美好时刻。
+  时光流转，欢聚依旧。这里收录了 JUNCRAFT 从 2022 年初代大厅合影，到 2025、2026 除夕夜的珍贵合照。让我们一起重温那些美好时刻。
 </div>
 
-## 🌄 2022 · 初代主城合影
+## 🌄 2022 · 初代大厅合影
 
 <div class="image-container">
   <figure>
-    <img src="/images/gallery/2022-group.jpg" alt="JUNCRAFT 2022 年初代主城合影" loading="lazy">
+    <img src="/images/gallery/2022-group.jpg" alt="JUNCRAFT 2022 年初代大厅合影" loading="lazy">
     <figcaption>✨ 2022年 · 出发的地方 ✨</figcaption>
   </figure>
 </div>
 
-> **出发的地方**：那时候的主城还不大，人也不算多，但我们的故事就是从这里开始的。
+> **出发的地方**：那时候的大厅还不大，人也不算多，但我们的故事就是从这里开始的。
 
 ---
 

@@ -121,9 +121,9 @@ export default defineConfig({
 
     notFound: {
       title: '页面不存在',
-      quote: '主城还在原地，先回去看看烟花吧。',
+      quote: '大厅还在原地，先回去看看烟花吧。',
       linkLabel: '不小心迷路了？',
-      linkText: '回到主城'
+      linkText: '回到大厅'
     },
 
     footer: {

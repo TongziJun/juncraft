@@ -11,12 +11,10 @@ const dataUrl = computed(() => cfg.value.dataUrl || '/rank/data.json')
 const refreshMs = computed(() => cfg.value.refreshMs ?? 60000)
 
 const boards = [
-  { key: 'overall', label: '总榜', icon: '🏅' },
-  { key: 'parkour', label: '跑酷榜', icon: '🏃' },
   { key: 'minigame', label: '小游戏榜', icon: '🎲' }
 ]
 
-const active = ref('overall')
+const active = ref('minigame')
 const state = ref('loading') // loading | ready | error
 const payload = ref(null)
 let timer = null
@@ -85,7 +83,7 @@ onUnmounted(() => {
 
     <div v-else-if="isEmpty" class="rank__state">
       <p class="rank__state-title">榜单尚未开放</p>
-      <p class="rank__state-desc">活动开始后，这里会实时更新总榜与各分榜；目前还没有积分数据。</p>
+      <p class="rank__state-desc">小游戏服开始记录数据后，这里会自动更新；目前还没有积分数据。</p>
     </div>
 
     <table v-else class="rank__table">

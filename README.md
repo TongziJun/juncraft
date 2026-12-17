@@ -28,7 +28,7 @@
 │   └── .nojekyll                  # 关闭 Jekyll 处理
 ├── index.md                       # 首页（庆典主题）
 ├── event.md                       # ⭐ 庆典活动页：流程 / 规则 / 奖励
-├── rank.md                        # 活动积分榜页面（总榜 / 跑酷 / 小游戏）
+├── rank.md                        # 活动积分榜页面（总榜 / 生存 / 小游戏）
 ├── player-rules.md                # 玩家大会订立的《玩家规则》公示页（独立于管理条例）
 ├── join.md                        # 服务器连接指南（110.42.109.24:42001）
 ├── notice.md, tos.md, optos.md    # 公告与规范
@@ -101,7 +101,7 @@ rank: {
 
 ### 服务器侧建议流程（方案 B）
 
-1. 各玩法服（跑酷 / 小游戏）的 LeviLamina 插件在玩家按规则获得积分时，`POST` 到积分服务：
+1. 各玩法服（生存 / 小游戏）的 LeviLamina 插件在玩家按规则获得积分时，`POST` 到积分服务：
    ```bash
    curl -X POST https://<积分服务>/api/points \
      -H "Content-Type: application/json" \
