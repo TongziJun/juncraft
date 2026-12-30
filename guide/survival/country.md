@@ -1,6 +1,6 @@
 ---
 title: 国家政权
-description: JUNCRAFT 生存服国家政权教程：/guodu 政务指令、建立国家、元首称谓、官员任免、国家政令、国策与国家领土。
+description: JUNCRAFT 生存服国家政权教程：/guodu 政务指令、建立国家、元首称谓、官员任免、国家政令、政体、国策、GDP 与 WebHub 国家档案。
 ---
 
 # 🏛 国家政权
@@ -9,12 +9,19 @@ description: JUNCRAFT 生存服国家政权教程：/guodu 政务指令、建立
 <strong>国家政权</strong>是由玩家建立、治理与延续的政治共同体。你可以和同伴建立自己的国家、拟定国号与元首称谓、任免官员、发布国家政令、选择并推进国策，并通过全体公民的个人领地形成国家领土。
 </p>
 
+::: warning 娱乐声明 · 请勿当真
+国家政权玩法是 JUNCRAFT 服务器内的虚构游戏设定，仅供娱乐，请勿当真；游戏范围仅限 JUNCRAFT，不代表现实中的任何国家、政权、政党或政治立场。
+:::
+
 <div class="jf-tags">
   <span class="jf-pill jf-pill--soft">/guodu</span>
   <span class="jf-pill jf-pill--soft">国家元首</span>
   <span class="jf-pill jf-pill--soft">官员任免</span>
   <span class="jf-pill jf-pill--soft">国家政令</span>
+  <span class="jf-pill jf-pill--soft">政体</span>
   <span class="jf-pill jf-pill--soft">国策</span>
+  <span class="jf-pill jf-pill--soft">GDP</span>
+  <span class="jf-pill jf-pill--soft">WebHub</span>
   <span class="jf-pill jf-pill--soft">公民与国籍</span>
   <span class="jf-pill jf-pill--soft">国家领土</span>
 </div>
@@ -26,7 +33,7 @@ description: JUNCRAFT 生存服国家政权教程：/guodu 政务指令、建立
 | <CopyValue text="/guodu gui" label="复制" /> | 打开国家政务主菜单（列国、建立国家、入籍等） |
 | <CopyValue text="/guodu my" label="复制" /> | 打开我的国家政务（管理已入籍的国家） |
 | <CopyValue text="/guodu gh" label="复制" /> | 已入籍时进入国家政务；未入籍时浏览列国 |
-| <CopyValue text="/orgrank" label="复制" /> | 查看国家实力榜 |
+| <CopyValue text="/orgrank" label="复制" /> | 查看按国家 GDP 排名的国家实力榜 |
 
 ## 📜 元首称谓
 
@@ -56,6 +63,16 @@ description: JUNCRAFT 生存服国家政权教程：/guodu 政务指令、建立
 - **国家元首与政务官**可以发布政令，填写标题（最多 24 字）和内容（最多 200 字）。
 - 发布后会通知全体在线公民，并保存在公告栏（最近 20 条，公告栏显示最近 6 条）。
 - 全体公民都可以查看政令内容与发布者。
+
+## 🏛️ 政体
+
+国家元首或获授权者可以在 **国家政务 → 「政体」** 中设置国家政体：
+
+- 预设政体：**共和制、君主制、总统制、议会制、联邦制、邦联制**；
+- 也可以选择「自定义」，填写最多 12 个字的政体名称，例如「委员会制」；
+- 设置后会在 WebHub 的「国家政权」页面显示。
+
+政体只是 JUNCRAFT 游戏内的娱乐与角色扮演设定，请勿当真；不代表现实中的任何国家、政权、政党或政治立场。
 
 ## 🧭 国策
 
@@ -87,13 +104,26 @@ description: JUNCRAFT 生存服国家政权教程：/guodu 政务指令、建立
 - 在 `/guodu gh` 的国家详情中也会显示同样的领土合计。
 - 网页地图的「国家领土」模式按同一口径把公民领地合并显示。
 
-::: tip 多重国籍
-如果同一名公民同时入籍多个国家，其个人领地在每个国家都会计入国家领土；各国分别统计。
+::: tip 国家领土的统计
+国家领土按全体正式公民的个人领地汇总。每位玩家同一时间只能拥有一个国家的正式国籍，不会出现同一公民被多个国家重复统计。
 :::
 
 ::: warning 国家领土的构成
 国家不另划一块独立于个人领地的「国界」土地；显示的是全体正式公民个人领地的合计范围。请先在[领地系统](/guide/survival/land)取得个人领地。
 :::
+
+## 📊 国家 GDP 与国家实力榜
+
+JUNCRAFT 的**国家 GDP** 是游戏内趣味综合指标，不是现实经济数据：
+
+```text
+国家 GDP = 国库存款 + 全体正式公民个人金币之和 + 国土面积 × 10
+```
+
+- 国土面积按国家领土的 **XZ 面积（格）** 计算，每格估值 10 金币。
+- 游戏内 <CopyValue text="/orgrank" label="复制" /> 按国家 GDP 从高到低显示国家实力榜。
+- 打开 WebHub 并登录后，顶部 **「国家政权」** 可查看「政权列表」：按 GDP 排名，显示国家元首与称谓、政体、GDP、国库、公民、官员、国家领土、政令、国策与国家集体增益。原版国家列表的显示名和玩家名已去除格式符号。
+- 国家 GDP 为 JUNCRAFT 游戏内娱乐数据，仅供娱乐，请勿当真；游戏范围仅限 JUNCRAFT。
 
 ## 🏗 建立国家与入籍
 
@@ -113,6 +143,7 @@ description: JUNCRAFT 生存服国家政权教程：/guodu 政务指令、建立
 - **定都、更改国号、调整国家等级**：设置首都传送大厅、更改国号与国家规模；
 - **元首称谓**：自定义国家元首的正式称号；
 - **官员任免**：任命官员、设置官职名称、更改或罢免官员；
+- **政体**：设置国家政体（JUNCRAFT 游戏内娱乐设定）；
 - **国家政令 / 国策**：发布国家政令、选择并推进国策；
 - **权利管理**：设置普通公民可用的权利；
 - **交通枢纽 / 国库**：管理国家的公共传送枢纽与国家金库；
