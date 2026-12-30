@@ -30,24 +30,10 @@ export default defineConfig({
 
   themeConfig: {
     nav: [
-      { text: '网站首页', link: '/' },
       { text: '庆典活动', link: '/event' },
-      { text: '服务器信息', link: '/join' },
-      { text: '游玩教程', link: '/guide/' },
-      { text: '新春专栏', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
-      { text: '更新日志', link: '/updates' },
-      {
-        text: '游戏规则',
-        items: [
-          { text: '管理条例', link: '/tos' },
-          { text: '玩家规则', link: '/player-rules' },
-          { text: '管理规范', link: '/optos' }
-        ]
-      },
-      { text: '处罚公示', link: 'http://110.42.109.24:42008/penalties', target: '_blank', rel: 'noreferrer' },
-      { text: '玩家举报', link: '/report' },
-      { text: '意见反馈', link: '/feedback' },
-      { text: '网页平台', link: 'http://110.42.109.24:42009/', target: '_blank', rel: 'noreferrer' }
+      { text: '加入我们', link: '/join' },
+      { text: '积分排行', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
+      { text: '意见反馈', link: '/feedback-center' }
     ],
 
     sidebar: [
@@ -58,15 +44,24 @@ export default defineConfig({
         text: '2027 新年庆典',
         items: [
           { text: '庆典活动', link: '/event' },
-          { text: '服务器信息', link: '/join' },
-          { text: '新春专栏 · 积分榜', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
+          { text: '加入我们', link: '/join' },
+          { text: '积分排行', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
           { text: '管理条例', link: '/tos' },
           { text: '玩家规则', link: '/player-rules' },
           { text: '管理规范', link: '/optos' }
         ]
       },
       {
+        text: '意见反馈',
+        items: [
+          { text: '栏目总览', link: '/feedback-center' },
+          { text: '意见与建议', link: '/feedback' },
+          { text: '玩家举报', link: '/report' }
+        ]
+      },
+      {
         text: '🎮 游玩教程',
+        collapsed: true,
         items: [
           { text: '教程总览', link: '/guide/' },
           { text: '连接与进服', link: '/join' },
@@ -112,6 +107,7 @@ export default defineConfig({
       },
       {
         text: '信息公示',
+        collapsed: true,
         items: [
           { text: '处罚公示', link: 'http://110.42.109.24:42008/penalties', target: '_blank', rel: 'noreferrer' },
           { text: '链接公示', link: '/lj' }
@@ -119,11 +115,10 @@ export default defineConfig({
       },
       {
         text: '附加内容',
+        collapsed: true,
         items: [
           { text: '网页平台入口', link: 'http://110.42.109.24:42009/', target: '_blank', rel: 'noreferrer' },
           { text: '网页地图入口', link: 'http://110.42.109.24:42007/', target: '_blank', rel: 'noreferrer' },
-          { text: '玩家举报', link: '/report' },
-          { text: '意见反馈', link: '/feedback' },
           { text: '赞助列表', link: '/zanzhu' },
           { text: '管理团队', link: '/team' },
           { text: '往昔影像', link: '/picture' },
