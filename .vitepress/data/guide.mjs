@@ -204,6 +204,8 @@ export const commands = [
   { cmd: '/titleshop', group: '菜单与设置', desc: '打开称号商店：购买、佩戴称号' },
   { cmd: '/web', group: '菜单与设置', desc: '注册 / 管理网页平台账号', note: 'WebHub：http://110.42.109.24:42009/；同一账号可登录网页地图 http://110.42.109.24:42007/' },
   { cmd: '/notice', group: '菜单与设置', desc: '查看服务器公告', note: '进服会自动弹出；可在公告界面关闭自动弹出' },
+  { cmd: '/rules', group: '菜单与设置', desc: '领取《JUNCRAFT 玩家守则》书本', note: '也可以在 /menu → 设置 → 玩家守则 打开' },
+  { cmd: '/guide', group: '菜单与设置', desc: '打开游戏教程目录（领取章节书本）', note: '覆盖游戏内玩法；游戏外玩法给官网链接' },
 
   // 传送与位置
   { cmd: '/home', group: '传送与位置', desc: '打开家园菜单，前往个人传送点' },
