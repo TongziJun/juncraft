@@ -55,7 +55,7 @@ export default defineConfig({
         items: [{ text: '首页', link: '/' }]
       },
       {
-        text: '2027 新年庆典',
+        text: '新年庆典',
         items: [
           { text: '庆典活动', link: '/event' },
           { text: '服务器信息', link: '/join' },
@@ -66,7 +66,7 @@ export default defineConfig({
         ]
       },
       {
-        text: '🎮 游玩教程',
+        text: '游玩教程',
         items: [
           { text: '教程总览', link: '/guide/' },
           { text: '连接与进服', link: '/join' },
