@@ -191,7 +191,7 @@ export const gameGroups = [
 
 // 生存服指令 —— 只收录据当前服务端配置/源码确认已注册、且模块处于开启状态的指令。
 // 「说明」列写使用要点或限制；禁用中的模块（如 /hub）不列入。
-// 数据来自：plugins/JMENU、YEssential、ULand、ShoppingMall、Ranking、duel、IKDungeon、
+// 数据来自：plugins/JMENU、UEssential、JUNCRAFTAddon、ULand、ShoppingMall、Ranking、duel、IKDungeon、
 // elevator、OneTitle、CDK、Clocks、IK-WeatherTime、GwHeadShow、CoupleSystem 等。
 export const commands = [
   // 菜单与设置
