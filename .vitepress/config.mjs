@@ -44,10 +44,8 @@ export default defineConfig({
         ]
       },
       { text: '社区公告', link: '/notice' },
-      {
-        text: '玩家举报',
-        link: 'https://docs.qq.com/form/page/DR1FOUE5FUmRUY0Ju'
-      }
+      { text: '玩家举报', link: '/report' },
+      { text: '意见反馈', link: '/feedback' }
     ],
 
     sidebar: [
@@ -114,10 +112,8 @@ export default defineConfig({
       {
         text: '附加内容',
         items: [
-          {
-            text: '玩家举报',
-            link: 'https://docs.qq.com/form/page/DR1FOUE5FUmRUY0Ju'
-          },
+          { text: '玩家举报', link: '/report' },
+          { text: '意见反馈', link: '/feedback' },
           { text: '赞助列表', link: '/zanzhu' },
           { text: '管理团队', link: '/team' },
           { text: '往昔影像', link: '/picture' },

@@ -27,7 +27,8 @@
 ### ✨ 服务与反馈
 | 链接名称 | 直达地址 | 适用场景 |
 |:---:|:---:|:---:|
-| **📝 反馈举报问卷** | [腾讯问卷](https://docs.qq.com/form/page/DR1FOUE5FUmRUY0Ju) | 提交漏洞、举报违规、意见反馈 |
+| **🛡️ 玩家举报** | [反馈中心 · 举报](http://play.juncraft.xyz:42008/report) | 举报外挂、辱骂、破坏等违规行为 |
+| **💬 意见反馈** | [反馈中心 · 反馈](http://play.juncraft.xyz:42008/feedback) | 提交漏洞、建议、投诉与体验反馈 |
 | **🤖 人机客服** | [QQ智能客服](https://ima.qq.com/wiki/?shareId=182c8ca87cf91034012f9b39e01cf7582a5585d1e60a169a0b51dfc3de88137b) | 自助咨询、常见问题解答 |
 
 ### 👥 管理相关
