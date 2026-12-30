@@ -4,7 +4,7 @@
 
 当前站点主题：**2027 新年庆典**（限时特别活动），使用 [VitePress](https://vitepress.dev) 构建，托管在 GitHub Pages（自定义域名 `mc.juncraft.xyz`）。
 
-- 活动服务器：`110.42.109.24`，端口 `42001`，基岩版 Minecraft（最新版本）
+- 活动服务器：`110.42.109.24`，端口 `42001`，基岩版 Minecraft 1.26.60
 
 ## 目录结构
 
@@ -13,13 +13,21 @@
 ├── .github/workflows/deploy.yml   # 自动构建与部署工作流
 ├── .vitepress/
 │   ├── config.mjs                 # 站点配置：标题、导航、侧边栏、搜索、页脚、404
+│   ├── data/guide.mjs             # 游玩教程单一数据源：三服、11 个游戏、指令表、新手清单
 │   └── theme/
-│       ├── index.js               # 主题入口（注册顶部横幅与倒计时组件）
+│       ├── index.js               # 主题入口（注册全局组件）
 │       ├── style.css              # 新年主题：中国红 + 鎏金配色与节日元素
+│       ├── guide.css              # 游玩教程页面公共样式
 │       └── components/
 │           ├── NewYearBanner.vue  # 全站顶部庆典横幅
 │           ├── Countdown.vue      # 庆典倒计时组件
-│           └── RankBoard.vue      # 活动积分榜（总榜 / 分榜 + 自动刷新）
+│           ├── RankBoard.vue      # 活动积分榜（小游戏榜 + 自动刷新）
+│           ├── CopyValue.vue      # 点击复制
+│           ├── CommandTable.vue   # 可搜索/分类筛选/复制的指令表
+│           ├── GameCards.vue      # 小游戏图鉴（按人数分组筛选）
+│           ├── ServerCards.vue    # 三服服务器卡片
+│           ├── GuideChecklist.vue # 新手清单（localStorage 本地进度）
+│           └── GuideMeta.vue      # 页脚「核对日期」说明
 ├── public/                        # 静态资源（原样拷贝到站点根目录）
 │   ├── images/                    # 站点图片（本地化，不依赖外部图床）
 │   ├── rank/data.json             # 积分榜数据（默认静态快照，可换成外部接口）
@@ -28,9 +36,16 @@
 │   └── .nojekyll                  # 关闭 Jekyll 处理
 ├── index.md                       # 首页（庆典主题）
 ├── event.md                       # ⭐ 庆典活动页：流程 / 规则 / 奖励
-├── rank.md                        # 活动积分榜页面（总榜 / 生存 / 小游戏）
+├── rank.md                        # 小游戏积分榜页面
 ├── player-rules.md                # 玩家大会订立的《玩家规则》公示页（独立于管理条例）
 ├── join.md                        # 服务器连接指南（110.42.109.24:42001）
+├── guide/                         # 🎮 游玩教程（20 页）
+│   ├── index.md                   # 教程总览 / 新手清单
+│   ├── lobby.md                   # 大厅指南
+│   ├── survival/                  # 生存服 5 页：index / commands / land / economy / activities
+│   ├── minigame/                  # 小游戏总览 + games/ 下 11 个玩法详情页
+│   ├── faq.md                     # 常见问题（现象→原因→解决）
+│   └── cheatsheet.md              # 一页速查卡
 ├── notice.md, tos.md, optos.md    # 公告与规范
 ├── lj.md, team.md, picture.md     # 链接公示 / 管理团队 / 往昔影像
 ├── zanzhu.md, builder.md          # 赞助榜 / 田园筑梦（存档）
@@ -60,6 +75,35 @@
 **改服务器地址/端口**：`join.md` 与首页 `index.md`（特性卡「服务器信息」、tagline），以及 `.vitepress/theme/components/NewYearBanner.vue`、`.vitepress/config.mjs` 的 `description`。
 
 **新增页面**：新建 `xxx.md`，再到 `config.mjs` 的 `nav` / `sidebar` 里加一项即可。
+
+## 游玩教程维护（改服务端后请看这里）
+
+教程页在 `guide/`，由两部分组成：
+
+1. **数据**：`.vitepress/data/guide.mjs` 里的 `servers`（三服地址/端口/人数）、`games`（11 个游戏与人数分组）、
+   `commands`（生存服指令表）、`checklist`（新手清单）。端口、游戏名单、指令等优先改这里，
+   相关页面与组件会自动跟着变。
+2. **页面**：`guide/` 下的 Markdown。改了服务端玩法/价格/规则后，同步改对应页面里的说明文字。
+
+**核对日期**：`guide.mjs` 顶部的 `verifiedAt`（当前 `2026-12-30`）会显示在几乎每个教程页底部的 `<GuideMeta />` 里。
+每次核对完服务端配置后记得更新它。
+
+**已知的「暂未开放」项（写作时别写成可用）**：按 2026-12-30 的 `survival/plugins/YEssential/Config/config.json`，
+`/rtp`、`/tpa`、`/hub`、`/notice`、`/rp` 对应的模块是关闭的；`guide/survival/` 与 `guide/faq.md` 已按此说明。
+服务端未来开启后，请同步改教程并把对应指令加回 `guide.mjs` 的 `commands`。
+
+**不要公开的内容**：管理指令（如 `/fear:startgame`、`fear:dev`、`fear:reloadmap`、`/backup`、`/restore`）、
+内部端口（9001 / 8787 / 8788 / 9010）、ConnectKey/Token、服务器文件路径、rank-service 接入文档。
+`config.mjs` 的 `srcExclude` 已把 `rank-service/**` 排除在站点构建外。
+
+**新增小游戏**：在 `guide.mjs` 的 `games` 里加一条（`id`、`name`、`en`、`players`、`minPlayers`、`groups`、`tags`、
+`summary`、`path`），新建 `guide/minigame/games/<id>.md`，并在 `config.mjs` 的 sidebar 里加链接。
+
+**新增/修改组件**：组件在 `.vitepress/theme/components/`，注册在 `.vitepress/theme/index.js` 的 `enhanceApp` 里，
+页面里直接写 `<CopyValue text="..." />` 这样的标签即可。
+
+**改完验证**：`node node_modules/vitepress/bin/vitepress.js build`（本机可用 `_tools\\node\\node-v22.12.0-win-x64\\node.exe`），
+确认构建通过；本地 `docs:preview` 逐页看一遍桌面与手机宽度。
 
 ## 活动积分排行榜接入
 

@@ -2,9 +2,16 @@
 import { h } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import './style.css'
+import './guide.css'
 import NewYearBanner from './components/NewYearBanner.vue'
 import Countdown from './components/Countdown.vue'
 import RankBoard from './components/RankBoard.vue'
+import CopyValue from './components/CopyValue.vue'
+import GameCards from './components/GameCards.vue'
+import GuideChecklist from './components/GuideChecklist.vue'
+import GuideMeta from './components/GuideMeta.vue'
+import ServerCards from './components/ServerCards.vue'
+import CommandTable from './components/CommandTable.vue'
 
 /** @type {import('vitepress').Theme} */
 export default {
@@ -20,5 +27,12 @@ export default {
     app.component('Countdown', Countdown)
     // 在 md 里直接使用 <RankBoard />
     app.component('RankBoard', RankBoard)
+    // 游玩教程用的公共组件
+    app.component('CopyValue', CopyValue)
+    app.component('GameCards', GameCards)
+    app.component('GuideChecklist', GuideChecklist)
+    app.component('GuideMeta', GuideMeta)
+    app.component('ServerCards', ServerCards)
+    app.component('CommandTable', CommandTable)
   }
 }

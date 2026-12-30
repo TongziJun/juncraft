@@ -31,7 +31,7 @@ features:
 
   - icon: 🎮
     title: 服务器信息
-    details: 地址：110.42.109.24<br>大厅 42001 · 生存 42003 · 小游戏 42006<br>版本：基岩版 1.26.60<br>三服互通已恢复（2026.12.27 重启）
+    details: 地址：110.42.109.24<br>大厅 42001 · 生存 42003 · 小游戏 42006<br>版本：基岩版 1.26.60<br>进大厅后点 NPC 或 /menu 选服
     link: /join
     linkText: 连接指南
 
@@ -81,3 +81,30 @@ features:
 3. 保存并进入大厅，通过 NPC 或 `/menu` 前往生存 / 小游戏。
 
 [➡️ 查看完整连接指南](/join)
+
+### 📚 不会玩？看游玩教程
+
+<div class="jf-route-grid">
+  <a class="jf-route" href="/guide/">
+    <span class="jf-route__step">START HERE</span>
+    <span class="jf-route__title">🎮 教程总览</span>
+    <span class="jf-route__desc">三服怎么去、先玩什么、新手清单，从这里开始。</span>
+  </a>
+  <a class="jf-route" href="/guide/lobby">
+    <span class="jf-route__step">大厅</span>
+    <span class="jf-route__title">🏮 大厅指南</span>
+    <span class="jf-route__desc">传送 NPC、/menu、答题 +2、签到 +5、烟花时间。</span>
+  </a>
+  <a class="jf-route" href="/guide/survival/">
+    <span class="jf-route__step">生存服</span>
+    <span class="jf-route__title">🌲 生存服入门</span>
+    <span class="jf-route__desc">新手礼包、3000 金币、/menu、领地、商店与家园。</span>
+  </a>
+  <a class="jf-route" href="/guide/minigame/">
+    <span class="jf-route__step">小游戏服</span>
+    <span class="jf-route__title">🎲 11 个玩法</span>
+    <span class="jf-route__desc">跑酷、扫雷、躲猫猫、黑手党……每个都有详细教程。</span>
+  </a>
+</div>
+
+[➡️ 打开游玩教程总览](/guide/) · [❓ 常见问题](/guide/faq) · [📌 一页速查卡](/guide/cheatsheet)

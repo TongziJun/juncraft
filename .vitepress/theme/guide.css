@@ -1,0 +1,150 @@
+/**
+ * 游玩教程 · 页面级公共样式
+ * 组件自身样式写在各自的 .vue 文件里；这里只放 markdown 里复用的类。
+ */
+
+/* 小徽章 / 标签 */
+.jf-pill {
+  display: inline-block;
+  padding: 0 7px;
+  border: 1px solid var(--vp-c-brand-soft);
+  border-radius: 999px;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+.jf-pill--soft {
+  border-color: var(--vp-c-divider);
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-3);
+  font-weight: 400;
+}
+
+/* 页面开头的引导语 */
+.jf-lead {
+  margin: 10px 0 18px;
+  color: var(--vp-c-text-2);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.jf-lead strong {
+  color: var(--vp-c-text-1);
+}
+
+/* 页面开头的一排标签（人数、类型等） */
+.jf-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 16px;
+}
+
+/* 首页 / hub：新手路线卡片 */
+.jf-route-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.jf-route {
+  display: block;
+  padding: 16px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+  transition:
+    border-color 0.2s,
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.jf-route:hover {
+  border-color: var(--vp-c-brand-2);
+  box-shadow: 0 10px 22px -16px rgba(198, 40, 40, 0.55);
+  transform: translateY(-2px);
+}
+
+.jf-route__step {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--vp-c-brand-1);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.jf-route__title {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.jf-route__desc {
+  display: block;
+  color: var(--vp-c-text-2);
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+/* 页内「下一步」导航块 */
+.jf-next {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 26px 0 0;
+}
+
+.jf-next a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 14px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 999px;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-brand-1);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s;
+}
+
+.jf-next a:hover {
+  border-color: var(--vp-c-brand-2);
+  background: var(--vp-c-brand-soft);
+}
+
+/* 游戏详情页的「一览」小表：左列窄 */
+.jf-kv {
+  width: 100%;
+}
+
+.jf-kv th {
+  width: 30%;
+  white-space: nowrap;
+}
+
+/* 正文里的短提示（比提示框轻） */
+.jf-hint {
+  margin: 12px 0;
+  color: var(--vp-c-text-3);
+  font-size: 12.5px;
+  line-height: 1.7;
+}
+
+@media (max-width: 640px) {
+  .jf-lead {
+    font-size: 14px;
+  }
+}

@@ -21,7 +21,8 @@ export default defineConfig({
   sitemap: { hostname: 'https://mc.juncraft.xyz' },
 
   // README.md 是仓库说明，不作为站点页面参与构建
-  srcExclude: ['README.md'],
+  // rank-service 下是积分服务的接入文档，只给运维看，不应被编进公开站点
+  srcExclude: ['README.md', 'rank-service/**'],
 
   markdown: {
     image: { lazyLoading: true }
@@ -32,6 +33,7 @@ export default defineConfig({
       { text: '首页', link: '/' },
       { text: '庆典活动', link: '/event' },
       { text: '服务器信息', link: '/join' },
+      { text: '游玩教程', link: '/guide/' },
       { text: '排行榜', link: '/rank' },
       {
         text: '规则',
@@ -61,6 +63,45 @@ export default defineConfig({
           { text: '管理条例', link: '/tos' },
           { text: '玩家规则', link: '/player-rules' },
           { text: '管理规范', link: '/optos' }
+        ]
+      },
+      {
+        text: '🎮 游玩教程',
+        items: [
+          { text: '教程总览', link: '/guide/' },
+          { text: '连接与进服', link: '/join' },
+          { text: '大厅指南', link: '/guide/lobby' },
+          {
+            text: '生存服',
+            collapsed: false,
+            items: [
+              { text: '生存服入门', link: '/guide/survival/' },
+              { text: '指令速查', link: '/guide/survival/commands' },
+              { text: '领地系统', link: '/guide/survival/land' },
+              { text: '金币与商店', link: '/guide/survival/economy' },
+              { text: '决斗 · 副本 · 更多', link: '/guide/survival/activities' }
+            ]
+          },
+          {
+            text: '小游戏服',
+            collapsed: false,
+            items: [
+              { text: '玩法总览', link: '/guide/minigame/' },
+              { text: '跑酷', link: '/guide/minigame/games/parkour' },
+              { text: '扫雷', link: '/guide/minigame/games/minefield' },
+              { text: '邪恶之鸡', link: '/guide/minigame/games/evilchicken' },
+              { text: '坠落挑战', link: '/guide/minigame/games/dropper' },
+              { text: '鱿鱼游戏', link: '/guide/minigame/games/squidgame' },
+              { text: '躲猫猫 · 怪物', link: '/guide/minigame/games/hns-mobs' },
+              { text: '躲猫猫 · 小人国', link: '/guide/minigame/games/hnsl' },
+              { text: '弓箭大战', link: '/guide/minigame/games/boww' },
+              { text: '宾果', link: '/guide/minigame/games/bingo' },
+              { text: '谋杀之谜', link: '/guide/minigame/games/mm' },
+              { text: '黑手党', link: '/guide/minigame/games/mafia' }
+            ]
+          },
+          { text: '常见问题', link: '/guide/faq' },
+          { text: '一页速查卡', link: '/guide/cheatsheet' }
         ]
       },
       {
