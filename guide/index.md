@@ -63,7 +63,7 @@ description: JUNCRAFT 三服游玩教程总览：连接大厅、认识三服，�
 | [生存服入门](/guide/survival/) | 刚进服干什么、新手礼包、菜单地图 |
 | [生存指令速查](/guide/survival/commands) | 可搜索、可复制的指令表 |
 | [领地系统](/guide/survival/land) | `/land` 圈地、购买、权限与费用 |
-| [国家政权](/guide/survival/country) | 建立国家、元首称谓、公民与国家政务、国家领土 |
+| [国家政权](/guide/survival/country) | 建立国家、元首称谓、官员任免、国家政令、国策、公民与国家政务、国家领土 |
 | [网页地图](/guide/survival/webmap) | 网页地图地址、WebHub 账号登录、个人领地/国家领土切换 |
 | [金币与商店](/guide/survival/economy) | 金币来源、`/sm` 商店、回收、钱包、签到 |
 | [邮件系统](/guide/survival/mail) | `/mail` 写信、金币与物品附件、费用、撤回与系统邮件 |
