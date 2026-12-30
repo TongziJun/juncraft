@@ -3,9 +3,9 @@ import { defineConfig } from 'vitepress'
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   lang: 'zh-CN',
-  title: 'JUNCRAFT · 2027 新年庆典',
+  title: 'JUNCRAFT · 基岩版社区服务器',
   description:
-    'JUNCRAFT 2027 新年庆典 · 基岩版特别活动服务器。地址 juncraft.xyz，端口 42001，欢迎回家过年！',
+    'JUNCRAFT 基岩版社区服务器 · 大厅、生存、小游戏三服互通。地址 110.42.109.24，大厅端口 42001。',
 
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
@@ -30,7 +30,7 @@ export default defineConfig({
 
   themeConfig: {
     nav: [
-      { text: '庆典活动', link: '/event' },
+      { text: '服务器特色', link: '/features' },
       { text: '加入我们', link: '/join' },
       { text: '积分排行', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
       { text: '意见反馈', link: '/feedback-center' }
@@ -41,14 +41,15 @@ export default defineConfig({
         items: [{ text: '首页', link: '/' }, { text: '更新日志', link: '/updates' }]
       },
       {
-        text: '2027 新年庆典',
+        text: '服务器',
         items: [
-          { text: '庆典活动', link: '/event' },
+          { text: '服务器特色', link: '/features' },
           { text: '加入我们', link: '/join' },
           { text: '积分排行', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
           { text: '管理条例', link: '/tos' },
           { text: '玩家规则', link: '/player-rules' },
-          { text: '管理规范', link: '/optos' }
+          { text: '管理规范', link: '/optos' },
+          { text: '管理团队', link: '/team' }
         ]
       },
       {
@@ -120,7 +121,6 @@ export default defineConfig({
           { text: '网页平台入口', link: 'http://110.42.109.24:42009/', target: '_blank', rel: 'noreferrer' },
           { text: '网页地图入口', link: 'http://110.42.109.24:42007/', target: '_blank', rel: 'noreferrer' },
           { text: '赞助列表', link: '/zanzhu' },
-          { text: '管理团队', link: '/team' },
           { text: '往昔影像', link: '/picture' },
           { text: '田园筑梦', link: '/builder' }
         ]
@@ -169,7 +169,7 @@ export default defineConfig({
     },
 
     footer: {
-      message: 'JUNCRAFT 2027 新年庆典 · 限时特别活动服务器',
+      message: 'JUNCRAFT · 大厅 / 生存 / 小游戏 · 基岩版社区服务器',
       copyright: 'Copyright © 2023-2027 JUNCRAFT 管理组'
     },
 
