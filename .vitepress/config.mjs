@@ -34,7 +34,7 @@ export default defineConfig({
       { text: '庆典活动', link: '/event' },
       { text: '服务器信息', link: '/join' },
       { text: '游玩教程', link: '/guide/' },
-      { text: '积分排行', link: '/rank' },
+      { text: '新春专栏', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
       { text: '更新日志', link: '/updates' },
       {
         text: '游戏规则',
@@ -59,7 +59,7 @@ export default defineConfig({
         items: [
           { text: '庆典活动', link: '/event' },
           { text: '服务器信息', link: '/join' },
-          { text: '活动积分榜', link: '/rank' },
+          { text: '新春专栏 · 积分榜', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
           { text: '管理条例', link: '/tos' },
           { text: '玩家规则', link: '/player-rules' },
           { text: '管理规范', link: '/optos' }

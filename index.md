@@ -51,10 +51,10 @@ features:
     linkText: 活动规则
 
   - icon: 🏅
-    title: 小游戏积分榜
-    details: 小游戏服玩家数据换算积分<br>仅用于本次活动排名，非服务器货币<br>积分服务接入中，当前暂无数据
-    link: /rank
-    linkText: 查看排行榜
+    title: 新春专栏 · 积分榜
+    details: 小游戏 / 生存 / 大厅三处联动<br>活动列表 · 积分公示 · 计分规则<br>每 30 秒自动刷新
+    link: http://110.42.109.24:42005/
+    linkText: 打开新春专栏
 
   - icon: 📜
     title: 加入须知

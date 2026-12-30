@@ -206,6 +206,7 @@ export const commands = [
   { cmd: '/notice', group: '菜单与设置', desc: '查看服务器公告', note: '进服会自动弹出；可在公告界面关闭自动弹出' },
   { cmd: '/rules', group: '菜单与设置', desc: '领取《JUNCRAFT 玩家守则》书本', note: '也可以在 /menu → 设置 → 玩家守则 打开' },
   { cmd: '/guide', group: '菜单与设置', desc: '打开游戏教程目录（领取章节书本）', note: '覆盖游戏内玩法；游戏外玩法给官网链接' },
+  { cmd: '/spring', group: '菜单与设置', desc: '查看 2027 新春专栏与积分榜网址', note: '也可直接在浏览器打开 http://110.42.109.24:42005/' },
 
   // 传送与位置
   { cmd: '/home', group: '传送与位置', desc: '打开家园菜单，前往个人传送点' },
