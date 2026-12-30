@@ -27,19 +27,19 @@ description: JUNCRAFT 一页速查卡：三服地址端口、大厅与生存服�
 | 大厅：回出生点 | `/spawn` |
 | 生存：主菜单（右键「菌菜单」钟表同效） | `/menu` 或 `/cd` |
 | 生存：菜单钟表（进服自动给） | 右键「菌菜单」钟表，或 `/clock` |
-| 生存：商店 / 钱包 / 签到 / 称号 | `/sm` / `/moneygui` / `/sign` / `/titleshop` |
+| 生存：商店 / 钱包 / 签到 / 称号 | `/sm` / `/wallet` / `/sign` / `/titleshop` |
 | 生存：领地管理 / 圈地 / 购买 | `/land` → `/land mode 2d`（木锄选点）→ `/land buy` |
 | 生存：家园 / 公共传送 / 回死亡点 | `/home` / `/warp` / `/back` |
 | 生存：跨服回大厅 | `/servers` → 选「大厅」 |
-| 生存：随机传送 / 玩家互传 | `/rtp` / `/tpa`（`/tpayes` 同意 · `/tpano` 拒绝） |
-| 生存：公告 / 红包 | `/notice` / `/rp`（`/rphelp` 看用法） |
+| 生存：随机传送 / 玩家互传 | `/tpr` / `/tpa`（`/ac` 同意 · `/de` 拒绝） |
+| 生存：公告 / 钱包与红包 | `/notice` / `/wallet` |
 | 生存：决斗 / 副本 | `/duel` / `/ikfb` |
 | 生存：邮件 / 好友 / 黑名单 | `/mail` / `/friends` / `/myblacklist` |
 | 生存：投票清理 / 管理员清理 | `/clean` / `/cleanadmin` |
 | 生存：网页平台账号 / 网站 | `/web` / `http://110.42.109.24:42009/` |
 | 小游戏：返回 FearCube 主大厅 | `/fear:lobby` 或 `/fear:hub` |
 
-> 生存的 `/hub` 回城模块仍关闭；回大厅用 `/servers`，回家用 `/home`。`/rtp`、`/tpa`、`/notice`、`/rp` 现已开放；`/menu` →「传送」→「在线玩家」也可以传送到玩家身边。
+> 回大厅用 `/servers`，回家用 `/home`。`/tpr`、`/tpa`、`/notice` 与钱包/红包 `/wallet` 现已开放；国度用 `/guodu`，网页地图见 http://110.42.109.24:42007/ ；`/menu` →「传送」→「在线玩家」也可以传送到玩家身边。
 > 更全的指令 → [生存指令速查](/guide/survival/commands)。
 
 ## 🎲 11 个小游戏（按大厅分组）

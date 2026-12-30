@@ -63,6 +63,8 @@ description: JUNCRAFT 2027 新年庆典三服游玩教程总览：连接大厅�
 | [生存服入门](/guide/survival/) | 刚进服干什么、新手礼包、菜单地图 |
 | [生存指令速查](/guide/survival/commands) | 可搜索、可复制的指令表 |
 | [领地系统](/guide/survival/land) | `/land` 圈地、购买、权限与费用 |
+| [国度系统](/guide/survival/country) | 创建国度、国主官职名、成员管理与 ULand 领地联动 |
+| [网页地图](/guide/survival/webmap) | 网页地图地址、WebHub 账号登录、领地/国度范围切换 |
 | [金币与商店](/guide/survival/economy) | 金币来源、`/sm` 商店、回收、钱包、签到 |
 | [邮件系统](/guide/survival/mail) | `/mail` 写信、金币与物品附件、费用、撤回与系统邮件 |
 | [好友与黑名单](/guide/survival/social) | `/friends` 好友申请与私信、`/myblacklist` 拉黑与解除 |

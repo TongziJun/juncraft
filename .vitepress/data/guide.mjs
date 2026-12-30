@@ -202,7 +202,7 @@ export const commands = [
   { cmd: '/changewt', group: '菜单与设置', desc: '花费金币改变天气', note: '费用以游戏内界面为准' },
   { cmd: '/cdk', group: '菜单与设置', desc: '输入 CDK 兑换码领取奖励' },
   { cmd: '/titleshop', group: '菜单与设置', desc: '打开称号商店：购买、佩戴称号' },
-  { cmd: '/web', group: '菜单与设置', desc: '注册 / 管理网页平台账号', note: '网页平台：http://110.42.109.24:42009/' },
+  { cmd: '/web', group: '菜单与设置', desc: '注册 / 管理网页平台账号', note: 'WebHub：http://110.42.109.24:42009/；同一账号可登录网页地图 http://110.42.109.24:42007/' },
   { cmd: '/notice', group: '菜单与设置', desc: '查看服务器公告', note: '进服会自动弹出；可在公告界面关闭自动弹出' },
 
   // 传送与位置
@@ -210,12 +210,14 @@ export const commands = [
   { cmd: '/warp', group: '传送与位置', desc: '打开公共传送点列表' },
   { cmd: '/servers', group: '传送与位置', desc: '打开跨服菜单', note: '从生存服可前往大厅、小游戏服' },
   { cmd: '/back', group: '传送与位置', desc: '回到上次死亡的位置' },
-  { cmd: '/deathlog', group: '传送与位置', desc: '查看自己的死亡记录' },
   { cmd: '/suicide', group: '传送与位置', desc: '快速回到出生点', note: '慎用；会按死亡处理' },
-  { cmd: '/rtp', group: '传送与位置', desc: '随机传送到安全位置', note: '100 ~ 5000 格 · 50 金币 · 冷却 300 秒' },
+  { cmd: '/tpr', group: '传送与位置', desc: '随机传送到安全位置', note: '±5000 格 · 50 金币 · 冷却 300 秒 · 支持主世界/下界/末地' },
   { cmd: '/tpa', group: '传送与位置', desc: '打开互传系统：传送给玩家 / 邀请传送 / 偏好', note: '1 金币/次 · 请求 60 秒内有效' },
-  { cmd: '/tpayes', group: '传送与位置', desc: '同意收到的传送请求' },
-  { cmd: '/tpano', group: '传送与位置', desc: '拒绝收到的传送请求' },
+  { cmd: '/ac', group: '传送与位置', desc: '同意收到的传送请求' },
+  { cmd: '/de', group: '传送与位置', desc: '拒绝收到的传送请求' },
+  { cmd: '/tpacancel', group: '传送与位置', desc: '取消自己发出的传送请求' },
+  { cmd: '/tpaset', group: '传送与位置', desc: '开启或关闭接收传送请求' },
+  { cmd: '/tps', group: '传送与位置', desc: '查询服务器当前 TPS' },
 
   // 领地（ULand）
   { cmd: '/land', group: '领地', desc: '打开 ULand 领地管理主菜单' },
@@ -234,6 +236,16 @@ export const commands = [
   { cmd: '/land list', group: '领地', desc: '查看我的领地列表' },
   { cmd: '/land help', group: '领地', desc: '查看领地指令帮助' },
 
+  // 国度（orgEX 2.1.0）
+  { cmd: '/guodu gui', group: '国度', desc: '打开国度主菜单（原 /orgex 仍兼容）', note: '旧命令 /orgex gui 仍可使用' },
+  { cmd: '/guodu my', group: '国度', desc: '打开我的国度管理' },
+  { cmd: '/guodu gh', group: '国度', desc: '进入我的国度；未加入时浏览所有国度' },
+  { cmd: '/orgrank', group: '国度', desc: '查看国度排行榜' },
+
+  // 网页地图
+  { cmd: '/bdslm', group: '网页地图', desc: '查看网页地图与 WebHub 账号说明' },
+  { cmd: '/slmrender', group: '网页地图', desc: '手动重新渲染卫星地图', note: '需要 GameMasters；普通玩家无需使用' },
+
   // 经济与商店
   { cmd: '/sm', group: '经济与商店', desc: '打开商店主菜单' },
   { cmd: '/smgf', group: '经济与商店', desc: '直接打开官方商店' },
@@ -241,7 +253,7 @@ export const commands = [
   { cmd: '/smsc', group: '经济与商店', desc: '打开玩家市场' },
   { cmd: '/smss', group: '经济与商店', desc: '打开商品搜索' },
   { cmd: '/smpr', group: '经济与商店', desc: '打开求购页面' },
-  { cmd: '/moneygui', group: '经济与商店', desc: '打开钱包：查看余额、转账等' },
+  { cmd: '/wallet', group: '经济与商店', desc: '打开 LLMoney 钱包：余额、转账、红包' },
   { cmd: '/sign', group: '经济与商店', desc: '打开每日签到界面' },
   { cmd: '/ranking', group: '经济与商店', desc: '打开排行榜（财富、在线时长、挖掘等）' },
   { cmd: '/ranking money', group: '经济与商店', desc: '直接查看金币排行榜' },
@@ -256,8 +268,6 @@ export const commands = [
   { cmd: '/myblacklist', group: '玩法与社交', desc: '打开黑名单系统菜单', note: '黑名单上限 50 人' },
   { cmd: '/clean', group: '玩法与社交', desc: '发起 / 参与实体清理投票', note: '默认 30 秒投票；每 10 分钟也会定时清理' },
   { cmd: '/cleanadmin', group: '玩法与社交', desc: '管理员立即清理实体', note: '/cleanadmin analyse 打开实体占用分析面板' },
-  { cmd: '/rp', group: '玩法与社交', desc: '红包：发送 / 领取 / 列表 / 记录', note: '/rp send <总金额> <个数> [玩家名] [祝福语] [random|average]' },
-  { cmd: '/rphelp', group: '玩法与社交', desc: '查看红包使用帮助' }
 ]
 
 export const checklist = [

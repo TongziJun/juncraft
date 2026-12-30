@@ -35,6 +35,7 @@ export default defineConfig({
       { text: '服务器信息', link: '/join' },
       { text: '游玩教程', link: '/guide/' },
       { text: '积分排行', link: '/rank' },
+      { text: '更新日志', link: '/updates' },
       {
         text: '游戏规则',
         items: [
@@ -51,7 +52,7 @@ export default defineConfig({
 
     sidebar: [
       {
-        items: [{ text: '首页', link: '/' }]
+        items: [{ text: '首页', link: '/' }, { text: '更新日志', link: '/updates' }]
       },
       {
         text: '2027 新年庆典',
@@ -77,6 +78,8 @@ export default defineConfig({
               { text: '生存服入门', link: '/guide/survival/' },
               { text: '指令速查', link: '/guide/survival/commands' },
               { text: '领地系统', link: '/guide/survival/land' },
+              { text: '国度系统', link: '/guide/survival/country' },
+              { text: '网页地图', link: '/guide/survival/webmap' },
               { text: '金币与商店', link: '/guide/survival/economy' },
               { text: '邮件系统', link: '/guide/survival/mail' },
               { text: '好友与黑名单', link: '/guide/survival/social' },
@@ -118,6 +121,7 @@ export default defineConfig({
         text: '附加内容',
         items: [
           { text: '网页平台入口', link: 'http://110.42.109.24:42009/', target: '_blank', rel: 'noreferrer' },
+          { text: '网页地图入口', link: 'http://110.42.109.24:42007/', target: '_blank', rel: 'noreferrer' },
           { text: '玩家举报', link: '/report' },
           { text: '意见反馈', link: '/feedback' },
           { text: '赞助列表', link: '/zanzhu' },

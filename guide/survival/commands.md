@@ -16,7 +16,8 @@ description: JUNCRAFT 生存服指令大全：菜单、传送、领地 /land、�
 
 ::: tip 2026-12-31 已开放
 邮件 `/mail` · 好友 `/friends` · 黑名单 `/myblacklist` · 投票清理 `/clean` · 网页账号 `/web`
-随机传送 `/rtp` · 玩家互传 `/tpa` · 公告 `/notice` · 红包 `/rp`
+随机传送 `/tpr` · 玩家互传 `/tpa` · 公告 `/notice` · 钱包/红包 `/wallet`
+国度 `/guodu` · 网页地图 `/bdslm`
 :::
 
 ## 📋 指令表（可搜索）
@@ -25,11 +26,11 @@ description: JUNCRAFT 生存服指令大全：菜单、传送、领地 /land、�
 
 ## 🚫 这些入口目前没开
 
-按 **2026-12-31** 的服务端配置，YEssential 的 **`/hub` 回城**模块仍然关闭，对应的「回城传送」按钮暂不可用。
+`/hub` 回城已不再提供（原 YEsssential 模块随插件移除）。
 
 - **想回大厅**：用 `/servers`，在跨服菜单里选「大厅」；
 - **想回家**：用 `/home`；
-- 随机传送 `/rtp`、玩家互传 `/tpa`（`/tpayes` 同意、`/tpano` 拒绝）、公告 `/notice`、红包 `/rp` 现在都已开放，详见上方指令表和[更多玩法](/guide/survival/activities)。
+- 随机传送 `/tpr`、玩家互传 `/tpa`（`/ac` 同意、`/de` 拒绝、`/tpacancel` 取消、`/tpaset` 开关接收）、公告 `/notice`、钱包与红包 `/wallet` 现在都已开放，详见上方指令表和[更多玩法](/guide/survival/activities)。
 
 ## 🔍 找不到指令怎么办
 
