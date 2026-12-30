@@ -30,9 +30,9 @@ export default defineConfig({
 
   themeConfig: {
     nav: [
-      { text: '服务器特色', link: '/features' },
+      { text: '游玩指南', link: '/features' },
       { text: '加入我们', link: '/join' },
-      { text: '积分排行', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
+      { text: '新春庆典', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
       { text: '意见反馈', link: '/feedback-center' }
     ],
 
@@ -43,9 +43,9 @@ export default defineConfig({
       {
         text: '服务器',
         items: [
-          { text: '服务器特色', link: '/features' },
+          { text: '游玩指南', link: '/features' },
           { text: '加入我们', link: '/join' },
-          { text: '积分排行', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
+          { text: '新春庆典', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
           { text: '管理条例', link: '/tos' },
           { text: '玩家规则', link: '/player-rules' },
           { text: '管理规范', link: '/optos' },
@@ -56,7 +56,7 @@ export default defineConfig({
         text: '意见反馈',
         items: [
           { text: '栏目总览', link: '/feedback-center' },
-          { text: '意见与建议', link: '/feedback' },
+          { text: '意见反馈', link: '/feedback' },
           { text: '玩家举报', link: '/report' }
         ]
       },

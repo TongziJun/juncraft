@@ -10,7 +10,7 @@ hero:
       text: 🔌 加入我们
       link: /join
     - theme: alt
-      text: ✨ 服务器特色
+      text: 🧭 游玩指南
       link: /features
     - theme: alt
       text: 🛡️ 玩家守则
@@ -18,37 +18,52 @@ hero:
     - theme: alt
       text: 👥 管理团队
       link: /team
+    - theme: alt
+      text: 💬 官方群聊
+      link: https://qm.qq.com/q/e5Hpz4ElZC
 
 features:
   - icon: ✨
     title: 服务器特色
-    details: 三服互通 · 大厅 / 生存 / 小游戏<br>领地、国度、经济、商店、邮件与社交
+    details: 三服互通 · 大厅 / 生存 / 小游戏<br>领地、国度、经济、商店与社交
     link: /features
     linkText: 查看全部特色
 
   - icon: 🔌
     title: 加入我们
-    details: 110.42.109.24<br>大厅 42001 · 生存 42010 · 小游戏 42006<br>基岩版 1.26.60，IP 直连
+    details: 110.42.109.24（IP 直连）<br>大厅 42001 · 生存 42010<br>小游戏 42006 · 基岩版 1.26.60
     link: /join
     linkText: 连接指南
 
   - icon: 🌐
-    title: 服务器功能
-    details: WebHub 网页平台 · 网页地图<br>意见反馈 · 处罚公示 · 更新日志
+    title: 游戏特色
+    details: 大厅 · 生存 · 小游戏 三服互通<br>网页平台 · 网页地图 · 反馈中心
     link: /guide/webhub
     linkText: 网页平台教程
 
   - icon: 🛡️
     title: 玩家守则
-    details: 《管理条例》《玩家规则》《管理规范》<br>公开规则 · 公开处罚 · 玩家大会
+    details: 管理条例 · 玩家规则 · 管理规范<br>公开规则 · 公开处罚 · 玩家大会
     link: /player-rules
     linkText: 查看玩家规则
+
+  - icon: ⚖️
+    title: 处罚公示
+    details: 管理组公开的处罚记录<br>违规等级 · 处罚理由 · 处罚时间
+    link: http://110.42.109.24:42008/penalties
+    linkText: 查看处罚公示
 
   - icon: 👥
     title: 管理团队
     details: 服主 · 技术 · 合作伙伴<br>建筑师审核 · 社区协调
     link: /team
     linkText: 认识管理团队
+
+  - icon: 📜
+    title: 更新日志
+    details: 官网与服务器的版本更新<br>版本号 · 日期 · 更新内容
+    link: /updates
+    linkText: 查看更新日志
 
   - icon: 🎮
     title: 游玩教程
