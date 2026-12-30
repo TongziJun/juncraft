@@ -4,8 +4,8 @@
 > 官网与游戏内的反馈会进入同一个管理后台，处理进度可用工单编号查询。
 
 <div style="display:flex; flex-wrap:wrap; gap:12px; margin:18px 0 22px;">
-  <a class="VPButton medium brand" href="http://play.juncraft.xyz:42008/feedback" target="_blank" rel="noopener" style="text-decoration:none; padding:12px 22px; border-radius:12px; background:#f5c451; color:#1c1504; font-weight:800;">💬 前往网页反馈</a>
-  <a class="VPButton medium alt" href="http://play.juncraft.xyz:42008/" target="_blank" rel="noopener" style="text-decoration:none; padding:12px 22px; border-radius:12px;">查询处理进度</a>
+  <a class="VPButton medium brand" href="http://110.42.109.24:42008/feedback" target="_blank" rel="noopener" style="text-decoration:none; padding:12px 22px; border-radius:12px; background:#f5c451; color:#1c1504; font-weight:800;">💬 前往网页反馈</a>
+  <a class="VPButton medium alt" href="http://110.42.109.24:42008/" target="_blank" rel="noopener" style="text-decoration:none; padding:12px 22px; border-radius:12px;">查询处理进度</a>
 </div>
 
 ::: tip 游戏内也能反馈
@@ -35,12 +35,12 @@
 1. 提交反馈 → 保存工单编号
 2. 管理组查看 → 评估 / 复现 / 讨论
 3. 状态更新为「处理中 / 已处理 / 已关闭」
-4. 在 [反馈中心首页](http://play.juncraft.xyz:42008/) 用编号查询进度
+4. 在 [反馈中心首页](http://110.42.109.24:42008/) 用编号查询进度
 
 ::: warning 关于举报违规玩家
 本页是**意见与建议反馈**。要举报外挂、辱骂、破坏等违规行为，请使用 [玩家举报页](/report)。
 :::
 
 <div style="margin-top:22px;">
-  <a href="http://play.juncraft.xyz:42008/feedback" target="_blank" rel="noopener">立即提交反馈 →</a>
+  <a href="http://110.42.109.24:42008/feedback" target="_blank" rel="noopener">立即提交反馈 →</a>
 </div>

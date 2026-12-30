@@ -4,8 +4,8 @@
 > 举报会直接进入管理后台；游戏内外共用同一套工单，由服主 / 管理组处理。
 
 <div style="display:flex; flex-wrap:wrap; gap:12px; margin:18px 0 22px;">
-  <a class="VPButton medium brand" href="http://play.juncraft.xyz:42008/report" target="_blank" rel="noopener" style="text-decoration:none; padding:12px 22px; border-radius:12px; background:#f5c451; color:#1c1504; font-weight:800;">🛡️ 前往网页举报</a>
-  <a class="VPButton medium alt" href="http://play.juncraft.xyz:42008/" target="_blank" rel="noopener" style="text-decoration:none; padding:12px 22px; border-radius:12px;">查询处理进度</a>
+  <a class="VPButton medium brand" href="http://110.42.109.24:42008/report" target="_blank" rel="noopener" style="text-decoration:none; padding:12px 22px; border-radius:12px; background:#f5c451; color:#1c1504; font-weight:800;">🛡️ 前往网页举报</a>
+  <a class="VPButton medium alt" href="http://110.42.109.24:42008/" target="_blank" rel="noopener" style="text-decoration:none; padding:12px 22px; border-radius:12px;">查询处理进度</a>
 </div>
 
 ::: tip 游戏内也能举报
@@ -29,7 +29,7 @@
 1. 提交举报 → 获得工单编号（形如 `R-20261230-A1B2C3`），请**保存编号**
 2. 管理组审核 → 调查核实
 3. 状态更新为「处理中 / 已处理 / 已关闭」
-4. 在 [反馈中心首页](http://play.juncraft.xyz:42008/) 的「查询进度」输入编号查看状态
+4. 在 [反馈中心首页](http://110.42.109.24:42008/) 的「查询进度」输入编号查看状态
 
 ## ⚠️ 注意事项
 
@@ -39,5 +39,5 @@
 - 原「腾讯问卷」反馈举报入口已停用，请使用上方的新举报中心
 
 <div style="margin-top:22px;">
-  <a href="http://play.juncraft.xyz:42008/report" target="_blank" rel="noopener">立即举报违规玩家 →</a>
+  <a href="http://110.42.109.24:42008/report" target="_blank" rel="noopener">立即举报违规玩家 →</a>
 </div>
