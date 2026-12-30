@@ -25,6 +25,13 @@ description: JUNCRAFT 官网更新日志：服务器、玩法、官网页面与�
 - 地图界面重新设计：国度统计、图例、点击领地/国度查看详情、20 秒自动刷新。
 - 详细了解：[网页地图教程](/guide/survival/webmap)
 
+### 🛒 网页商店上线（ShoppingMall × WebHub）
+- WebHub 顶部新增 **「生存商店」**：可在网页上搜索并 **购买官方商店商品**、向 **官方回收站出售**、查看 **回收行情**。
+- 价格、库存、扣款、发货、5% 官方店税、回收数量取整均直接复用 ShoppingMall 的游戏内逻辑。
+- 购买/出售需要玩家在生存服 **在线**；网页通过 WebHub 绑定的 XUID 确认本人，物品直接进入/扣除在线角色背包。
+- 网页端不开放玩家自营店铺的上下架/购买，玩家商店仍在游戏内 `/sm` 操作。
+- 详细了解：[网页平台教程 · 生存商店](/guide/webhub#生存商店)
+
 ### 🧰 基础插件更新
 - **UEsssential 1.3.0** 接替原 YEssential 的基础玩法：TPA、TPR、Home、Warp、Back、Suicide、Notice、MOTD 等。
 - 新增 **JUNCRAFTAddon 1.0.0**：找回签到（`/sign`、`/signset`）、PVP 开关（`/pvp`）、跨服菜单（`/servers`），并提供 8788 轻量配置台与举报处罚桥接。
