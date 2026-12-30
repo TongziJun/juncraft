@@ -98,6 +98,9 @@ description: JUNCRAFT 菌工艺生存服新手指南：新手礼包、3000 初�
 - [指令速查](/guide/survival/commands) —— 所有可用指令，可搜索、可复制
 - [领地系统](/guide/survival/land) —— 圈地、费用、成员与权限
 - [金币与商店](/guide/survival/economy) —— 金币怎么来、怎么花
+- [邮件系统](/guide/survival/mail) —— `/mail` 写信、附件、费用与撤回
+- [好友与黑名单](/guide/survival/social) —— `/friends` 好友与私信、`/myblacklist` 黑名单
+- [实体清理](/guide/survival/clean) —— `/clean` 投票清理与保护规则
 - [决斗 · 副本 · 更多](/guide/survival/activities) —— `/duel`、`/ikfb`、电梯、邮件、好友、清理等
 - [网页平台](/guide/webhub) —— `/web` 注册账号、网页聊天、站内信与网页领地
 

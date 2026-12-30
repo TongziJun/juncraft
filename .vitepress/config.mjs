@@ -78,6 +78,9 @@ export default defineConfig({
               { text: '指令速查', link: '/guide/survival/commands' },
               { text: '领地系统', link: '/guide/survival/land' },
               { text: '金币与商店', link: '/guide/survival/economy' },
+              { text: '邮件系统', link: '/guide/survival/mail' },
+              { text: '好友与黑名单', link: '/guide/survival/social' },
+              { text: '实体清理', link: '/guide/survival/clean' },
               { text: '决斗 · 副本 · 更多', link: '/guide/survival/activities' }
             ]
           },

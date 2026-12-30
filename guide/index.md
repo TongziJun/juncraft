@@ -64,6 +64,9 @@ description: JUNCRAFT 2027 新年庆典三服游玩教程总览：连接大厅�
 | [生存指令速查](/guide/survival/commands) | 可搜索、可复制的指令表 |
 | [领地系统](/guide/survival/land) | `/land` 圈地、购买、权限与费用 |
 | [金币与商店](/guide/survival/economy) | 金币来源、`/sm` 商店、回收、钱包、签到 |
+| [邮件系统](/guide/survival/mail) | `/mail` 写信、金币与物品附件、费用、撤回与系统邮件 |
+| [好友与黑名单](/guide/survival/social) | `/friends` 好友申请与私信、`/myblacklist` 拉黑与解除 |
+| [实体清理](/guide/survival/clean) | `/clean` 投票清理、`/cleanadmin` 管理、白名单保护规则 |
 | [决斗 · 副本 · 更多](/guide/survival/activities) | 决斗、副本、电梯与其他小功能 |
 | [网页平台](/guide/webhub) | `/web` 注册网页账号、网页聊天、站内信与网页领地 |
 | [小游戏服总览](/guide/minigame/) | 选择游戏流程、候场、观战、积分说明 |
