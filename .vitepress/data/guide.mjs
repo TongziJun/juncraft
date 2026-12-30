@@ -26,7 +26,7 @@ export const servers = [
     name: '菌工艺 · 生存服',
     subtitle: '生存世界 · 家园 · 经济',
     desc: '老玩家的生存世界：新手礼包、领地、商店、菜单、决斗与副本都在这里。',
-    port: 42003,
+    port: 42010,
     limit: null,
     limitText: '以服内为准',
     guide: '/guide/survival/',
