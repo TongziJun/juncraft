@@ -148,3 +148,13 @@
     font-size: 14px;
   }
 }
+
+/* 顶部导航主标题统一为四字后，中等宽度屏幕（平板 / 小窗口）适当收紧间距，避免导航被挤出屏幕 */
+@media (min-width: 768px) and (max-width: 1279px) {
+  .VPNavBarMenu .VPNavBarMenuLink,
+  .VPNavBarMenu .VPNavBarMenuGroup .button {
+    padding-right: 6px !important;
+    padding-left: 6px !important;
+    font-size: 12.5px !important;
+  }
+}

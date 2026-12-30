@@ -30,22 +30,22 @@ export default defineConfig({
 
   themeConfig: {
     nav: [
-      { text: '首页', link: '/' },
-      { text: '庆典', link: '/event' },
-      { text: '进服', link: '/join' },
-      { text: '教程', link: '/guide/' },
-      { text: '排行', link: '/rank' },
+      { text: '网站首页', link: '/' },
+      { text: '庆典活动', link: '/event' },
+      { text: '服务器信息', link: '/join' },
+      { text: '游玩教程', link: '/guide/' },
+      { text: '积分排行', link: '/rank' },
       {
-        text: '规则',
+        text: '游戏规则',
         items: [
           { text: '管理条例', link: '/tos' },
           { text: '玩家规则', link: '/player-rules' },
           { text: '管理规范', link: '/optos' }
         ]
       },
-      { text: '公告', link: '/notice' },
+      { text: '社区公告', link: '/notice' },
       {
-        text: '举报',
+        text: '玩家举报',
         link: 'https://docs.qq.com/form/page/DR1FOUE5FUmRUY0Ju'
       }
     ],
