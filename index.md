@@ -16,8 +16,8 @@ hero:
       text: 🌐 网页平台
       link: http://110.42.109.24:42009/
     - theme: alt
-      text: 📢 社区公告
-      link: /notice
+      text: ⚖️ 处罚公示
+      link: http://110.42.109.24:42008/penalties
     - theme: alt
       text: 💬 官方群聊
       link: https://qun.qq.com/universal-share/share?ac=1&authKey=3ID4PgpDdKq1Q%2F55ls1NeJqU1IAnFPSXBd%2BsQZdSJBM2twfFWnmxdB5dj1qGFVqb&busi_data=eyJncm91cENvZGUiOiI4Mzc5NDA0NjciLCJ0b2tlbiI6IktZbjJBQ0h1aEdQRWNNSmtqOHp1VW1nSTA5ZU5sZWJwZG9kYnNwWlZ0MlRDU0VsRENsZ0x3bnpNYWsyZmFQNzMiLCJ1aW4iOiIzMjY5OTUzMjMifQ%3D%3D&data=hDPoh39KFgsExrIH5D00tWAvWTKb9y2e2jemCIN2oydfm8CYHfEKdu3KvWnzB4hbL94ZLv8paIUYo9Xz1ZSWjQ&svctype=4&tempid=h5_group_info

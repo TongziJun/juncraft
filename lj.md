@@ -34,7 +34,7 @@
 ### 👥 管理相关
 | 链接名称 | 直达地址 | 适用场景 |
 |:---:|:---:|:---:|
-| **📋 封禁列表** | [腾讯文档](https://docs.qq.com/smartsheet/DR1BkSHNXcXB5UGtL) | 查询封禁记录，确保公正透明 |
+| **📋 处罚公示** | [社区反馈中心 · 处罚公示](http://110.42.109.24:42008/penalties) | 查看处罚结果与历史公告存档 |
 | **🧑‍💼 管理组招新** | [申请问卷](https://docs.qq.com/form/page/DR0hVZ0hGYWhuUGJS) | 申请加入管理团队，共建服务器 |
 | **📊 管理计分公示** | [计分板](https://docs.qq.com/sheet/DR2NuRnRybWtzWVhD) | 查看管理员工作量与评分明细 |
 

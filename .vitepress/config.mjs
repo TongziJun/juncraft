@@ -22,7 +22,7 @@ export default defineConfig({
 
   // README.md 是仓库说明，不作为站点页面参与构建
   // rank-service 下是积分服务的接入文档，只给运维看，不应被编进公开站点
-  srcExclude: ['README.md', 'rank-service/**'],
+  srcExclude: ['README.md', 'rank-service/**', 'notice.md'],
 
   markdown: {
     image: { lazyLoading: true }
@@ -44,7 +44,7 @@ export default defineConfig({
           { text: '管理规范', link: '/optos' }
         ]
       },
-      { text: '社区公告', link: '/notice' },
+      { text: '处罚公示', link: 'http://110.42.109.24:42008/penalties', target: '_blank', rel: 'noreferrer' },
       { text: '玩家举报', link: '/report' },
       { text: '意见反馈', link: '/feedback' },
       { text: '网页平台', link: 'http://110.42.109.24:42009/', target: '_blank', rel: 'noreferrer' }
@@ -113,7 +113,7 @@ export default defineConfig({
       {
         text: '信息公示',
         items: [
-          { text: '社区公告', link: '/notice' },
+          { text: '处罚公示', link: 'http://110.42.109.24:42008/penalties', target: '_blank', rel: 'noreferrer' },
           { text: '链接公示', link: '/lj' }
         ]
       },
