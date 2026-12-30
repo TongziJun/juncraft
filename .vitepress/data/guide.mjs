@@ -262,6 +262,10 @@ export const commands = [
   { cmd: '/duel', group: '玩法与社交', desc: '打开决斗：发起或接受挑战，可下注' },
   { cmd: '/ikfb', group: '玩法与社交', desc: '打开副本入口' },
   { cmd: '/pvp', group: '玩法与社交', desc: '开启或关闭 PVP' },
+
+  // 2027 新春活动
+  { cmd: '/newyearawards', group: '新春活动', desc: '查看 2027 新春活动称号奖励清单与称号 ID' },
+  { cmd: '/newyearaward <玩家名> <称号ID>', group: '新春活动', desc: '给玩家发放活动限定称号奖励', note: '仅 GameMasters；也可用 xuid_<XUID> 指定离线玩家' },
   { cmd: '/couple', group: '玩法与社交', desc: '打开伴侣系统菜单' },
   { cmd: '/mail', group: '玩法与社交', desc: '打开邮件系统：玩家邮件、附件与系统邮件' },
   { cmd: '/friends', group: '玩法与社交', desc: '打开好友系统菜单', note: '好友上限 30 人' },
