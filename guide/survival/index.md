@@ -48,7 +48,7 @@ description: JUNCRAFT 菌工艺生存服新手指南：新手礼包、3000 初�
 | 个人（第一项） | 顶部显示档案与服务器信息；称号、邮件、好友、伴侣、死亡记录、PVP | [更多玩法](/guide/survival/activities) |
 | 传送 | 在线玩家、家园、公共传送点、玩家互传、随机传送、返回死亡点、跨服 | [传送说明](#传送与位置) |
 | 领地 | ULand 领地管理：圈地、领地信息、传送与帮助 | [领地系统](/guide/survival/land) |
-| 国度 | `/guodu` 国度系统：加入/创建国度、国主官职名、国度领地 | [国度系统](/guide/survival/country) |
+| 国家 | `/guodu` 国家政务：建立国家、入籍、元首称谓、国家领土 | [国家政权](/guide/survival/country) |
 | 商店 | 官方商店 / 玩家市场入口 | [金币与商店](/guide/survival/economy) |
 | 签到 | 打开每日签到界面 | [金币与商店](/guide/survival/economy) |
 | 钱包 | 余额、转账等 | [金币与商店](/guide/survival/economy) |
@@ -96,8 +96,8 @@ description: JUNCRAFT 菌工艺生存服新手指南：新手礼包、3000 初�
 
 - [指令速查](/guide/survival/commands) —— 所有可用指令，可搜索、可复制
 - [领地系统](/guide/survival/land) —— 圈地、费用、成员与权限
-- [国度系统](/guide/survival/country) —— 国度、国主官职名与 ULand 领地联动
-- [网页地图](/guide/survival/webmap) —— 网页地图、WebHub 账号与领地/国度范围
+- [国家政权](/guide/survival/country) —— 国家、元首称谓与个人领地
+- [网页地图](/guide/survival/webmap) —— 网页地图、WebHub 账号与个人领地/国家领土
 - [金币与商店](/guide/survival/economy) —— 金币怎么来、怎么花
 - [邮件系统](/guide/survival/mail) —— `/mail` 写信、附件、费用与撤回
 - [好友与黑名单](/guide/survival/social) —— `/friends` 好友与私信、`/myblacklist` 黑名单
