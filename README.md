@@ -85,12 +85,11 @@
    相关页面与组件会自动跟着变。
 2. **页面**：`guide/` 下的 Markdown。改了服务端玩法/价格/规则后，同步改对应页面里的说明文字。
 
-**核对日期**：`guide.mjs` 顶部的 `verifiedAt`（当前 `2026-12-30`）会显示在几乎每个教程页底部的 `<GuideMeta />` 里。
+**核对日期**：`guide.mjs` 顶部的 `verifiedAt`（当前 `2026-12-31`）会显示在几乎每个教程页底部的 `<GuideMeta />` 里。
 每次核对完服务端配置后记得更新它。
 
-**已知的「暂未开放」项（写作时别写成可用）**：按 2026-12-30 的 `survival/plugins/YEssential/Config/config.json`，
-`/rtp`、`/tpa`、`/hub`、`/notice`、`/rp` 对应的模块是关闭的；`guide/survival/` 与 `guide/faq.md` 已按此说明。
-服务端未来开启后，请同步改教程并把对应指令加回 `guide.mjs` 的 `commands`。
+**已知的「暂未开放」项（写作时别写成可用）**：按 2026-12-31 的 `survival/plugins/YEssential/Config/config.json`，
+`/hub` 回城模块仍是关闭的；`/rtp`、`/tpa`、`/notice`、`/rp` 已开启并已写进教程与 `guide.mjs` 的 `commands`。
 
 **不要公开的内容**：管理指令（如 `/fear:startgame`、`fear:dev`、`fear:reloadmap`、`/backup`、`/restore`）、
 内部端口（9001 / 8787 / 8788 / 9010）、ConnectKey/Token、服务器文件路径、rank-service 接入文档。

@@ -1,4 +1,4 @@
-﻿// JUNCRAFT 官网游玩教程 · 单一数据源
+// JUNCRAFT 官网游玩教程 · 单一数据源
 // 地址、端口、人数、游戏列表、指令都只在这里维护，页面组件统一从这里读取。
 // 依据：2026-12-31 对 servers/ 下当前运行配置与源码的核对。
 // 服务端有调整时，请同步更新本文件与 `verifiedAt`，再执行 npm run docs:build。
@@ -190,9 +190,9 @@ export const gameGroups = [
 ]
 
 // 生存服指令 —— 只收录据当前服务端配置/源码确认已注册、且模块处于开启状态的指令。
-// 「说明」列写使用要点或限制；禁用中的模块（如 /rtp /tpa /hub /notice）不列入。
+// 「说明」列写使用要点或限制；禁用中的模块（如 /hub）不列入。
 // 数据来自：plugins/JMENU、YEssential、ULand、ShoppingMall、Ranking、duel、IKDungeon、
-// elevator、OneTitle、CDK、Clocks、IK-WeatherTime、CapeCommand、GwHeadShow、CoupleSystem 等。
+// elevator、OneTitle、CDK、Clocks、IK-WeatherTime、GwHeadShow、CoupleSystem 等。
 export const commands = [
   // 菜单与设置
   { cmd: '/menu', alias: '/cd', group: '菜单与设置', desc: '打开主菜单（手持「菌菜单」钟表同效）', note: '绝大多数功能都能从菜单按钮进入' },
@@ -203,6 +203,7 @@ export const commands = [
   { cmd: '/cdk', group: '菜单与设置', desc: '输入 CDK 兑换码领取奖励' },
   { cmd: '/titleshop', group: '菜单与设置', desc: '打开称号商店：购买、佩戴称号' },
   { cmd: '/web', group: '菜单与设置', desc: '注册 / 管理网页平台账号', note: '网页平台：http://110.42.109.24:42009/' },
+  { cmd: '/notice', group: '菜单与设置', desc: '查看服务器公告', note: '进服会自动弹出；可在公告界面关闭自动弹出' },
 
   // 传送与位置
   { cmd: '/home', group: '传送与位置', desc: '打开家园菜单，前往个人传送点' },
@@ -211,6 +212,10 @@ export const commands = [
   { cmd: '/back', group: '传送与位置', desc: '回到上次死亡的位置' },
   { cmd: '/deathlog', group: '传送与位置', desc: '查看自己的死亡记录' },
   { cmd: '/suicide', group: '传送与位置', desc: '快速回到出生点', note: '慎用；会按死亡处理' },
+  { cmd: '/rtp', group: '传送与位置', desc: '随机传送到安全位置', note: '100 ~ 5000 格 · 50 金币 · 冷却 300 秒' },
+  { cmd: '/tpa', group: '传送与位置', desc: '打开互传系统：传送给玩家 / 邀请传送 / 偏好', note: '1 金币/次 · 请求 60 秒内有效' },
+  { cmd: '/tpayes', group: '传送与位置', desc: '同意收到的传送请求' },
+  { cmd: '/tpano', group: '传送与位置', desc: '拒绝收到的传送请求' },
 
   // 领地（ULand）
   { cmd: '/land', group: '领地', desc: '打开 ULand 领地管理主菜单' },
@@ -250,7 +255,9 @@ export const commands = [
   { cmd: '/friends', group: '玩法与社交', desc: '打开好友系统菜单', note: '好友上限 30 人' },
   { cmd: '/myblacklist', group: '玩法与社交', desc: '打开黑名单系统菜单', note: '黑名单上限 50 人' },
   { cmd: '/clean', group: '玩法与社交', desc: '发起 / 参与实体清理投票', note: '默认 30 秒投票；每 10 分钟也会定时清理' },
-  { cmd: '/cleanadmin', group: '玩法与社交', desc: '管理员立即清理实体', note: '/cleanadmin analyse 打开实体占用分析面板' }
+  { cmd: '/cleanadmin', group: '玩法与社交', desc: '管理员立即清理实体', note: '/cleanadmin analyse 打开实体占用分析面板' },
+  { cmd: '/rp', group: '玩法与社交', desc: '红包：发送 / 领取 / 列表 / 记录', note: '/rp send <总金额> <个数> [玩家名] [祝福语] [random|average]' },
+  { cmd: '/rphelp', group: '玩法与社交', desc: '查看红包使用帮助' }
 ]
 
 export const checklist = [
