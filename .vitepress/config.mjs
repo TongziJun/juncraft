@@ -45,7 +45,8 @@ export default defineConfig({
       },
       { text: '社区公告', link: '/notice' },
       { text: '玩家举报', link: '/report' },
-      { text: '意见反馈', link: '/feedback' }
+      { text: '意见反馈', link: '/feedback' },
+      { text: '网页平台', link: 'http://110.42.109.24:42009/', target: '_blank', rel: 'noreferrer' }
     ],
 
     sidebar: [
@@ -99,7 +100,8 @@ export default defineConfig({
             ]
           },
           { text: '常见问题', link: '/guide/faq' },
-          { text: '一页速查卡', link: '/guide/cheatsheet' }
+          { text: '一页速查卡', link: '/guide/cheatsheet' },
+          { text: '网页平台', link: '/guide/webhub' }
         ]
       },
       {
@@ -112,6 +114,7 @@ export default defineConfig({
       {
         text: '附加内容',
         items: [
+          { text: '网页平台入口', link: 'http://110.42.109.24:42009/', target: '_blank', rel: 'noreferrer' },
           { text: '玩家举报', link: '/report' },
           { text: '意见反馈', link: '/feedback' },
           { text: '赞助列表', link: '/zanzhu' },

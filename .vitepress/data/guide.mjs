@@ -1,9 +1,9 @@
-// JUNCRAFT 官网游玩教程 · 单一数据源
+﻿// JUNCRAFT 官网游玩教程 · 单一数据源
 // 地址、端口、人数、游戏列表、指令都只在这里维护，页面组件统一从这里读取。
-// 依据：2026-12-30 对 servers/ 下当前运行配置与源码的核对。
+// 依据：2026-12-31 对 servers/ 下当前运行配置与源码的核对。
 // 服务端有调整时，请同步更新本文件与 `verifiedAt`，再执行 npm run docs:build。
 
-export const verifiedAt = '2026-12-30'
+export const verifiedAt = '2026-12-31'
 
 export const serverAddress = '110.42.109.24'
 
@@ -25,7 +25,7 @@ export const servers = [
     icon: '🌲',
     name: '菌工艺 · 生存服',
     subtitle: '生存世界 · 家园 · 经济',
-    desc: '老玩家的生存世界：新手礼包、领地、商店、菜单、决斗与副本都在这里。',
+    desc: '老玩家的生存世界：新手礼包、领地、商店、菜单、邮件、好友、决斗与副本都在这里。',
     port: 42010,
     limit: null,
     limitText: '以服内为准',
@@ -191,18 +191,18 @@ export const gameGroups = [
 
 // 生存服指令 —— 只收录据当前服务端配置/源码确认已注册、且模块处于开启状态的指令。
 // 「说明」列写使用要点或限制；禁用中的模块（如 /rtp /tpa /hub /notice）不列入。
-// 数据来自：plugins/JMENU、YEssential、IKLand、ShoppingMall、Ranking、duel、IKDungeon、
+// 数据来自：plugins/JMENU、YEssential、ULand、ShoppingMall、Ranking、duel、IKDungeon、
 // elevator、OneTitle、CDK、Clocks、IK-WeatherTime、CapeCommand、GwHeadShow、CoupleSystem 等。
 export const commands = [
   // 菜单与设置
-  { cmd: '/menu', alias: '/cd', group: '菜单与设置', desc: '打开主菜单（手持时钟同效）', note: '绝大多数功能都能从菜单按钮进入' },
-  { cmd: '/clock', group: '菜单与设置', desc: '查看当前游戏时间' },
+  { cmd: '/menu', alias: '/cd', group: '菜单与设置', desc: '打开主菜单（手持「菌菜单」钟表同效）', note: '绝大多数功能都能从菜单按钮进入' },
+  { cmd: '/clock', group: '菜单与设置', desc: '领取「菌菜单」钟表', note: '进服已自动发放；右键钟表打开菜单，不能丢弃' },
   { cmd: '/cleanpack', group: '菜单与设置', desc: '一键整理背包与容器' },
   { cmd: '/gwhr', group: '菜单与设置', desc: '开关头顶信息显示' },
   { cmd: '/changewt', group: '菜单与设置', desc: '花费金币改变天气', note: '费用以游戏内界面为准' },
   { cmd: '/cdk', group: '菜单与设置', desc: '输入 CDK 兑换码领取奖励' },
   { cmd: '/titleshop', group: '菜单与设置', desc: '打开称号商店：购买、佩戴称号' },
-  { cmd: '/pf', group: '菜单与设置', desc: '更换披风外观' },
+  { cmd: '/web', group: '菜单与设置', desc: '注册 / 管理网页平台账号', note: '网页平台：http://110.42.109.24:42009/' },
 
   // 传送与位置
   { cmd: '/home', group: '传送与位置', desc: '打开家园菜单，前往个人传送点' },
@@ -212,17 +212,21 @@ export const commands = [
   { cmd: '/deathlog', group: '传送与位置', desc: '查看自己的死亡记录' },
   { cmd: '/suicide', group: '传送与位置', desc: '快速回到出生点', note: '慎用；会按死亡处理' },
 
-  // 领地（IKLand）
-  { cmd: '/land', alias: '/land gui', group: '领地', desc: '打开领地管理界面' },
-  { cmd: '/land new', group: '领地', desc: '开始圈地：用木斧选两点或输入坐标' },
-  { cmd: '/land buy', group: '领地', desc: '购买已经选好的领地' },
-  { cmd: '/land pos1', group: '领地', desc: '用坐标设置选区第一个点' },
-  { cmd: '/land pos2', group: '领地', desc: '用坐标设置选区第二个点' },
+  // 领地（ULand）
+  { cmd: '/land', group: '领地', desc: '打开 ULand 领地管理主菜单' },
+  { cmd: '/land mode 2d', group: '领地', desc: '开启 / 切换 2D 领地选点模式', note: '也可以 /land mode 3d' },
+  { cmd: '/land pos1', group: '领地', desc: '设置选区第一个点（当前脚下）' },
+  { cmd: '/land pos2', group: '领地', desc: '设置选区第二个点（当前脚下）' },
+  { cmd: '/land claim 20 2d', group: '领地', desc: '以脚下为中心一键划定选区', note: '用法：/land claim <边长> [2d|3d]，边长 4 ~ 256' },
+  { cmd: '/land buy', group: '领地', desc: '购买当前选区 / 当前子领地', note: '可带领地名称：/land buy <名称>' },
+  { cmd: '/land cancel', group: '领地', desc: '放弃当前选区并退出选点模式' },
+  { cmd: '/land info', group: '领地', desc: '查看脚下所在领地的信息' },
+  { cmd: '/land border', group: '领地', desc: '点亮所在领地的边界粒子' },
+  { cmd: '/land tp', group: '领地', desc: '打开领地快捷传送菜单', note: '/land tp <领地名或ID> 直接传送' },
+  { cmd: '/land trust 玩家名', group: '领地', desc: '把玩家加入当前领地的信任成员' },
+  { cmd: '/land untrust 玩家名', group: '领地', desc: '把玩家移出信任成员' },
+  { cmd: '/land settp', group: '领地', desc: '设置当前领地的传送点' },
   { cmd: '/land list', group: '领地', desc: '查看我的领地列表' },
-  { cmd: '/land perm', group: '领地', desc: '设置领地权限' },
-  { cmd: '/land add', group: '领地', desc: '把玩家加为领地成员', note: '用法：/land add <领地名> <玩家名>' },
-  { cmd: '/land remove', group: '领地', desc: '把成员移出领地', note: '用法：/land remove <领地名> <玩家名>' },
-  { cmd: '/land giveup', group: '领地', desc: '放弃当前未购买的选区' },
   { cmd: '/land help', group: '领地', desc: '查看领地指令帮助' },
 
   // 经济与商店
@@ -241,7 +245,12 @@ export const commands = [
   { cmd: '/duel', group: '玩法与社交', desc: '打开决斗：发起或接受挑战，可下注' },
   { cmd: '/ikfb', group: '玩法与社交', desc: '打开副本入口' },
   { cmd: '/pvp', group: '玩法与社交', desc: '开启或关闭 PVP' },
-  { cmd: '/couple', group: '玩法与社交', desc: '打开伴侣系统菜单' }
+  { cmd: '/couple', group: '玩法与社交', desc: '打开伴侣系统菜单' },
+  { cmd: '/mail', group: '玩法与社交', desc: '打开邮件系统：玩家邮件、附件与系统邮件' },
+  { cmd: '/friends', group: '玩法与社交', desc: '打开好友系统菜单', note: '好友上限 30 人' },
+  { cmd: '/myblacklist', group: '玩法与社交', desc: '打开黑名单系统菜单', note: '黑名单上限 50 人' },
+  { cmd: '/clean', group: '玩法与社交', desc: '发起 / 参与实体清理投票', note: '默认 30 秒投票；每 10 分钟也会定时清理' },
+  { cmd: '/cleanadmin', group: '玩法与社交', desc: '管理员立即清理实体', note: '/cleanadmin analyse 打开实体占用分析面板' }
 ]
 
 export const checklist = [

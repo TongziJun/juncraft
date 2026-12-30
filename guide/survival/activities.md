@@ -1,6 +1,6 @@
 ---
 title: 决斗 · 副本 · 更多
-description: JUNCRAFT 生存服更多玩法：/duel 决斗下注、/ikfb 副本、铁块电梯、PVP 开关、伴侣、称号、死亡记录与便利指令。
+description: JUNCRAFT 生存服更多玩法：/duel 决斗下注、/ikfb 副本、铁块电梯、邮件、好友、伴侣、实体清理、称号与死亡记录。
 ---
 
 # ⚔️ 决斗 · 副本 · 更多
@@ -42,13 +42,38 @@ description: JUNCRAFT 生存服更多玩法：/duel 决斗下注、/ikfb 副本�
 
 你可以用铁块自己搭一座电梯，方便上下矿洞或高楼。
 
+## ✉️ 邮件系统 `/mail`
+
+输入 `/mail` 打开 UMail 邮件系统，可以给在线或离线玩家写信，并管理收件箱和发件箱：
+
+- 玩家邮件可以邮寄金币或物品附件；附件最多 **10 件**，金币最多 **1,000,000**，邮件 **30 天**过期；
+- 发信会收基础手续费和税费，附件按数量计费，具体金额在发送界面确认；
+- 有未读邮件或待领取附件时，进服会收到提醒；
+- 系统邮件由管理员发送，普通玩家不能冒充。
+
+## 👥 好友与黑名单
+
+- `/friends`：打开好友系统，添加在线玩家或搜索离线玩家、处理好友申请、查看好友列表；
+- `/myblacklist`：管理黑名单；
+- 当前上限：好友 **30 人**、黑名单 **50 人**；每日礼物与聊天记录等规则以界面为准（聊天记录保留 7 天）；
+- 情侣关系仍用 `/couple`；好友与伴侣是两个独立系统。
+
+## 🧹 实体清理 `/clean`
+
+- `/clean`：发起或参与全服「清理实体」投票。默认投票 30 秒，赞成达到 70% 立即通过；
+- 管理员可用 `/cleanadmin` 立即清理，或用 `/cleanadmin analyse` 打开实体占用分析面板；
+- 当前为白名单模式：命名、已驯服、已装备的实体受保护；每 10 分钟定时清理一次，实体超过 200 时也会触发；
+- 清理前有 15 秒预告，看到提示请及时捡起地上的重要掉落物。
+
 ## 🧑‍🤝‍🧑 社交与个性化
 
 | 指令 | 作用 | 备注 |
 |:---|:---|:---|
+| <CopyValue text="/mail" label="复制" /> | 邮件系统 | 给在线或离线玩家写信、寄金币与物品 |
+| <CopyValue text="/friends" label="复制" /> | 好友系统 | 好友申请、好友列表、每日礼物 |
+| <CopyValue text="/myblacklist" label="复制" /> | 黑名单 | 管理不想看到的玩家 |
 | <CopyValue text="/couple" label="复制" /> | 伴侣系统 | 按界面提示发起/接受 |
 | <CopyValue text="/titleshop" label="复制" /> | 称号商店 | 购买、佩戴称号 |
-| <CopyValue text="/pf" label="复制" /> | 更换披风外观 | 在「个人」菜单里也有 |
 | <CopyValue text="/pvp" label="复制" /> | 开关 PVP | 不想被玩家攻击就关掉 |
 | <CopyValue text="/deathlog" label="复制" /> | 查看死亡记录 | `/back` 可回到上次死亡点 |
 
@@ -56,7 +81,7 @@ description: JUNCRAFT 生存服更多玩法：/duel 决斗下注、/ikfb 副本�
 
 | 指令 | 作用 |
 |:---|:---|
-| <CopyValue text="/clock" label="复制" /> | 查看当前游戏时间 |
+| <CopyValue text="/clock" label="复制" /> | 领取「菌菜单」钟表（进服已自动发放） |
 | <CopyValue text="/cleanpack" label="复制" /> | 一键整理背包与容器 |
 | <CopyValue text="/changewt" label="复制" /> | 花费金币改变天气 |
 | <CopyValue text="/gwhr" label="复制" /> | 开关头顶信息显示 |

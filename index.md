@@ -13,6 +13,9 @@ hero:
       text: 🎮 连接服务器
       link: /join
     - theme: alt
+      text: 🌐 网页平台
+      link: http://110.42.109.24:42009/
+    - theme: alt
       text: 📢 社区公告
       link: /notice
     - theme: alt
@@ -34,6 +37,12 @@ features:
     details: 地址：110.42.109.24<br>大厅 42001 · 生存 42010 · 小游戏 42006<br>版本：基岩版 1.26.60<br>进大厅后点 NPC 或 /menu 选服
     link: /join
     linkText: 连接指南
+
+  - icon: 🌐
+    title: 网页平台
+    details: 在线玩家 · 网页聊天 · 站内信<br>网页领地：我的领地、租赁市场<br>进游戏输入 /web 注册账号
+    link: http://110.42.109.24:42009/
+    linkText: 打开 WebHub
 
   - icon: 🎁
     title: 活动与奖励
@@ -107,4 +116,4 @@ features:
   </a>
 </div>
 
-[➡️ 打开游玩教程总览](/guide/) · [❓ 常见问题](/guide/faq) · [📌 一页速查卡](/guide/cheatsheet)
+[➡️ 打开游玩教程总览](/guide/) · [🌐 网页平台教程](/guide/webhub) · [❓ 常见问题](/guide/faq) · [📌 一页速查卡](/guide/cheatsheet)
