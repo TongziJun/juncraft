@@ -243,6 +243,8 @@ export const commands = [
   { cmd: '/guodu gui', group: '国度', desc: '打开国度主菜单（原 /orgex 仍兼容）', note: '旧命令 /orgex gui 仍可使用' },
   { cmd: '/guodu my', group: '国度', desc: '打开我的国度管理' },
   { cmd: '/guodu gh', group: '国度', desc: '进入我的国度；未加入时浏览所有国度' },
+  { cmd: '/dmayfly', alias: '/dmf', group: '玩法与社交', desc: '打开生存飞行：购买套餐、开关飞行、查看剩余时长', note: '国家领空关闭时，外来玩家不能在政权领土内飞行' },
+  { cmd: '/dmayfly op', group: '玩法与社交', desc: 'OP：飞行套餐、可用世界与玩家剩余时长管理' },
   { cmd: '/orgrank', group: '国度', desc: '查看国度排行榜' },
 
   // 网页地图

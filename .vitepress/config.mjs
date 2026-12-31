@@ -75,6 +75,7 @@ export default defineConfig({
               { text: '指令速查', link: '/guide/survival/commands' },
               { text: '领地系统', link: '/guide/survival/land' },
               { text: '国家政权', link: '/guide/survival/country' },
+    { text: '生存飞行', link: '/guide/survival/flight' },
               { text: '网页地图', link: '/guide/survival/webmap' },
               { text: '金币与商店', link: '/guide/survival/economy' },
               { text: '邮件系统', link: '/guide/survival/mail' },

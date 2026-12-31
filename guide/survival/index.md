@@ -98,6 +98,7 @@ description: JUNCRAFT 菌工艺生存服新手指南：新手礼包、3000 初�
 - [指令速查](/guide/survival/commands) —— 所有可用指令，可搜索、可复制
 - [领地系统](/guide/survival/land) —— 圈地、费用、成员与权限
 - [国家政权](/guide/survival/country) —— 国家、元首、官员、政令、政体、国策、GDP 与个人领地
+- [生存飞行](/guide/survival/flight) —— `/dmayfly` 套餐价格、按时扣时与国家领空规则
 - [网页地图](/guide/survival/webmap) —— 网页地图、WebHub 账号与个人领地/国家领土
 - [金币与商店](/guide/survival/economy) —— 金币怎么来、怎么花
 - [邮件系统](/guide/survival/mail) —— `/mail` 写信、附件、费用与撤回
