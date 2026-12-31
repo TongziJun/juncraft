@@ -3,7 +3,7 @@ import { defineConfig } from 'vitepress'
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   lang: 'zh-CN',
-  title: 'JUNCRAFT · 基岩版社区服务器',
+  title: 'JUNCRAFT',
   description:
     'JUNCRAFT 基岩版社区服务器 · 大厅、生存、小游戏三服互通。地址 110.42.109.24，大厅端口 42001。',
 
