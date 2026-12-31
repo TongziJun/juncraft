@@ -13,6 +13,9 @@ hero:
       text: 🧭 游玩指南
       link: /features
     - theme: alt
+      text: 🏆 旧服荣耀榜
+      link: /legacy
+    - theme: alt
       text: 🌐 网页平台
       link: http://110.42.109.24:42009/
     - theme: alt

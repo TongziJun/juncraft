@@ -6,6 +6,7 @@ import './guide.css'
 import NewYearBanner from './components/NewYearBanner.vue'
 import Countdown from './components/Countdown.vue'
 import RankBoard from './components/RankBoard.vue'
+import LegacyRankBoard from './components/LegacyRankBoard.vue'
 import CopyValue from './components/CopyValue.vue'
 import GameCards from './components/GameCards.vue'
 import GuideChecklist from './components/GuideChecklist.vue'
@@ -27,6 +28,8 @@ export default {
     app.component('Countdown', Countdown)
     // 在 md 里直接使用 <RankBoard />
     app.component('RankBoard', RankBoard)
+    // 旧服荣耀榜（旧服 Ranking + LegacyMoney 快照）
+    app.component('LegacyRankBoard', LegacyRankBoard)
     // 游玩教程用的公共组件
     app.component('CopyValue', CopyValue)
     app.component('GameCards', GameCards)

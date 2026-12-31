@@ -32,6 +32,7 @@ export default defineConfig({
     logo: '/images/logo-mark.png',
     nav: [
       { text: '游玩指南', link: '/features' },
+      { text: '旧服荣耀榜', link: '/legacy' },
       { text: '加入我们', link: '/join' },
       { text: '新春庆典', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
       { text: '意见反馈', link: '/feedback-center' }
@@ -122,7 +123,7 @@ export default defineConfig({
         items: [
           { text: '网页平台入口', link: 'http://110.42.109.24:42009/', target: '_blank', rel: 'noreferrer' },
           { text: '网页地图入口', link: 'http://110.42.109.24:42007/', target: '_blank', rel: 'noreferrer' },
-          { text: '赞助列表', link: '/zanzhu' },
+          { text: '旧服荣耀榜 · 赞助榜', link: '/legacy' },
           { text: '往昔影像', link: '/picture' },
           { text: '田园筑梦', link: '/builder' }
         ]

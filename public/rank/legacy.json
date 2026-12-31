@@ -1,0 +1,1201 @@
+{
+  "snapshot": "2026-12-12",
+  "title": "旧服荣耀榜 · 赞助榜",
+  "source": {
+    "ranking": "旧服 Ranking v2.0.3 / Ranking-Data",
+    "economy": "旧服 LegacyMoney economy.db"
+  },
+  "summary": {
+    "players": 434,
+    "coins": 119444365,
+    "onlineMinutes": 188890,
+    "blocksMined": 906429,
+    "blocksPlaced": 469678,
+    "mobKills": 1483829,
+    "playerDeaths": 4733,
+    "chatMessages": 18965,
+    "jumps": 175293,
+    "foodEaten": 17938,
+    "itemsDropped": 42415,
+    "totemsUsed": 65
+  },
+  "boards": [
+    {
+      "key": "money",
+      "name": "服不服排行榜",
+      "icon": "💰",
+      "unit": "金币",
+      "description": "旧服 LegacyMoney 钱包余额；原 Ranking 插件中的经济榜。",
+      "players": 111,
+      "total": 119444365,
+      "valueType": "coins",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "baishuijing6838",
+          "value": 18920571
+        },
+        {
+          "rank": 2,
+          "name": "balang123456",
+          "value": 16103697
+        },
+        {
+          "rank": 3,
+          "name": "CastMammal72665",
+          "value": 15646154
+        },
+        {
+          "rank": 4,
+          "name": "WeiBao2023",
+          "value": 6386909
+        },
+        {
+          "rank": 5,
+          "name": "LatestDisc54537",
+          "value": 5534351
+        },
+        {
+          "rank": 6,
+          "name": "WintryBeet49277",
+          "value": 4661673
+        },
+        {
+          "rank": 7,
+          "name": "awaMYyyds",
+          "value": 4594629
+        },
+        {
+          "rank": 8,
+          "name": "BeakedSet7023",
+          "value": 3598778
+        },
+        {
+          "rank": 9,
+          "name": "firstday8838",
+          "value": 2726308
+        },
+        {
+          "rank": 10,
+          "name": "HYBenson",
+          "value": 2376510
+        },
+        {
+          "rank": 11,
+          "name": "BleakBat7623",
+          "value": 2305026
+        },
+        {
+          "rank": 12,
+          "name": "RecentZul114514",
+          "value": 1923922
+        },
+        {
+          "rank": 13,
+          "name": "Fish and fis149",
+          "value": 1732006
+        },
+        {
+          "rank": 14,
+          "name": "tongzijun233",
+          "value": 1654689
+        },
+        {
+          "rank": 15,
+          "name": "WoodedGame07854",
+          "value": 1199750
+        },
+        {
+          "rank": 16,
+          "name": "LiHuiAO",
+          "value": 994393
+        },
+        {
+          "rank": 17,
+          "name": "xinshodang",
+          "value": 961702
+        },
+        {
+          "rank": 18,
+          "name": "danielovo202265",
+          "value": 903243
+        },
+        {
+          "rank": 19,
+          "name": "goudan55542",
+          "value": 864228
+        },
+        {
+          "rank": 20,
+          "name": "FunkyCanoe3764",
+          "value": 764888
+        }
+      ]
+    },
+    {
+      "key": "OnlineTime",
+      "name": "在线时长榜",
+      "icon": "⏳",
+      "unit": "分钟",
+      "description": "每分钟在线记 1 次；旧插件每 60 秒为在线玩家累计。",
+      "players": 419,
+      "total": 188890,
+      "valueType": "count",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "baishuijing6838",
+          "value": 21312
+        },
+        {
+          "rank": 2,
+          "name": "WeiBao2023",
+          "value": 12975
+        },
+        {
+          "rank": 3,
+          "name": "Dahaoren2223",
+          "value": 7781
+        },
+        {
+          "rank": 4,
+          "name": "Xiaobai4392",
+          "value": 6081
+        },
+        {
+          "rank": 5,
+          "name": "FunkyCanoe3764",
+          "value": 5880
+        },
+        {
+          "rank": 6,
+          "name": "HYBenson",
+          "value": 5858
+        },
+        {
+          "rank": 7,
+          "name": "wdtsxfop45",
+          "value": 3354
+        },
+        {
+          "rank": 8,
+          "name": "goudan55542",
+          "value": 3325
+        },
+        {
+          "rank": 9,
+          "name": "CastMammal72665",
+          "value": 3271
+        },
+        {
+          "rank": 10,
+          "name": "LatestDisc54537",
+          "value": 3262
+        },
+        {
+          "rank": 11,
+          "name": "Rou4251",
+          "value": 2896
+        },
+        {
+          "rank": 12,
+          "name": "eeasdrt§b§l假人",
+          "value": 2186
+        },
+        {
+          "rank": 13,
+          "name": "firstday8838",
+          "value": 2176
+        },
+        {
+          "rank": 14,
+          "name": "voidwalker1101",
+          "value": 2150
+        },
+        {
+          "rank": 15,
+          "name": "沐白会指令§b§l假人",
+          "value": 2033
+        },
+        {
+          "rank": 16,
+          "name": "刷铁机§b§l假人",
+          "value": 2019
+        },
+        {
+          "rank": 17,
+          "name": "KaputFall3376",
+          "value": 1891
+        },
+        {
+          "rank": 18,
+          "name": "刷铁机§b§l假人",
+          "value": 1849
+        },
+        {
+          "rank": 19,
+          "name": "AAA皇骗批发§b§l假人",
+          "value": 1812
+        },
+        {
+          "rank": 20,
+          "name": "LiHuiAO",
+          "value": 1787
+        }
+      ]
+    },
+    {
+      "key": "Destroy",
+      "name": "挖掘榜",
+      "icon": "⛏️",
+      "unit": "块",
+      "description": "玩家破坏的方块数量。",
+      "players": 111,
+      "total": 906429,
+      "valueType": "count",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "FunkyCanoe3764",
+          "value": 105343
+        },
+        {
+          "rank": 2,
+          "name": "HYBenson",
+          "value": 79503
+        },
+        {
+          "rank": 3,
+          "name": "Xiaobai4392",
+          "value": 73910
+        },
+        {
+          "rank": 4,
+          "name": "Dahaoren2223",
+          "value": 71961
+        },
+        {
+          "rank": 5,
+          "name": "baishuijing6838",
+          "value": 54828
+        },
+        {
+          "rank": 6,
+          "name": "goudan55542",
+          "value": 49247
+        },
+        {
+          "rank": 7,
+          "name": "WeiBao2023",
+          "value": 46214
+        },
+        {
+          "rank": 8,
+          "name": "wdtsxfop45",
+          "value": 42603
+        },
+        {
+          "rank": 9,
+          "name": "LatestDisc54537",
+          "value": 35166
+        },
+        {
+          "rank": 10,
+          "name": "firstday8838",
+          "value": 33986
+        },
+        {
+          "rank": 11,
+          "name": "Rou4251",
+          "value": 32223
+        },
+        {
+          "rank": 12,
+          "name": "沐白会指令§b§l假人",
+          "value": 26779
+        },
+        {
+          "rank": 13,
+          "name": "RecentZul114514",
+          "value": 22349
+        },
+        {
+          "rank": 14,
+          "name": "lhr8155",
+          "value": 20444
+        },
+        {
+          "rank": 15,
+          "name": "Giveawa",
+          "value": 16988
+        },
+        {
+          "rank": 16,
+          "name": "KaputFall3376",
+          "value": 14969
+        },
+        {
+          "rank": 17,
+          "name": "suobian4188",
+          "value": 13316
+        },
+        {
+          "rank": 18,
+          "name": "voidwalker1101",
+          "value": 9573
+        },
+        {
+          "rank": 19,
+          "name": "BannerBoat45543",
+          "value": 9528
+        },
+        {
+          "rank": 20,
+          "name": "WintryBeet49277",
+          "value": 9461
+        }
+      ]
+    },
+    {
+      "key": "Place",
+      "name": "放置榜",
+      "icon": "🧱",
+      "unit": "块",
+      "description": "玩家放置的方块数量。",
+      "players": 82,
+      "total": 469678,
+      "valueType": "count",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "FunkyCanoe3764",
+          "value": 74492
+        },
+        {
+          "rank": 2,
+          "name": "baishuijing6838",
+          "value": 73045
+        },
+        {
+          "rank": 3,
+          "name": "Xiaobai4392",
+          "value": 42569
+        },
+        {
+          "rank": 4,
+          "name": "HYBenson",
+          "value": 40041
+        },
+        {
+          "rank": 5,
+          "name": "WeiBao2023",
+          "value": 23706
+        },
+        {
+          "rank": 6,
+          "name": "Dahaoren2223",
+          "value": 18091
+        },
+        {
+          "rank": 7,
+          "name": "Rou4251",
+          "value": 17966
+        },
+        {
+          "rank": 8,
+          "name": "goudan55542",
+          "value": 16803
+        },
+        {
+          "rank": 9,
+          "name": "wdtsxfop45",
+          "value": 16025
+        },
+        {
+          "rank": 10,
+          "name": "LatestDisc54537",
+          "value": 13784
+        },
+        {
+          "rank": 11,
+          "name": "KaputFall3376",
+          "value": 12890
+        },
+        {
+          "rank": 12,
+          "name": "RecentZul114514",
+          "value": 12236
+        },
+        {
+          "rank": 13,
+          "name": "firstday8838",
+          "value": 11209
+        },
+        {
+          "rank": 14,
+          "name": "CastMammal72665",
+          "value": 9046
+        },
+        {
+          "rank": 15,
+          "name": "Giveawa",
+          "value": 7965
+        },
+        {
+          "rank": 16,
+          "name": "BeakedSet7023",
+          "value": 6547
+        },
+        {
+          "rank": 17,
+          "name": "xiaoD4188",
+          "value": 6423
+        },
+        {
+          "rank": 18,
+          "name": "LiHuiAO",
+          "value": 5891
+        },
+        {
+          "rank": 19,
+          "name": "lhr8155",
+          "value": 5827
+        },
+        {
+          "rank": 20,
+          "name": "jixianling123",
+          "value": 5813
+        }
+      ]
+    },
+    {
+      "key": "MobDie",
+      "name": "击杀榜",
+      "icon": "⚔️",
+      "unit": "只",
+      "description": "玩家击杀的生物数量。",
+      "players": 99,
+      "total": 1483829,
+      "valueType": "count",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "WeiBao2023",
+          "value": 763964
+        },
+        {
+          "rank": 2,
+          "name": "HYBenson",
+          "value": 253524
+        },
+        {
+          "rank": 3,
+          "name": "Dahaoren2223",
+          "value": 140303
+        },
+        {
+          "rank": 4,
+          "name": "firstday8838",
+          "value": 96364
+        },
+        {
+          "rank": 5,
+          "name": "LatestDisc54537",
+          "value": 82839
+        },
+        {
+          "rank": 6,
+          "name": "baishuijing6838",
+          "value": 31931
+        },
+        {
+          "rank": 7,
+          "name": "goudan55542",
+          "value": 19996
+        },
+        {
+          "rank": 8,
+          "name": "xiaoD4188",
+          "value": 18941
+        },
+        {
+          "rank": 9,
+          "name": "CastMammal72665",
+          "value": 15964
+        },
+        {
+          "rank": 10,
+          "name": "刘与雨§b§l假人",
+          "value": 14749
+        },
+        {
+          "rank": 11,
+          "name": "刘与雨§b§l假人",
+          "value": 9050
+        },
+        {
+          "rank": 12,
+          "name": "FunkyCanoe3764",
+          "value": 5955
+        },
+        {
+          "rank": 13,
+          "name": "LiHuiAO",
+          "value": 5333
+        },
+        {
+          "rank": 14,
+          "name": "wdtsxfop45",
+          "value": 3706
+        },
+        {
+          "rank": 15,
+          "name": "voidwalker1101",
+          "value": 2594
+        },
+        {
+          "rank": 16,
+          "name": "awaMYyyds",
+          "value": 2490
+        },
+        {
+          "rank": 17,
+          "name": "Rou4251",
+          "value": 2262
+        },
+        {
+          "rank": 18,
+          "name": "WintryBeet49277",
+          "value": 2236
+        },
+        {
+          "rank": 19,
+          "name": "Xiaobai4392",
+          "value": 2009
+        },
+        {
+          "rank": 20,
+          "name": "溺尸塔§b§l假人",
+          "value": 1528
+        }
+      ]
+    },
+    {
+      "key": "PlayerDie",
+      "name": "趋势榜",
+      "icon": "💀",
+      "unit": "次",
+      "description": "玩家死亡次数（旧插件配置中的名称为“趋势榜”）。",
+      "players": 122,
+      "total": 4733,
+      "valueType": "count",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Dahaoren2223",
+          "value": 338
+        },
+        {
+          "rank": 2,
+          "name": "goudan55542",
+          "value": 288
+        },
+        {
+          "rank": 3,
+          "name": "Xiaobai4392",
+          "value": 285
+        },
+        {
+          "rank": 4,
+          "name": "voidwalker1101",
+          "value": 255
+        },
+        {
+          "rank": 5,
+          "name": "xiaoD4188",
+          "value": 247
+        },
+        {
+          "rank": 6,
+          "name": "CastMammal72665",
+          "value": 228
+        },
+        {
+          "rank": 7,
+          "name": "LatestDisc54537",
+          "value": 209
+        },
+        {
+          "rank": 8,
+          "name": "baishuijing6838",
+          "value": 202
+        },
+        {
+          "rank": 9,
+          "name": "Rou4251",
+          "value": 196
+        },
+        {
+          "rank": 10,
+          "name": "HYBenson",
+          "value": 173
+        },
+        {
+          "rank": 11,
+          "name": "awaMYyyds",
+          "value": 157
+        },
+        {
+          "rank": 12,
+          "name": "firstday8838",
+          "value": 157
+        },
+        {
+          "rank": 13,
+          "name": "RecentZul114514",
+          "value": 143
+        },
+        {
+          "rank": 14,
+          "name": "WeiBao2023",
+          "value": 107
+        },
+        {
+          "rank": 15,
+          "name": "KaputFall3376",
+          "value": 103
+        },
+        {
+          "rank": 16,
+          "name": "wdtsxfop45",
+          "value": 103
+        },
+        {
+          "rank": 17,
+          "name": "BannerBoat45543",
+          "value": 100
+        },
+        {
+          "rank": 18,
+          "name": "ProCarrot282447",
+          "value": 94
+        },
+        {
+          "rank": 19,
+          "name": "clock13141770",
+          "value": 89
+        },
+        {
+          "rank": 20,
+          "name": "yuanzhiViki",
+          "value": 84
+        }
+      ]
+    },
+    {
+      "key": "Chat",
+      "name": "发言榜",
+      "icon": "💬",
+      "unit": "条",
+      "description": "玩家发送的聊天消息数量。",
+      "players": 74,
+      "total": 18965,
+      "valueType": "count",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "WeiBao2023",
+          "value": 2342
+        },
+        {
+          "rank": 2,
+          "name": "LiHuiAO",
+          "value": 1529
+        },
+        {
+          "rank": 3,
+          "name": "CastMammal72665",
+          "value": 1394
+        },
+        {
+          "rank": 4,
+          "name": "wdtsxfop45",
+          "value": 1225
+        },
+        {
+          "rank": 5,
+          "name": "HYBenson",
+          "value": 1116
+        },
+        {
+          "rank": 6,
+          "name": "Xiaobai4392",
+          "value": 1116
+        },
+        {
+          "rank": 7,
+          "name": "FunkyCanoe3764",
+          "value": 1070
+        },
+        {
+          "rank": 8,
+          "name": "LatestDisc54537",
+          "value": 1063
+        },
+        {
+          "rank": 9,
+          "name": "voidwalker1101",
+          "value": 1017
+        },
+        {
+          "rank": 10,
+          "name": "Dahaoren2223",
+          "value": 846
+        },
+        {
+          "rank": 11,
+          "name": "baishuijing6838",
+          "value": 787
+        },
+        {
+          "rank": 12,
+          "name": "suobian4188",
+          "value": 682
+        },
+        {
+          "rank": 13,
+          "name": "tongzijun233",
+          "value": 610
+        },
+        {
+          "rank": 14,
+          "name": "firstday8838",
+          "value": 580
+        },
+        {
+          "rank": 15,
+          "name": "lhr8155",
+          "value": 485
+        },
+        {
+          "rank": 16,
+          "name": "xiaoD4188",
+          "value": 419
+        },
+        {
+          "rank": 17,
+          "name": "KaputFall3376",
+          "value": 344
+        },
+        {
+          "rank": 18,
+          "name": "lvmk Ru1er",
+          "value": 280
+        },
+        {
+          "rank": 19,
+          "name": "awaMYyyds",
+          "value": 198
+        },
+        {
+          "rank": 20,
+          "name": "tongzi54188",
+          "value": 187
+        }
+      ]
+    },
+    {
+      "key": "Jump",
+      "name": "蹦蹦跳跳",
+      "icon": "🦘",
+      "unit": "次",
+      "description": "玩家跳跃次数。",
+      "players": 68,
+      "total": 175293,
+      "valueType": "count",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Xiaobai4392",
+          "value": 21194
+        },
+        {
+          "rank": 2,
+          "name": "WintryBeet49277",
+          "value": 18640
+        },
+        {
+          "rank": 3,
+          "name": "baishuijing6838",
+          "value": 17044
+        },
+        {
+          "rank": 4,
+          "name": "Dahaoren2223",
+          "value": 12069
+        },
+        {
+          "rank": 5,
+          "name": "voidwalker1101",
+          "value": 9774
+        },
+        {
+          "rank": 6,
+          "name": "KaputFall3376",
+          "value": 7933
+        },
+        {
+          "rank": 7,
+          "name": "HYBenson",
+          "value": 7228
+        },
+        {
+          "rank": 8,
+          "name": "WeiBao2023",
+          "value": 7119
+        },
+        {
+          "rank": 9,
+          "name": "wdtsxfop45",
+          "value": 6814
+        },
+        {
+          "rank": 10,
+          "name": "Marderosas3",
+          "value": 5990
+        },
+        {
+          "rank": 11,
+          "name": "sdjkjj",
+          "value": 5455
+        },
+        {
+          "rank": 12,
+          "name": "goudan55542",
+          "value": 5452
+        },
+        {
+          "rank": 13,
+          "name": "CastMammal72665",
+          "value": 5235
+        },
+        {
+          "rank": 14,
+          "name": "firstday8838",
+          "value": 4371
+        },
+        {
+          "rank": 15,
+          "name": "NorthAce2717",
+          "value": 3962
+        },
+        {
+          "rank": 16,
+          "name": "MiddleCow8108",
+          "value": 3511
+        },
+        {
+          "rank": 17,
+          "name": "LatestDisc54537",
+          "value": 3192
+        },
+        {
+          "rank": 18,
+          "name": "Giveawa",
+          "value": 2491
+        },
+        {
+          "rank": 19,
+          "name": "lhr8155",
+          "value": 2467
+        },
+        {
+          "rank": 20,
+          "name": "Fish and fis149",
+          "value": 2406
+        }
+      ]
+    },
+    {
+      "key": "Eat",
+      "name": "大胃王",
+      "icon": "🍗",
+      "unit": "次",
+      "description": "玩家进食次数。",
+      "players": 76,
+      "total": 17938,
+      "valueType": "count",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "FunkyCanoe3764",
+          "value": 1484
+        },
+        {
+          "rank": 2,
+          "name": "baishuijing6838",
+          "value": 1381
+        },
+        {
+          "rank": 3,
+          "name": "CastMammal72665",
+          "value": 1190
+        },
+        {
+          "rank": 4,
+          "name": "HYBenson",
+          "value": 1128
+        },
+        {
+          "rank": 5,
+          "name": "voidwalker1101",
+          "value": 1110
+        },
+        {
+          "rank": 6,
+          "name": "Xiaobai4392",
+          "value": 1098
+        },
+        {
+          "rank": 7,
+          "name": "WintryBeet49277",
+          "value": 1065
+        },
+        {
+          "rank": 8,
+          "name": "wdtsxfop45",
+          "value": 957
+        },
+        {
+          "rank": 9,
+          "name": "BannerBoat45543",
+          "value": 832
+        },
+        {
+          "rank": 10,
+          "name": "Rou4251",
+          "value": 826
+        },
+        {
+          "rank": 11,
+          "name": "WeiBao2023",
+          "value": 659
+        },
+        {
+          "rank": 12,
+          "name": "Dahaoren2223",
+          "value": 625
+        },
+        {
+          "rank": 13,
+          "name": "goudan55542",
+          "value": 619
+        },
+        {
+          "rank": 14,
+          "name": "Workstar3887",
+          "value": 609
+        },
+        {
+          "rank": 15,
+          "name": "suobian4188",
+          "value": 542
+        },
+        {
+          "rank": 16,
+          "name": "firstday8838",
+          "value": 264
+        },
+        {
+          "rank": 17,
+          "name": "Giveawa",
+          "value": 238
+        },
+        {
+          "rank": 18,
+          "name": "LiHuiAO",
+          "value": 212
+        },
+        {
+          "rank": 19,
+          "name": "lvmk Ru1er",
+          "value": 206
+        },
+        {
+          "rank": 20,
+          "name": "lhr8155",
+          "value": 196
+        }
+      ]
+    },
+    {
+      "key": "DropItem",
+      "name": "乱丢垃圾",
+      "icon": "🗑️",
+      "unit": "次",
+      "description": "玩家丢弃物品次数。",
+      "players": 81,
+      "total": 42415,
+      "valueType": "count",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "Dahaoren2223",
+          "value": 7101
+        },
+        {
+          "rank": 2,
+          "name": "WeiBao2023",
+          "value": 7071
+        },
+        {
+          "rank": 3,
+          "name": "HYBenson",
+          "value": 4213
+        },
+        {
+          "rank": 4,
+          "name": "FunkyCanoe3764",
+          "value": 3281
+        },
+        {
+          "rank": 5,
+          "name": "Xiaobai4392",
+          "value": 2693
+        },
+        {
+          "rank": 6,
+          "name": "CastMammal72665",
+          "value": 2160
+        },
+        {
+          "rank": 7,
+          "name": "LatestDisc54537",
+          "value": 1805
+        },
+        {
+          "rank": 8,
+          "name": "wdtsxfop45",
+          "value": 1391
+        },
+        {
+          "rank": 9,
+          "name": "baishuijing6838",
+          "value": 1080
+        },
+        {
+          "rank": 10,
+          "name": "LiHuiAO",
+          "value": 994
+        },
+        {
+          "rank": 11,
+          "name": "RecentZul114514",
+          "value": 981
+        },
+        {
+          "rank": 12,
+          "name": "firstday8838",
+          "value": 973
+        },
+        {
+          "rank": 13,
+          "name": "voidwalker1101",
+          "value": 916
+        },
+        {
+          "rank": 14,
+          "name": "lhr8155",
+          "value": 822
+        },
+        {
+          "rank": 15,
+          "name": "xiaoD4188",
+          "value": 762
+        },
+        {
+          "rank": 16,
+          "name": "KaputFall3376",
+          "value": 728
+        },
+        {
+          "rank": 17,
+          "name": "Rou4251",
+          "value": 500
+        },
+        {
+          "rank": 18,
+          "name": "suobian4188",
+          "value": 496
+        },
+        {
+          "rank": 19,
+          "name": "balang123456",
+          "value": 470
+        },
+        {
+          "rank": 20,
+          "name": "goudan55542",
+          "value": 453
+        }
+      ]
+    },
+    {
+      "key": "ConsumeTotem",
+      "name": "超越生死",
+      "icon": "🔮",
+      "unit": "次",
+      "description": "玩家消耗不死图腾次数。",
+      "players": 9,
+      "total": 65,
+      "valueType": "count",
+      "rows": [
+        {
+          "rank": 1,
+          "name": "HYBenson",
+          "value": 20
+        },
+        {
+          "rank": 2,
+          "name": "Dahaoren2223",
+          "value": 16
+        },
+        {
+          "rank": 3,
+          "name": "KaputFall3376",
+          "value": 9
+        },
+        {
+          "rank": 4,
+          "name": "FunkyCanoe3764",
+          "value": 7
+        },
+        {
+          "rank": 5,
+          "name": "xiaoD4188",
+          "value": 5
+        },
+        {
+          "rank": 6,
+          "name": "WeiBao2023",
+          "value": 4
+        },
+        {
+          "rank": 7,
+          "name": "awaMYyyds",
+          "value": 2
+        },
+        {
+          "rank": 8,
+          "name": "firstday8838",
+          "value": 1
+        },
+        {
+          "rank": 9,
+          "name": "voidwalker1101",
+          "value": 1
+        }
+      ]
+    }
+  ]
+}
