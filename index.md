@@ -16,6 +16,9 @@ hero:
       text: 🏆 第七周目
       link: /legacy
     - theme: alt
+      text: 🤝 赞助榜单
+      link: /zanzhu
+    - theme: alt
       text: 🌐 网页平台
       link: http://110.42.109.24:42009/
     - theme: alt
