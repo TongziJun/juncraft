@@ -8,7 +8,7 @@ export default defineConfig({
     'JUNCRAFT 基岩版社区服务器 · 大厅、生存、小游戏三服互通。地址 110.42.109.24，大厅端口 42001。',
 
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    ['link', { rel: 'icon', type: 'image/png', href: '/images/logo-mark.png' }],
     ['meta', { name: 'theme-color', content: '#C62828' }],
     ['meta', { name: 'author', content: 'JUNCRAFT 管理组' }]
   ],
@@ -29,6 +29,7 @@ export default defineConfig({
   },
 
   themeConfig: {
+    logo: '/images/logo-mark.png',
     nav: [
       { text: '游玩指南', link: '/features' },
       { text: '加入我们', link: '/join' },
