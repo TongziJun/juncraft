@@ -1,6 +1,6 @@
 {
   "name": "juncraft-site",
-  "version": "1.33.2",
+  "version": "1.33.3",
   "private": true,
   "description": "JUNCRAFT（菌工艺）官方网站",
   "devDependencies": {
