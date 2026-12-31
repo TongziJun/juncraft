@@ -63,7 +63,7 @@ description: JUNCRAFT 三服游玩教程总览：连接大厅、认识三服，�
 | [生存服入门](/guide/survival/) | 刚进服干什么、新手礼包、菜单地图 |
 | [生存指令速查](/guide/survival/commands) | 可搜索、可复制的指令表 |
 | [领地系统](/guide/survival/land) | `/land` 圈地、购买、权限与费用 |
-| [公会](/guide/survival/guild) | 建立公会、会长职称与官员官职、升级任务树、公会领空与出入境通报、GDP 排名与 WebHub 公会档案 |
+| [公会](/guide/survival/guild) | 建立公会、会长称谓与官员任免、升级任务树、公会领空与出入境通报、GDP 排名与 WebHub 公会档案 |
 | [玩家大会](/player-rules) | 每周六 20:00–22:00 会期、`/dahui` 与 WebHub 议案联名/表决、玩家大会制度 |
 | [生存飞行](/guide/survival/flight) | `/dmayfly` 飞行套餐价格、按时扣费、OP 管理与公会领空禁飞规则 |
 | [网页地图](/guide/survival/webmap) | 网页地图地址、WebHub 账号登录、个人领地/公会领土切换 |
