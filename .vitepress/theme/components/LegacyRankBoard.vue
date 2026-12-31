@@ -22,7 +22,7 @@ const stats = computed(() => {
   const s = summary.value
   return [
     { icon: '👥', label: '有记录玩家', value: fmt(s.players), unit: '位' },
-    { icon: '🪙', label: '旧服金币总额', value: fmt(s.coins), unit: '金币' },
+  { icon: '🪙', label: '第七周目金币总额', value: fmt(s.coins), unit: '金币' },
     { icon: '⏳', label: '累计在线', value: fmt(s.onlineMinutes), unit: '分钟', sub: '约 ' + fmt(Math.round((s.onlineMinutes || 0) / 60)) + ' 小时' },
     { icon: '⛏️', label: '挖掘方块', value: fmt(s.blocksMined), unit: '块' },
     { icon: '🧱', label: '放置方块', value: fmt(s.blocksPlaced), unit: '块' },
@@ -65,20 +65,20 @@ onMounted(async () => {
 
 <template>
   <div class="legacy">
-    <div v-if="state === 'loading'" class="legacy__state">旧服数据正在加载…</div>
+    <div v-if="state === 'loading'" class="legacy__state">第七周目榜单正在加载…</div>
     <div v-else-if="state === 'error'" class="legacy__state legacy__state--warn">
-      暂时读取不到旧服榜单数据，请刷新页面重试。
+      暂时读取不到第七周目榜单数据，请刷新页面重试。
     </div>
     <template v-else>
       <div class="legacy__head">
         <div>
           <span class="legacy__kicker">RANKING ARCHIVE</span>
-          <h2>旧服历史数据总览</h2>
+          <h2>第七周目数据总览</h2>
         </div>
         <span class="legacy__snap">数据快照 · {{ snapshot }}</span>
       </div>
 
-      <div class="legacy__stats" aria-label="旧服统计数据">
+      <div class="legacy__stats" aria-label="第七周目统计数据">
         <div v-for="s in stats" :key="s.label" class="legacy__stat">
           <span class="legacy__stat-icon">{{ s.icon }}</span>
           <span class="legacy__stat-label">{{ s.label }}</span>
@@ -88,7 +88,7 @@ onMounted(async () => {
       </div>
 
       <div class="legacy__board">
-        <div class="legacy__tabs" role="tablist" aria-label="旧服排行榜分类">
+        <div class="legacy__tabs" role="tablist" aria-label="第七周目排行榜分类">
           <button
             v-for="b in boards"
             :key="b.key"
@@ -152,9 +152,9 @@ onMounted(async () => {
           <p class="legacy__meta">
             <span>每榜展示前 {{ rows.length }} 名</span>
             <span class="legacy__dot">·</span>
-            <span>数据来自旧服 Ranking-Data / LegacyMoney 存档</span>
+            <span>数据来自第七周目 Ranking-Data / LegacyMoney 存档</span>
             <span class="legacy__dot">·</span>
-            <span>旧服历史快照，不代表当前生存服数据</span>
+            <span>第七周目历史快照，不代表当前生存服数据</span>
           </p>
         </div>
       </div>

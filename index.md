@@ -13,7 +13,7 @@ hero:
       text: 🧭 游玩指南
       link: /features
     - theme: alt
-      text: 🏆 旧服荣耀榜
+      text: 🏆 第七周目榜单
       link: /legacy
     - theme: alt
       text: 🌐 网页平台
