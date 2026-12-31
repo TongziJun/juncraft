@@ -3,7 +3,7 @@ layout: home
 
 hero:
   name: "JUNCRAFT"
-  text: "基岩版社区服务器"
+  text: "游戏社区"
   tagline: '大厅 · 生存 · 小游戏 · 网页平台 ／ <span style="white-space:nowrap">110.42.109.24 : 42001</span>'
   actions:
     - theme: brand
