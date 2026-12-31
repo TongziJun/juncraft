@@ -39,7 +39,7 @@ description: JUNCRAFT 一页速查卡：三服地址端口、大厅与生存服�
 | 生存：网页平台账号 / 网站 | `/web` / `http://110.42.109.24:42009/` |
 | 小游戏：返回 FearCube 主大厅 | `/fear:lobby` 或 `/fear:hub` |
 
-> 回大厅用 `/servers`，回家用 `/home`。`/tpr`、`/tpa`、`/notice` 与钱包/红包 `/wallet` 现已开放；公会用 `/gonghui`，网页地图见 http://110.42.109.24:42007/ ；`/menu` →「传送」→「在线玩家」也可以传送到玩家身边。
+> 回大厅用 `/servers`，回家用 `/home`。`/tpr`、`/tpa`、`/notice` 与钱包/红包 `/wallet` 现已开放；公会用 `/org`，网页地图见 http://110.42.109.24:42007/ ；`/menu` →「传送」→「在线玩家」也可以传送到玩家身边。
 > 更全的指令 → [生存指令速查](/guide/survival/commands)。
 
 ## 🎲 11 个小游戏（按大厅分组）

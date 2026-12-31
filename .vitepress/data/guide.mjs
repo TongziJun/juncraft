@@ -240,9 +240,9 @@ export const commands = [
   { cmd: '/land help', group: '领地', desc: '查看领地指令帮助' },
 
   // 公会（orgEX 2.2.0）
-  { cmd: '/gonghui gui', group: '公会', desc: '打开公会主菜单', note: '别名：/guild gui' },
-  { cmd: '/gonghui my', group: '公会', desc: '打开我的公会管理' },
-  { cmd: '/gonghui gh', group: '公会', desc: '进入我的公会；未加入时浏览所有公会' },
+  { cmd: '/org gui', group: '公会', desc: '打开公会主菜单', note: '别名：/guild gui' },
+  { cmd: '/org my', group: '公会', desc: '打开我的公会管理' },
+  { cmd: '/org gh', group: '公会', desc: '进入我的公会；未加入时浏览所有公会' },
   { cmd: '/dmayfly', alias: '/dmf', group: '玩法与社交', desc: '打开生存飞行：购买套餐、开关飞行、查看剩余时长', note: '公会领空关闭时，外来玩家不能在其他公会领地内飞行' },
   { cmd: '/dmayfly op', group: '玩法与社交', desc: 'OP：飞行套餐、可用世界与玩家剩余时长管理' },
   { cmd: '/orgrank', group: '公会', desc: '查看公会排行榜' },

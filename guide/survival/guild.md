@@ -1,6 +1,6 @@
 ---
 title: 公会
-description: JUNCRAFT 生存服公会教程：/gonghui 政务指令、建立公会、会长称谓、官员任免、公会政令、政体、公会方针、GDP 与 WebHub 公会档案。
+description: JUNCRAFT 生存服公会教程：/org 政务指令、建立公会、会长称谓、官员任免、公会政令、政体、公会方针、GDP 与 WebHub 公会档案。
 ---
 
 # 🏛 公会
@@ -14,7 +14,7 @@ description: JUNCRAFT 生存服公会教程：/gonghui 政务指令、建立公�
 :::
 
 <div class="jf-tags">
-  <span class="jf-pill jf-pill--soft">/gonghui</span>
+  <span class="jf-pill jf-pill--soft">/org</span>
   <span class="jf-pill jf-pill--soft">公会会长</span>
   <span class="jf-pill jf-pill--soft">官员任免</span>
   <span class="jf-pill jf-pill--soft">公会政令</span>
@@ -30,9 +30,9 @@ description: JUNCRAFT 生存服公会教程：/gonghui 政务指令、建立公�
 
 | 指令 | 作用 |
 |:---|:---|
-| <CopyValue text="/gonghui gui" label="复制" /> | 打开公会政务主菜单（各公会、建立公会、入会等） |
-| <CopyValue text="/gonghui my" label="复制" /> | 打开我的公会政务（管理已入会的公会） |
-| <CopyValue text="/gonghui gh" label="复制" /> | 已入会时进入公会政务；未入会时浏览各公会 |
+| <CopyValue text="/org gui" label="复制" /> | 打开公会政务主菜单（各公会、建立公会、入会等） |
+| <CopyValue text="/org my" label="复制" /> | 打开我的公会政务（管理已入会的公会） |
+| <CopyValue text="/org gh" label="复制" /> | 已入会时进入公会政务；未入会时浏览各公会 |
 | <CopyValue text="/orgrank" label="复制" /> | 查看按公会 GDP 排名的公会实力榜 |
 
 ## 📜 会长称谓
@@ -113,7 +113,7 @@ description: JUNCRAFT 生存服公会教程：/gonghui 政务指令、建立公�
 
 ## ✈️ 公会领空与生存飞行
 
-公会领空由公会自行管理，**默认关闭**。公会会长或管理组（OP）可在 **`/gonghui my` / `/gonghui gh` → 公会设置 → 领空** 中开放或关闭。
+公会领空由公会自行管理，**默认关闭**。公会会长或管理组（OP）可在 **`/org my` / `/org gh` → 公会设置 → 领空** 中开放或关闭。
 
 - **领空关闭**：只有本公会正式成员可在本公会领土内使用[生存飞行](/guide/survival/flight)；无会籍玩家和其他公会的玩家在领土内禁止飞行，尝试起飞会被拒绝，正在飞行的外来玩家会被自动关闭飞行。
 - **领空开放**：所有玩家都可在本公会领土内正常飞行。
@@ -127,8 +127,8 @@ description: JUNCRAFT 生存服公会教程：/gonghui 政务指令、建立公�
 
 - 只统计 **正式成员**（已通过入会审批 / 已接受入会邀请）；不包括待审批的入会申请和未接受的邀请。
 - 按个人领地的 **2D 占地面积（XZ）** 合计；3D 领地同样按 XZ 面积计入，并另外保留体积数据。
-- `/gonghui my` 公会政务界面顶部会显示：成员领地合计、领地数量与正式成员人数。
-- 在 `/gonghui gh` 的公会详情中也会显示同样的领土合计。
+- `/org my` 公会政务界面顶部会显示：成员领地合计、领地数量与正式成员人数。
+- 在 `/org gh` 的公会详情中也会显示同样的领土合计。
 - 网页地图的「公会领土」模式按同一口径把成员领地合并显示。
 
 ::: tip 公会领土的统计
@@ -154,7 +154,7 @@ JUNCRAFT 的**公会 GDP** 是游戏内趣味综合指标，不是现实经济�
 
 ## 🏗 建立公会与入会
 
-1. 打开 <CopyValue text="/gonghui gui" label="复制" />。
+1. 打开 <CopyValue text="/org gui" label="复制" />。
 2. 选择 **建立公会**：拟定公会名，选择公会等级并支付创会费用（费用以游戏内界面为准）。
 3. 选择 **入会**：在列公会名单中选择公会提交入会申请，或接受该公会政务官 / 会长发出的入会邀请。
 4. 会长或政务官在 **公会政务** 中审批入会、邀请成员、分配权利和移交公会。
@@ -165,7 +165,7 @@ JUNCRAFT 的**公会 GDP** 是游戏内趣味综合指标，不是现实经济�
 
 ## ⚙️ 公会政务
 
-打开 <CopyValue text="/gonghui my" label="复制" /> 或 <CopyValue text="/gonghui gh" label="复制" /> 后，可进入公会政务界面：
+打开 <CopyValue text="/org my" label="复制" /> 或 <CopyValue text="/org gh" label="复制" /> 后，可进入公会政务界面：
 
 - **设置驻地、更改公会名、调整公会等级**：设置驻地传送大厅、更改公会名与公会规模；
 - **会长称谓**：自定义公会会长的正式称号；

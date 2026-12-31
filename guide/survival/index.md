@@ -48,7 +48,7 @@ description: JUNCRAFT 菌工艺生存服新手指南：新手礼包、3000 初�
 | 个人（第一项） | 顶部显示档案与服务器信息；称号、邮件、好友、死亡记录、PVP | [更多玩法](/guide/survival/activities) |
 | 传送 | 在线玩家、家园、公共传送点、玩家互传、随机传送、返回死亡点、跨服 | [传送说明](#传送与位置) |
 | 领地 | ULand 领地管理：圈地、领地信息、传送与帮助 | [领地系统](/guide/survival/land) |
-| 公会 | `/gonghui` 公会政务：建立公会、入会、会长称谓、官员任免、公会政令、政体、公会方针、GDP 与 WebHub 公会档案 | [公会](/guide/survival/guild) |
+| 公会 | `/org` 公会政务：建立公会、入会、会长称谓、官员任免、公会政令、政体、公会方针、GDP 与 WebHub 公会档案 | [公会](/guide/survival/guild) |
 | 玩家大会 | `/dahui`：提交议案、联名、会期投票；也可在 WebHub「玩家大会」参与 | [玩家规则](/player-rules) |
 | 商店 | 官方商店 / 玩家市场入口 | [金币与商店](/guide/survival/economy) |
 | 签到 | 打开每日签到界面 | [金币与商店](/guide/survival/economy) |

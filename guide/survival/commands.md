@@ -17,7 +17,7 @@ description: JUNCRAFT 生存服指令大全：菜单、传送、领地 /land、�
 ::: tip 2026-12-31 已开放
 邮件 `/mail` · 好友 `/friends` · 黑名单 `/myblacklist` · 投票清理 `/clean` · 网页账号 `/web`
 随机传送 `/tpr` · 玩家互传 `/tpa` · 公告 `/notice` · 钱包/红包 `/wallet`
-公会 `/gonghui` · 网页地图 `/bdslm`
+公会 `/org` · 网页地图 `/bdslm`
 生存飞行 `/dmayfly` · 玩家大会 `/dahui`
 :::
 
