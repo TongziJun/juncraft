@@ -47,7 +47,7 @@ description: JUNCRAFT 常见问题排查：149 报错、版本不匹配、进不
 | 输入 `/land new`、`/land perm` 提示未知命令 | 领地插件已换成 ULand，命令变了 | 现在用 `/land` 主菜单；选区用 `/land mode 2d`，加信任成员用 `/land trust 玩家名`；详见[领地系统](/guide/survival/land) |
 | 用木斧选了没反应 | 选区工具现在是木锄 | 换**木锄**，或用 `/land pos1`、`/land pos2` |
 | 想注册网页平台账号 / 打不开网页 | 网页账号要在游戏内注册 | 进游戏输入 `/web` 注册（账号名 = 游戏名）；网站是 <http://110.42.109.24:42009/>，详见[网页平台](/guide/webhub) |
-| 怎么发邮件、加好友、拉黑？ | 由 UMail / USocial 提供 | 分别输入 `/mail`、`/friends`；黑名单是 `/myblacklist`。**离线搜索依赖 UEssential，本服未安装，当前只能从在线列表选玩家**；详见[邮件系统](/guide/survival/mail)、[好友与黑名单](/guide/survival/social) |
+| 怎么发邮件、加好友、拉黑？ | 由 UMail / USocial 提供 | 分别输入 `/mail`、`/friends`；黑名单是 `/myblacklist`。**离线搜索已启用**（UEssential 玩家档案，至少 3 个字符），也可从在线列表选择；每日赠送金币已开启。详见[邮件系统](/guide/survival/mail)、[好友与黑名单](/guide/survival/social) |
 | 地上掉落物太多 / 想清理 | USweeper 提供实体清理 | `/clean` 发起或参与投票；管理员可用 `/cleanadmin` |
 | 商店里找不到某个物品 | 已下架/稀有物品不在官方商店出售 | 用 `/smsc` 去玩家市场找找，或自己探索获取 |
 | 金币怎么赚？ | — | 新手礼包、签到、官方回收、玩家市场、CDK/活动；详见[金币与商店](/guide/survival/economy) |

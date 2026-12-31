@@ -25,7 +25,7 @@ export const servers = [
     icon: '🌲',
     name: '菌工艺 · 生存服',
     subtitle: '生存世界 · 家园 · 经济',
-    desc: '老玩家的生存世界：新手礼包、领地、商店、菜单、邮件、好友、决斗与副本都在这里。',
+    desc: '老玩家的生存世界：新手礼包、领地、商店、菜单、邮件、好友与决斗都在这里。',
     port: 42010,
     limit: null,
     limitText: '以服内为准',
@@ -191,8 +191,8 @@ export const gameGroups = [
 
 // 生存服指令 —— 只收录据当前服务端配置/源码确认已注册、且模块处于开启状态的指令。
 // 「说明」列写使用要点或限制；禁用中的模块（如 /hub）不列入。
-// 数据来自：plugins/JMENU、UEssential、JUNCRAFTAddon、ULand、ShoppingMall、Ranking、duel、IKDungeon、
-// elevator、OneTitle、CDK、Clocks、IK-WeatherTime、GwHeadShow、CoupleSystem 等。
+// 数据来自：plugins/JMENU、UEssential、JUNCRAFTAddon、ULand、orgEX.lxl、ShoppingMall、Ranking、
+// duel、elevator、OneTitle、CDK、Clocks、IK-WeatherTime、GwHeadShow 等。
 export const commands = [
   // 菜单与设置
   { cmd: '/menu', alias: '/cd', group: '菜单与设置', desc: '打开主菜单（手持「菌菜单」钟表同效）', note: '绝大多数功能都能从菜单按钮进入' },
@@ -239,13 +239,13 @@ export const commands = [
   { cmd: '/land list', group: '领地', desc: '查看我的领地列表' },
   { cmd: '/land help', group: '领地', desc: '查看领地指令帮助' },
 
-  // 国度（orgEX 2.1.0）
-  { cmd: '/guodu gui', group: '国度', desc: '打开国度主菜单（原 /orgex 仍兼容）', note: '旧命令 /orgex gui 仍可使用' },
-  { cmd: '/guodu my', group: '国度', desc: '打开我的国度管理' },
-  { cmd: '/guodu gh', group: '国度', desc: '进入我的国度；未加入时浏览所有国度' },
-  { cmd: '/dmayfly', alias: '/dmf', group: '玩法与社交', desc: '打开生存飞行：购买套餐、开关飞行、查看剩余时长', note: '国家领空关闭时，外来玩家不能在政权领土内飞行' },
+  // 公会（orgEX 2.2.0）
+  { cmd: '/gonghui gui', group: '公会', desc: '打开公会主菜单', note: '别名：/guild gui' },
+  { cmd: '/gonghui my', group: '公会', desc: '打开我的公会管理' },
+  { cmd: '/gonghui gh', group: '公会', desc: '进入我的公会；未加入时浏览所有公会' },
+  { cmd: '/dmayfly', alias: '/dmf', group: '玩法与社交', desc: '打开生存飞行：购买套餐、开关飞行、查看剩余时长', note: '公会领空关闭时，外来玩家不能在其他公会领地内飞行' },
   { cmd: '/dmayfly op', group: '玩法与社交', desc: 'OP：飞行套餐、可用世界与玩家剩余时长管理' },
-  { cmd: '/orgrank', group: '国度', desc: '查看国度排行榜' },
+  { cmd: '/orgrank', group: '公会', desc: '查看公会排行榜' },
 
   // 网页地图
   { cmd: '/bdslm', group: '网页地图', desc: '查看网页地图与 WebHub 账号说明' },
@@ -265,13 +265,11 @@ export const commands = [
 
   // 玩法与社交
   { cmd: '/duel', group: '玩法与社交', desc: '打开决斗：发起或接受挑战，可下注' },
-  { cmd: '/ikfb', group: '玩法与社交', desc: '打开副本入口' },
   { cmd: '/pvp', group: '玩法与社交', desc: '开启或关闭 PVP' },
 
   // 2027 新春活动
   { cmd: '/newyearawards', group: '新春活动', desc: '查看 2027 新春活动称号奖励清单与称号 ID' },
   { cmd: '/newyearaward <玩家名> <称号ID>', group: '新春活动', desc: '给玩家发放活动限定称号奖励', note: '仅 GameMasters；也可用 xuid_<XUID> 指定离线玩家' },
-  { cmd: '/couple', group: '玩法与社交', desc: '打开伴侣系统菜单' },
   { cmd: '/mail', group: '玩法与社交', desc: '打开邮件系统：玩家邮件、附件与系统邮件' },
   { cmd: '/friends', group: '玩法与社交', desc: '打开好友系统菜单', note: '好友上限 30 人' },
   { cmd: '/myblacklist', group: '玩法与社交', desc: '打开黑名单系统菜单', note: '黑名单上限 50 人' },

@@ -7,7 +7,7 @@ description: JUNCRAFT 菌工艺生存服新手指南：新手礼包、3000 初�
 
 <p class="jf-lead">
 <strong>菌工艺 · 生存服</strong>（<code>110.42.109.24:42010</code>）是 JUNCRAFT 的老牌生存世界。
-这里有原版生存、领地保护、官方商店、玩家市场、称号、排行榜、决斗与副本——大部分功能都收在一个 <code>/menu</code> 里。
+这里有原版生存、领地保护、官方商店、玩家市场、称号、排行榜、决斗——大部分功能都收在一个 <code>/menu</code> 里。
 </p>
 
 <div class="jf-tags">
@@ -45,7 +45,7 @@ description: JUNCRAFT 菌工艺生存服新手指南：新手礼包、3000 初�
 
 | 菜单入口 | 能做什么 | 详细教程 |
 |:---|:---|:---|
-| 个人（第一项） | 顶部显示档案与服务器信息；称号、邮件、好友、伴侣、死亡记录、PVP | [更多玩法](/guide/survival/activities) |
+| 个人（第一项） | 顶部显示档案与服务器信息；称号、邮件、好友、死亡记录、PVP | [更多玩法](/guide/survival/activities) |
 | 传送 | 在线玩家、家园、公共传送点、玩家互传、随机传送、返回死亡点、跨服 | [传送说明](#传送与位置) |
 | 领地 | ULand 领地管理：圈地、领地信息、传送与帮助 | [领地系统](/guide/survival/land) |
 | 公会 | `/gonghui` 公会政务：建立公会、入会、会长称谓、官员任免、公会政令、政体、公会方针、GDP 与 WebHub 公会档案 | [公会](/guide/survival/guild) |
@@ -104,7 +104,7 @@ description: JUNCRAFT 菌工艺生存服新手指南：新手礼包、3000 初�
 - [邮件系统](/guide/survival/mail) —— `/mail` 写信、附件、费用与撤回
 - [好友与黑名单](/guide/survival/social) —— `/friends` 好友与私信、`/myblacklist` 黑名单
 - [实体清理](/guide/survival/clean) —— `/clean` 投票清理与保护规则
-- [决斗 · 副本 · 更多](/guide/survival/activities) —— `/duel`、`/ikfb`、电梯、邮件、好友、清理等
+- [决斗 · 更多](/guide/survival/activities) —— `/duel`、电梯、邮件、好友、清理等
 - [网页平台](/guide/webhub) —— `/web` 注册账号、网页聊天、站内信与网页领地
 
 <p class="jf-next">

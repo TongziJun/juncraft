@@ -75,7 +75,7 @@ description: JUNCRAFT 生存服经济指南：金币怎么获得、/wallet 钱�
 <p class="jf-next">
   <a href="/guide/survival/">← 生存服入门</a>
   <a href="/guide/survival/land">领地系统 →</a>
-  <a href="/guide/survival/activities">决斗 · 副本 · 更多 →</a>
+<a href="/guide/survival/activities">决斗 · 更多 →</a>
 </p>
 
 <GuideMeta />

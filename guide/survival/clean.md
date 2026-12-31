@@ -26,7 +26,7 @@ description: JUNCRAFT 生存服 USweeper 实体清理教程：/clean 投票清�
 | **实体数量超限** | 每 30 秒检查一次，可清理实体超过 **200** 个时触发 |
 | **玩家投票** | `/clean` 发起或参与，投票 **30 秒** |
 | **管理员手动** | `/cleanadmin` |
-| **TPS 过低自动清理** | 当前关闭（缺少 UEssential 的 TPS 接口） |
+| **TPS 过低自动清理** | 当前关闭（USweeper 配置 `tps.enabled=false`；UEsssential 已提供 TPS 接口） |
 
 清理开始前有 **15 秒**预告，结束后有 **60 秒**安全冷却，避免短时间内反复清。
 
@@ -61,7 +61,7 @@ description: JUNCRAFT 生存服 USweeper 实体清理教程：/clean 投票清�
 - **我放在地上的东西突然没了？** 可能正好赶上定时清理或投票清理。清理前有 15 秒预告，贵重物品请放进箱子。
 - **我的宠物 / 村民会被清吗？** 已命名、已驯服、已装备的实体和多数白名单实体受保护；没名字的普通怪物/掉落物会被清。
 - **为什么 `/clean` 点了没反应？** 已经有投票进行中就去投票；刚清理完的 60 秒冷却内不能重复触发。
-- **TPS 自动清理怎么不工作？** 该功能依赖 UEssential，本服未安装，已关闭。
+- **TPS 自动清理怎么不工作？** 当前 USweeper 配置 `tps.enabled=false`，所以 TPS 触发清理未开启（UEssential 已安装并已提供 TPS 接口）；仍可使用投票 `/clean` 与管理员 `/cleanadmin`。
 - **查看当前实体数量**：用 `/cleanadmin analyse`（管理员），普通玩家看 `/clean` 的投票提示。
 
 <p class="jf-next">

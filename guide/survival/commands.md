@@ -1,6 +1,6 @@
 ---
 title: 生存指令速查
-description: JUNCRAFT 生存服指令大全：菜单、传送、领地 /land、商店 /sm、钱包、签到、称号、决斗 /duel 与副本 /ikfb，可搜索、可一键复制。
+description: JUNCRAFT 生存服指令大全：菜单、传送、领地 /land、商店 /sm、钱包、签到、称号、决斗 /duel，可搜索、可一键复制。
 ---
 
 # ⌨️ 生存指令速查
