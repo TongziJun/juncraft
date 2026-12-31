@@ -63,10 +63,10 @@ description: JUNCRAFT 三服游玩教程总览：连接大厅、认识三服，�
 | [生存服入门](/guide/survival/) | 刚进服干什么、新手礼包、菜单地图 |
 | [生存指令速查](/guide/survival/commands) | 可搜索、可复制的指令表 |
 | [领地系统](/guide/survival/land) | `/land` 圈地、购买、权限与费用 |
-| [国家政权](/guide/survival/country) | 建立国家、元首称谓、官员任免、国家政令、政体、国策、GDP 排名与 WebHub 国家档案 |
+| [公会](/guide/survival/guild) | 建立公会、会长称谓、官员任免、公会政令、政体、公会方针、GDP 排名与 WebHub 公会档案 |
 | [玩家大会](/player-rules) | 每周六 20:00–22:00 会期、`/dahui` 与 WebHub 议案联名/表决、玩家大会制度 |
-| [生存飞行](/guide/survival/flight) | `/dmayfly` 飞行套餐价格、按时扣费、OP 管理与国家领空禁飞规则 |
-| [网页地图](/guide/survival/webmap) | 网页地图地址、WebHub 账号登录、个人领地/国家领土切换 |
+| [生存飞行](/guide/survival/flight) | `/dmayfly` 飞行套餐价格、按时扣费、OP 管理与公会领空禁飞规则 |
+| [网页地图](/guide/survival/webmap) | 网页地图地址、WebHub 账号登录、个人领地/公会领土切换 |
 | [金币与商店](/guide/survival/economy) | 金币来源、`/sm` 商店、回收、钱包、签到 |
 | [邮件系统](/guide/survival/mail) | `/mail` 写信、金币与物品附件、费用、撤回与系统邮件 |
 | [好友与黑名单](/guide/survival/social) | `/friends` 好友申请与私信、`/myblacklist` 拉黑与解除 |

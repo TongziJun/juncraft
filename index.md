@@ -28,7 +28,7 @@ hero:
 features:
   - icon: ✨
     title: 服务器特色
-    details: 三服互通 · 大厅 / 生存 / 小游戏<br>领地、国家政权、经济、商店与社交
+    details: 三服互通 · 大厅 / 生存 / 小游戏<br>领地、公会、经济、商店与社交
     link: /features
     linkText: 查看全部特色
 
