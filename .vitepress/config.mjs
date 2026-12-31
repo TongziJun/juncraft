@@ -32,7 +32,6 @@ export default defineConfig({
     logo: '/images/logo-mark.png',
     nav: [
       { text: '游玩指南', link: '/features' },
-      { text: '第七周目榜单', link: '/legacy' },
       { text: '赞助榜单', link: '/zanzhu' },
       { text: '加入我们', link: '/join' },
       { text: '新春庆典', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
