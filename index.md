@@ -38,6 +38,12 @@ features:
     link: /features
     linkText: 查看全部特色
 
+  - icon: 🏡
+    title: 田园筑梦
+    details: 建筑激励计划重新开放<br>立项扶持 · 10元红包 · 完工奖励
+    link: /builder
+    linkText: 查看计划
+
   - icon: 🔌
     title: 加入我们
     details: 110.42.109.24（IP 直连）<br>大厅 42001 · 生存 42010<br>小游戏 42006 · 基岩版 1.26.60

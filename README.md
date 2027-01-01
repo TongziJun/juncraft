@@ -48,7 +48,7 @@
 │   └── cheatsheet.md              # 一页速查卡
 ├── notice.md, tos.md, optos.md    # 公告与规范
 ├── lj.md, team.md, picture.md     # 链接公示 / 管理团队 / 往昔影像
-├── zanzhu.md, builder.md          # 赞助榜 / 田园筑梦（存档）
+├── zanzhu.md, builder.md          # 赞助榜 / 田园筑梦建筑激励计划
 ├── rank-service/                  # 积分服务壳子（Node.js）：服务端 + LSE 队列同步代理 + 接入文档
 ├── package.json
 └── package-lock.json
