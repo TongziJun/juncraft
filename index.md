@@ -13,6 +13,9 @@ hero:
       text: 🧭 游玩指南
       link: /features
     - theme: alt
+      text: 🏡 田园筑梦
+      link: /builder
+    - theme: alt
       text: 🏆 第七周目
       link: /legacy
     - theme: alt
@@ -40,7 +43,7 @@ features:
 
   - icon: 🏡
     title: 田园筑梦
-    details: 建筑激励计划重新开放<br>立项扶持 · 10元红包 · 完工奖励
+    details: 建筑激励计划重新开放<br>玩家投票 · 前三名共同瓜分10元奖金
     link: /builder
     linkText: 查看计划
 
