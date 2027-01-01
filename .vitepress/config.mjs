@@ -37,7 +37,7 @@ export default defineConfig({
           { text: '加入我们', link: '/join' },
           { text: '游玩指南', link: '/features' },
           { text: '教程总览', link: '/guide/' },
-          { text: '版本与兼容', link: '/join#versions' }
+          { text: '服务器信息公示', link: '/server-info' }
         ]
       },
       {
@@ -71,6 +71,7 @@ export default defineConfig({
       {
         text: '游戏服务',
         items: [
+          { text: '服务器信息公示', link: '/server-info' },
           { text: '游玩指南', link: '/features' },
           { text: '加入我们', link: '/join' },
           { text: '新春庆典', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },

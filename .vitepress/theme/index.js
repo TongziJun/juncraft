@@ -12,6 +12,7 @@ import GameCards from './components/GameCards.vue'
 import GuideChecklist from './components/GuideChecklist.vue'
 import GuideMeta from './components/GuideMeta.vue'
 import ServerCards from './components/ServerCards.vue'
+import ServerVersionBoard from './components/ServerVersionBoard.vue'
 import CommandTable from './components/CommandTable.vue'
 
 /** @type {import('vitepress').Theme} */
@@ -36,6 +37,7 @@ export default {
     app.component('GuideChecklist', GuideChecklist)
     app.component('GuideMeta', GuideMeta)
     app.component('ServerCards', ServerCards)
+    app.component('ServerVersionBoard', ServerVersionBoard)
     app.component('CommandTable', CommandTable)
   }
 }

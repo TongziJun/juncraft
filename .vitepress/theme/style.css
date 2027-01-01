@@ -583,3 +583,20 @@
 @media (prefers-reduced-motion: reduce) {
   .VPHome * { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* 服务器信息公示：连接指南中的速览与页面底部导航。 */
+.sv-join-summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px; margin: 14px 0 12px; }
+.sv-join-summary > div { display: flex; flex-direction: column; gap: 4px; min-width: 0; padding: 16px; border: 1px solid var(--jc-line); border-radius: 12px; background: var(--jc-surface); box-shadow: var(--jc-shadow); }
+.sv-join-summary span { color: var(--vp-c-text-3); font-size: 11px; letter-spacing: .04em; }
+.sv-join-summary strong { color: var(--vp-c-text-1); font-size: 20px; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.sv-join-summary small { color: var(--vp-c-text-2); font-size: 11.5px; line-height: 1.55; letter-spacing: 0; }
+.vp-doc .sv-join-more { margin: 10px 0 0; font-size: 14px; font-weight: 650; }
+.vp-doc .sv-join-more a, .vp-doc .sv-next-links a { color: var(--vp-c-brand-1); text-decoration: none; }
+.vp-doc .sv-join-more a:hover, .vp-doc .sv-next-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.vp-doc .sv-next-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0 0; }
+.vp-doc .sv-next-links a { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 15px; border: 1px solid var(--jc-line); border-radius: 9px; background: var(--jc-surface); font-size: 13px; font-weight: 600; }
+.vp-doc .sv-next-links a:hover { border-color: var(--vp-c-brand-2); text-decoration: none; }
+@media (max-width: 700px) {
+  .sv-join-summary { grid-template-columns: 1fr; gap: 8px; }
+  .sv-join-summary > div { padding: 13px; }
+}
