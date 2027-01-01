@@ -31,12 +31,35 @@ export default defineConfig({
   themeConfig: {
     logo: '/images/logo-mark.png',
     nav: [
-      { text: '游玩指南', link: '/features' },
-      { text: '田园筑梦', link: '/builder' },
-      { text: '赞助榜单', link: '/zanzhu' },
-      { text: '加入我们', link: '/join' },
-      { text: '新春庆典', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
-      { text: '意见反馈', link: '/feedback-center' }
+      {
+        text: '开始游玩',
+        items: [
+          { text: '加入我们', link: '/join' },
+          { text: '游玩指南', link: '/features' },
+          { text: '教程总览', link: '/guide/' },
+          { text: '版本与兼容', link: '/join#versions' }
+        ]
+      },
+      {
+        text: '服务器',
+        items: [
+          { text: '三服特色', link: '/features' },
+          { text: '田园筑梦', link: '/builder' },
+          { text: '网页平台', link: 'http://110.42.109.24:42009/', target: '_blank', rel: 'noreferrer' },
+          { text: '新春庆典', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' }
+        ]
+      },
+      {
+        text: '社区',
+        items: [
+          { text: '社区与反馈', link: '/feedback-center' },
+          { text: '玩家守则', link: '/player-rules' },
+          { text: '管理团队', link: '/team' },
+          { text: '赞助榜单', link: '/zanzhu' }
+        ]
+      },
+      { text: '更新日志', link: '/updates' },
+      { text: '加入我们', link: '/join' }
     ],
 
     sidebar: [

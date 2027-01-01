@@ -14,7 +14,7 @@ description: JUNCRAFT 2027 新年庆典大厅玩法指南：传送 NPC、/menu �
   <span class="jf-pill">入口服务器</span>
   <span class="jf-pill jf-pill--soft">中世纪酒馆</span>
   <span class="jf-pill jf-pill--soft">上限 50 人</span>
-  <span class="jf-pill jf-pill--soft">基岩版 1.26.60</span>
+  <span class="jf-pill jf-pill--soft">推荐基岩版 1.26.60</span>
   <span class="jf-pill jf-pill--soft">NBS 背景音乐</span>
   <span class="jf-pill jf-pill--soft">积分独立上报</span>
   <span class="jf-pill jf-pill--soft">大厅侧边栏</span>

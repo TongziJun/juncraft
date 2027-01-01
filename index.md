@@ -3,125 +3,109 @@ layout: home
 
 hero:
   name: "JUNCRAFT"
-  text: "游戏社区"
-  tagline: '大厅 · 生存 · 小游戏 · 网页平台 ／ <span style="white-space:nowrap">110.42.109.24 : 42001</span>'
+  text: "在方块世界里，一起生活。"
+  tagline: "基岩版游戏社区 · 大厅 / 生存 / 小游戏 / 网页平台"
+  image:
+    src: /images/logo-mark.png
+    alt: JUNCRAFT 官方标志
   actions:
     - theme: brand
-      text: 🔌 加入我们
+      text: 开始游玩
       link: /join
     - theme: alt
-      text: 🧭 游玩指南
-      link: /features
+      text: 游玩教程
+      link: /guide/
     - theme: alt
-      text: 🏡 田园筑梦
+      text: 田园筑梦
       link: /builder
-    - theme: alt
-      text: 🏆 第七周目
-      link: /legacy
-    - theme: alt
-      text: 🤝 赞助榜单
-      link: /zanzhu
-    - theme: alt
-      text: 🌐 网页平台
-      link: http://110.42.109.24:42009/
-    - theme: alt
-      text: 🛡️ 玩家守则
-      link: /player-rules
-    - theme: alt
-      text: 👥 管理团队
-      link: /team
-    - theme: alt
-      text: 💬 官方群聊
-      link: https://qm.qq.com/q/e5Hpz4ElZC
 
 features:
-  - icon: ✨
-    title: 服务器特色
-    details: 三服独立 · 大厅 / 生存 / 小游戏<br>领地、公会、经济、商店与社交
+  - icon: "01"
+    title: 三种节奏，一个社区
+    details: 大厅集合互动，生存服建设经营，小游戏服随时开一局。
     link: /features
-    linkText: 查看全部特色
+    linkText: 看看三服特色
 
-  - icon: 🏡
-    title: 田园筑梦
-    details: 本期主题：羊年新春建筑<br>玩家投票 · 前三名共同瓜分10元奖金
+  - icon: "02"
+    title: 把想象建在大地上
+    details: 田园筑梦面向所有建筑爱好者。查看本期主题、玩家投稿与投票结果。
     link: /builder
-    linkText: 查看计划
+    linkText: 前往田园筑梦
 
-  - icon: 🔌
-    title: 加入我们
-    details: 110.42.109.24（IP 直连）<br>大厅 42001 · 生存 42010<br>小游戏 42006 · 基岩版 1.26.60
-    link: /join
-    linkText: 连接指南
+  - icon: "03"
+    title: 离开游戏，故事还在继续
+    details: 查看背包与地图、浏览商店和公会档案，也可以在网页上提交反馈。
+    link: /feedback-center
+    linkText: 社区服务总览
 
-  - icon: 🌐
-    title: 游戏特色
-    details: 大厅 · 生存 · 小游戏 独立计分<br>网页平台 · 网页地图 · 反馈中心
-    link: /guide/webhub
-    linkText: 网页平台教程
-
-  - icon: 🛡️
-    title: 玩家守则
-    details: 管理条例 · 玩家规则 · 管理规范<br>公开规则 · 公开处罚 · 玩家大会
+  - icon: "04"
+    title: 公开、清楚、可查
+    details: 玩家规则、管理规范、团队成员和处罚公示，都可以在官网查阅。
     link: /player-rules
-    linkText: 查看玩家规则
+    linkText: 查看玩家守则
 
-  - icon: ⚖️
-    title: 处罚公示
-    details: 管理组公开的处罚记录<br>违规等级 · 处罚理由 · 处罚时间
-    link: http://110.42.109.24:42008/penalties
-    linkText: 查看处罚公示
-
-  - icon: 👥
-    title: 管理团队
-    details: 服主 · 技术 · 合作伙伴<br>建筑师审核 · 社区协调
-    link: /team
-    linkText: 认识管理团队
-
-  - icon: 📜
-    title: 更新日志
-    details: 官网与服务器的版本更新<br>版本号 · 日期 · 更新内容
+  - icon: "05"
+    title: 每一次更新都有记录
+    details: 新玩法、体验调整与问题修复，都整理在持续更新的版本日志里。
     link: /updates
-    linkText: 查看更新日志
+    linkText: 阅读更新日志
 
-  - icon: 🎮
-    title: 游玩教程
-    details: 从连接进服到三服玩法<br>逐步教程 · 常见问题 · 一页速查
+  - icon: "06"
+    title: 第一次来？从这里开始
+    details: 从选择客户端版本、连接服务器，到熟悉第一套指令，按步骤完成。
     link: /guide/
-    linkText: 教程总览
+    linkText: 打开游玩教程
 ---
 
-### 🏰 欢迎来到 JUNCRAFT
-
-JUNCRAFT 是一个面向基岩版玩家的社区服务器：**大厅**集合互动，**生存服**建设经营，**小游戏服**随时开一局。服务器同时提供网页平台、网页地图、反馈中心、公开规则与管理团队，让大家玩得明白、建得安心。
-
-> **服务器地址**：`110.42.109.24`（IP 直连）· 大厅 `42001` / 生存 `42010` / 小游戏 `42006` · 基岩版 **1.26.60**
-
-### 📜 规则与团队
-
-<div class="jf-route-grid">
-  <a class="jf-route" href="/player-rules">
-    <span class="jf-route__step">公开规则</span>
-    <span class="jf-route__title">🗳️ 玩家守则</span>
-    <span class="jf-route__desc">玩家大会订立的《玩家规则》，以及《管理条例》《管理规范》入口。</span>
-  </a>
-  <a class="jf-route" href="/team">
-    <span class="jf-route__step">社区成员</span>
-    <span class="jf-route__title">👥 管理团队</span>
-    <span class="jf-route__desc">了解服主、技术、建筑师审核与社区协调分别由谁负责。</span>
-  </a>
-  <a class="jf-route" href="/feedback-center">
-    <span class="jf-route__step">社区支持</span>
-    <span class="jf-route__title">📮 意见反馈</span>
-    <span class="jf-route__desc">意见与建议、玩家举报、工单进度查询，从这里开始。</span>
-  </a>
+<div class="jc-home-intro">
+  <span class="jc-eyebrow">WELCOME TO JUNCRAFT</span>
+  <h2>三座服务器，一个可以常回来的地方。</h2>
+  <p>无论你是第一次接触基岩版服务器，还是已经习惯了和伙伴一起开荒，这里都有属于你的位置。先了解怎么进服，再挑一种喜欢的节奏开始。</p>
 </div>
 
-### 🚀 三步进服
+<div class="jc-home-section-head">
+  <div>
+    <span class="jc-eyebrow">QUICK START</span>
+    <h2>三步，加入 JUNCRAFT</h2>
+  </div>
+  <a class="jc-text-link" href="/join">完整连接指南 <span aria-hidden="true">→</span></a>
+</div>
 
-1. 把基岩版客户端更新到 **1.26.60**；
-2. 服务器列表添加 `110.42.109.24`，端口 `42001`；
-3. 保存并进入大厅，通过 NPC 或 `/menu` 前往生存 / 小游戏。
+<ol class="jc-steps">
+  <li><span>01</span><h3>准备客户端</h3><p>优先更新到基岩版 <strong>1.26.60</strong>，其他兼容版本可在连接指南中核对。</p></li>
+  <li><span>02</span><h3>添加服务器</h3><p>在服务器列表填写 <code>110.42.109.24</code>，端口选择大厅 <code>42001</code>。</p></li>
+  <li><span>03</span><h3>进入大厅</h3><p>保存后加入游戏，通过大厅 NPC 或 <code>/menu</code> 前往生存服与小游戏服。</p></li>
+</ol>
 
-[➡️ 查看连接指南](/join) · [🎮 打开游玩教程](/guide/) · [📌 一页速查卡](/guide/cheatsheet) · [❓ 常见问题](/guide/faq)
+<div class="jc-home-section-head">
+  <div>
+    <span class="jc-eyebrow">FIND YOUR WAY</span>
+    <h2>接下来想去哪里？</h2>
+  </div>
+</div>
 
-> 想查看活动与积分？请前往 [2027 新春专栏](http://110.42.109.24:42005/)；官方交流群：**837940467**。
+<div class="jc-home-links">
+  <a class="jc-home-link" href="/features"><span class="jc-home-link__label">探索大厅</span><h3>认识三服玩法</h3><p>先看各服的特色、节奏与适合的玩家。</p><span class="jc-home-link__arrow" aria-hidden="true">→</span></a>
+  <a class="jc-home-link" href="/guide/survival/"><span class="jc-home-link__label">落地生存</span><h3>从生存服入门开始</h3><p>领地、公会、经济与常用指令，一站了解。</p><span class="jc-home-link__arrow" aria-hidden="true">→</span></a>
+  <a class="jc-home-link" href="/guide/minigame/"><span class="jc-home-link__label">随时开局</span><h3>发现小游戏玩法</h3><p>跑酷、扫雷、坠落挑战等玩法与规则说明。</p><span class="jc-home-link__arrow" aria-hidden="true">→</span></a>
+  <a class="jc-home-link" href="/feedback-center"><span class="jc-home-link__label">联系社区</span><h3>反馈、举报与进度查询</h3><p>问题和建议有迹可循，每一条工单都有后续。</p><span class="jc-home-link__arrow" aria-hidden="true">→</span></a>
+</div>
+
+<div class="jc-home-governance">
+  <div>
+    <span class="jc-eyebrow">TRANSPARENT COMMUNITY</span>
+    <h2>安心游玩，明明白白。</h2>
+    <p>从进入服务器的那一刻起，规则对每个人都一样。你可以查看管理条例与玩家规则，也可以了解处罚依据和申诉反馈渠道。</p>
+  </div>
+  <div class="jc-home-governance__links">
+    <a href="/tos">管理条例 <span aria-hidden="true">→</span></a>
+    <a href="/optos">管理规范 <span aria-hidden="true">→</span></a>
+    <a href="/team">管理团队 <span aria-hidden="true">→</span></a>
+    <a href="http://110.42.109.24:42008/penalties" target="_blank" rel="noopener noreferrer">处罚公示 <span aria-hidden="true">↗</span></a>
+  </div>
+</div>
+
+<div class="jc-home-cta">
+  <div><span class="jc-eyebrow">SEE YOU IN GAME</span><h2>准备好出发了吗？</h2><p>服务器地址 <code>110.42.109.24</code> · 官方交流群 <strong>837940467</strong></p></div>
+  <div class="jc-home-cta__actions"><a class="jc-button jc-button--primary" href="/join">查看连接指南 <span aria-hidden="true">→</span></a><a class="jc-button" href="/guide/cheatsheet">打开一页速查卡</a></div>
+</div>
