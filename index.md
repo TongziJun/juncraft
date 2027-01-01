@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "JUNCRAFT"
   text: "在方块世界里，一起生活。"
-  tagline: "基岩版游戏社区 · 大厅 / 生存 / 小游戏 / 网页平台"
+  tagline: '<span class="jc-hero-tag jc-hero-tag--primary">MINECRAFT 基岩版</span><span class="jc-hero-tag">大厅 · 生存 · 小游戏</span><span class="jc-hero-tag">网页社区</span>'
   actions:
     - theme: brand
       text: 开始游玩
