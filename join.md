@@ -1,131 +1,109 @@
-# 🎮 服务器连接指南
-
-> **JUNCRAFT** · 基岩版社区服务器，欢迎加入我们！
->
-> 第一次来？先看 [游玩教程总览](/guide/)，从连接到各个玩法都有逐步教程。
-
+---
+title: 加入我们
+description: JUNCRAFT 服务器连接指南：填写地址与端口、三步进入大厅，查看运行核心、CrossBind 客户端版本支持、子服跳转方式和常见问题。
 ---
 
-## 📌 连接信息
+# 加入我们
 
-| 项目 | 信息 |
-|:---|:---|
-| **服务器地址** | `110.42.109.24` |
-| **大厅端口** | `42001` |
-| **生存服端口** | `42010` |
-| **小游戏服端口** | `42006` |
-| **推荐客户端** | 基岩版 Minecraft **1.26.60** · 其他兼容版本见[服务器信息公示](/server-info) |
-| **支持平台** | iOS / Android / Windows / 主机（基岩版之间互通） |
-| **服务器架构** | 大厅 + 生存 + 小游戏 |
+<p class="jg-page-lead">第一次来到 JUNCRAFT？从这里拿到服务器地址，选好客户端，三步进入大厅。玩法和版本信息也都整理在同一页。</p>
 
-::: warning 请用 IP 直连（不要填域名）
-服务器地址请填写 **`110.42.109.24`**。域名 `juncraft.xyz` 在 NetherNet 的 HTTP 信令握手时会被云厂商按「未备案域名」拦截，客户端会报 `Terracotta / InitialConnection-149`；使用 IP 直连不会再触发。
-:::
+<JoinQuickStart />
 
-::: tip 一键添加服务器
-[点此快速添加服务器](minecraft://?addExternalServer=JUNCRAFT%202027||110.42.109.24:42001)
-（已安装基岩版时点击可直接添加；若未跳转，请按下文手动添加。**端口是 42001，不是默认的 19132**。）
-:::
+## 三步进服 {#steps}
 
-::: tip 怎么去子服
-进入大厅后，点击出生点旁的**传送 NPC**（生存 / 小游戏），或在聊天框输入 `/menu` 选择服务器。详见[大厅指南](/guide/lobby)。
-:::
+<p class="jg-section-lead">推荐先进入大厅，再前往想玩的服务器。</p>
 
-::: info 大厅里能玩什么
-- **传送 NPC**：点击即可前往对应服务器
-- **服务器菜单**：`/menu`，也可查看积分榜与签到
-- **大厅答题**：`/quiz` 答题，答对 +2 分
-- **每日签到**：`/checkin` 每天一次 +5 分，连续 7 天及以上 +7 分
-- **积分榜**：`/top` 查看前 10 名
+<ol class="jc-steps jg-steps">
+  <li><span>01</span><h3>准备客户端</h3><p>优先更新到基岩版 <strong>1.26.60</strong>。其他受支持版本可在<a href="#versions">版本支持</a>中核对。</p></li>
+  <li><span>02</span><h3>添加服务器</h3><p>打开「游戏 → 服务器 → 添加服务器」，地址填 <code>110.42.109.24</code>，端口填 <code>42001</code>。</p></li>
+  <li><span>03</span><h3>进入大厅</h3><p>保存并加入，等待资源包下载完成；再通过传送 NPC 或 <code>/menu</code> 前往生存服与小游戏服。</p></li>
+</ol>
 
-完整玩法见[大厅指南](/guide/lobby)。
-:::
+## 服务器与版本支持 {#versions}
 
-::: tip 客户端怎么选
-优先使用原生 **1.26.60**（协议 **2225**）。生存服与小游戏服已启用 **CrossBind 1.0.2**，清单内的其他版本可通过协议转换接入；跨版本不保证附加包和跨服传输完全兼容，遇到问题请先切回原生 1.26.60。
-:::
+<ServerVersionBoard />
 
-## 服务器信息与版本支持 {#versions}
+## 服务器架构 {#network}
 
-<div class="sv-join-summary">
-  <div><span>推荐客户端</span><strong>1.26.60</strong><small>协议 2225 · 原生直连</small></div>
-  <div><span>运行核心</span><strong>BDS 1.26.60.6</strong><small>生存 / 小游戏 · LeviLamina 26.60.14</small></div>
-  <div><span>可接入协议</span><strong>12 组</strong><small>1.21.120 — 1.26.70 · 11 条转换路由</small></div>
+<p class="jg-section-lead">只需连接大厅 <code>42001</code>，其他玩法从大厅进入，不需要逐个添加。</p>
+
+<div class="jg-routes">
+  <article class="jg-route">
+    <span class="jg-route__tag">从大厅出发</span>
+    <h3>大厅 → 生存 / 小游戏</h3>
+    <p>点击出生点旁的<strong>传送 NPC</strong>，或输入 <code>/menu</code> 选择目标服务器。</p>
+    <a href="/guide/lobby">了解大厅玩法 →</a>
+  </article>
+  <article class="jg-route">
+    <span class="jg-route__tag">从生存返回</span>
+    <h3>生存 → 大厅</h3>
+    <p>输入 <code>/servers</code>，在跨服菜单中选择「大厅」。</p>
+    <a href="/guide/survival/">生存服入门 →</a>
+  </article>
+  <article class="jg-route jg-route--notice">
+    <span class="jg-route__tag">小游戏返回提示</span>
+    <h3>别回错大厅</h3>
+    <p>小游戏里的「返回大厅」回到 FearCube 主大厅，仍在 <code>42006</code>。回 JUNCRAFT 大厅请退出后重新连接 <code>42001</code>。</p>
+    <a href="/guide/minigame/">小游戏玩法 →</a>
+  </article>
 </div>
 
-<p class="sv-join-more"><a href="/server-info">查看服务器信息公示：完整版本清单、协议号与兼容说明 →</a></p>
+<div class="jg-mini-note">
+  <strong>关于新春积分榜</strong>
+  <p>小游戏、生存、大厅三处积分会汇总到 <a href="http://110.42.109.24:42005/" target="_blank" rel="noopener noreferrer">2027 新春专栏</a> 并自动更新。积分只用于活动排名，不是服务器货币。若大厅提示维护或传送失败，请到官方群反馈。</p>
+</div>
 
----
+## 常见问题 {#faq}
 
-## 🧩 服务器架构
+<div class="jg-faq-list">
+  <details open>
+    <summary>提示版本不匹配或无法连接？</summary>
+    <div class="jg-faq-body">
+      <ul>
+        <li>优先使用原生基岩版 <strong>1.26.60</strong>；其他版本请对照<a href="#versions">版本支持清单</a>，适配不代表逐版实测。</li>
+        <li>检查地址与端口是否为 <code>110.42.109.24</code> 和 <code>42001</code>，尤其不要使用默认端口。</li>
+        <li>换一个网络环境重试；仍然失败时，把报错截图和客户端版本发到官方群。</li>
+      </ul>
+    </div>
+  </details>
+  <details>
+    <summary>进入后很卡，或资源包下载很慢？</summary>
+    <div class="jg-faq-body">
+      <ul>
+        <li>首次进服需要下载资源包，请耐心等待完成。</li>
+        <li>关闭后台占用带宽的程序，或在非高峰时段进入。</li>
+      </ul>
+    </div>
+  </details>
+  <details>
+    <summary>需要购买正版账号吗？</summary>
+    <div class="jg-faq-body">
+      <p>服务器目前没有开启 Xbox 在线验证（<code>xbox-auth=off</code>），正常启动基岩版客户端并按提示进入即可，不需要购买任何东西。请使用正规渠道的客户端并注意账号安全。</p>
+    </div>
+  </details>
+  <details>
+    <summary>活动结束以后还能玩吗？</summary>
+    <div class="jg-faq-body">
+      <p>本次是<strong>限时特别活动</strong>，不在活动时间内服务器可能不开放，请留意公告。活动存档由管理组备份保管。</p>
+    </div>
+  </details>
+</div>
 
-玩家**只需连接大厅**，再通过大厅的 NPC / 菜单进入各玩法服：
+## 获取帮助与最新消息 {#contact}
 
-| 服务器 | 端口 | 作用 |
-|:---|:---:|:---|
-| **大厅** | `42001` | 入口：传送 NPC、`/menu`、答题、签到 |
-| **生存服** | `42010` | 生存世界（菌工艺）：领地、商店、家园 |
-| **小游戏服** | `42006` | FearCube 的 11 个玩法（上限 10 人） |
+<div class="jg-help-grid">
+  <a class="jg-help-card" href="https://qm.qq.com/q/e5Hpz4ElZC" target="_blank" rel="noopener noreferrer"><span>玩家交流</span><strong>官方 QQ 群</strong><small>837940467 · 点击加入 ↗</small></a>
+  <a class="jg-help-card" href="http://110.42.109.24:42009/" target="_blank" rel="noopener noreferrer"><span>网页服务</span><strong>玩家面板</strong><small>游戏内输入 /web 注册 ↗</small></a>
+  <a class="jg-help-card" href="http://110.42.109.24:42008/" target="_blank" rel="noopener noreferrer"><span>社区支持</span><strong>反馈举报</strong><small>问题与建议都有记录 ↗</small></a>
+  <a class="jg-help-card" href="http://110.42.109.24:42008/penalties" target="_blank" rel="noopener noreferrer"><span>公开公示</span><strong>处罚公示</strong><small>查看管理组的处罚记录 ↗</small></a>
+  <a class="jg-help-card" href="http://110.42.109.24:42005/" target="_blank" rel="noopener noreferrer"><span>活动专栏</span><strong>2027 新春庆典</strong><small>积分排行与活动内容 ↗</small></a>
+  <a class="jg-help-card" href="/tos"><span>社区规则</span><strong>管理条例</strong><small>玩家规则与管理规范 →</small></a>
+</div>
 
-- 大厅 → 生存 / 小游戏：点击 NPC 或输入 `/menu`；
-- 生存 → 大厅：输入 `/servers`，在跨服菜单里选「大厅」；
-- 小游戏 → JUNCRAFT 大厅：小游戏里的「返回大厅」回的是 **FearCube 主大厅**（仍在 42006）；要回 JUNCRAFT 大厅，请退出服务器后重新连接 `42001`；
-- 各服教程：[大厅](/guide/lobby) · [生存服](/guide/survival/) · [小游戏服](/guide/minigame/)
-- 若大厅提示维护或传送失败，请到官方群 837940467 反馈。
-
-::: info 关于新春积分榜
-小游戏、生存、大厅三处积分会汇总到 [2027 新春专栏](http://110.42.109.24:42005/) 并自动更新。积分仅用于活动排名，**不是服务器货币**。
-:::
-
----
-
-## 🚀 三步进服
-
-1. **更新客户端**：优先把 Minecraft 基岩版更新到原生 **1.26.60**（其他版本见[兼容性公示](#versions)）；
-2. **添加服务器**：`游戏` → `服务器` → `添加服务器`，名称随意，地址 `110.42.109.24`，端口 `42001`；
-3. **加入世界**：保存后进入，等待资源包下载完成即可进入**大厅**；随后点击传送 NPC 或输入 `/menu` 前往其他服务器。
-
----
-
-## ❓ 常见问题
-
-### 提示版本不匹配 / 无法连接？
-
-- 优先确认客户端是原生 **1.26.60**；其他版本请对照[兼容性公示](#versions)，适配不代表逐版实测；
-- 检查地址与端口：`110.42.109.24` / `42001`，尤其不要用默认端口；
-- 换个网络环境再试一次；
-- 仍然不行，把报错截图发到官方群 837940467。
-
-### 进去后很卡 / 资源包下载慢？
-
-- 首次进服需要下载资源包，请耐心等待；
-- 关闭后台占用带宽的程序，或在非高峰时段进入。
-
-### 需要正版账号吗？
-
-- 服务器目前没有开启 Xbox 在线验证（`xbox-auth=off`），正常启动基岩版客户端、按提示进入即可；不需要购买任何东西。请使用正规渠道的客户端并注意账号安全。
-
-### 活动结束以后呢？
-
-- 本次是**限时特别活动**，不在活动时间内服务器可能不开放，请留意公告；
-- 活动存档由管理组备份保管。
-
----
-
-## 📢 获取最新消息
-
-| 渠道 | 入口 |
-|:---|:---|
-| 官方 QQ 群 | 837940467 |
-| 处罚公示 | [社区反馈中心 · 处罚公示](http://110.42.109.24:42008/penalties) |
-| 新春专栏 | [2027 新春专栏 · 积分排行](http://110.42.109.24:42005/) |
-| 游戏规则 | [管理条例](/tos) |
-| 网页平台 | [http://110.42.109.24:42009/](http://110.42.109.24:42009/)（进游戏 `/web` 注册） |
-
-<p class="jf-next">
-  <a href="/guide/">🎮 游玩教程总览</a>
-  <a href="/guide/lobby">下一步：大厅指南 →</a>
-  <a href="/guide/faq">连接问题排查 →</a>
-</p>
+<nav class="jg-next" aria-label="继续阅读">
+  <a href="/guide/"><span>CONTINUE READING</span><strong>游玩教程总览</strong><small>从连接到三服玩法 →</small></a>
+  <a href="/guide/lobby"><span>NEXT STEP</span><strong>大厅指南</strong><small>传送、答题、签到 →</small></a>
+  <a href="/guide/faq"><span>TROUBLESHOOTING</span><strong>连接问题排查</strong><small>版本不匹配、卡顿与报错 →</small></a>
+</nav>
 
 <GuideMeta />

@@ -13,6 +13,7 @@ import GuideChecklist from './components/GuideChecklist.vue'
 import GuideMeta from './components/GuideMeta.vue'
 import ServerCards from './components/ServerCards.vue'
 import ServerVersionBoard from './components/ServerVersionBoard.vue'
+import JoinQuickStart from './components/JoinQuickStart.vue'
 import CommandTable from './components/CommandTable.vue'
 
 /** @type {import('vitepress').Theme} */
@@ -38,6 +39,7 @@ export default {
     app.component('GuideMeta', GuideMeta)
     app.component('ServerCards', ServerCards)
     app.component('ServerVersionBoard', ServerVersionBoard)
+    app.component('JoinQuickStart', JoinQuickStart)
     app.component('CommandTable', CommandTable)
   }
 }

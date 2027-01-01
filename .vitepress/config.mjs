@@ -13,6 +13,16 @@ export default defineConfig({
     ['meta', { name: 'author', content: 'JUNCRAFT 管理组' }]
   ],
 
+  // 旧版独立信息页保留永久跳转，内容统一在「加入我们」连接指南。
+  transformHead({ pageData }) {
+    if (pageData.relativePath === 'server-info.md') {
+      return [
+        ['meta', { 'http-equiv': 'refresh', content: '0; url=/join#versions' }],
+        ['meta', { name: 'robots', content: 'noindex' }]
+      ]
+    }
+  },
+
   // 页面底部显示「最后更新于」：依赖 git 提交时间。
   // 本地没有 git / 不是 git 仓库时开启会直接构建失败，因此只在 CI（GitHub Actions）中启用。
   lastUpdated: Boolean(process.env.CI),
@@ -37,7 +47,7 @@ export default defineConfig({
           { text: '加入我们', link: '/join' },
           { text: '游玩指南', link: '/features' },
           { text: '教程总览', link: '/guide/' },
-          { text: '服务器信息公示', link: '/server-info' }
+          { text: '版本与兼容', link: '/join#versions' }
         ]
       },
       {
@@ -71,7 +81,6 @@ export default defineConfig({
       {
         text: '游戏服务',
         items: [
-          { text: '服务器信息公示', link: '/server-info' },
           { text: '游玩指南', link: '/features' },
           { text: '加入我们', link: '/join' },
           { text: '新春庆典', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },

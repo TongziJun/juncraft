@@ -69,7 +69,7 @@ features:
 </div>
 
 <ol class="jc-steps">
-  <li><span>01</span><h3>准备客户端</h3><p>优先更新到基岩版 <strong>1.26.60</strong>，其他兼容版本可在<a href="/server-info">服务器信息公示</a>中核对。</p></li>
+  <li><span>01</span><h3>准备客户端</h3><p>优先更新到基岩版 <strong>1.26.60</strong>，其他兼容版本可在<a href="/join#versions">连接指南</a>中核对。</p></li>
   <li><span>02</span><h3>添加服务器</h3><p>在服务器列表填写 <code>110.42.109.24</code>，端口选择大厅 <code>42001</code>。</p></li>
   <li><span>03</span><h3>进入大厅</h3><p>保存后加入游戏，通过大厅 NPC 或 <code>/menu</code> 前往生存服与小游戏服。</p></li>
 </ol>
