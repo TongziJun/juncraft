@@ -43,7 +43,7 @@ features:
 
   - icon: 🏡
     title: 田园筑梦
-    details: 建筑激励计划重新开放<br>玩家投票 · 前三名共同瓜分10元奖金
+    details: 本期主题：羊年新春建筑<br>玩家投票 · 前三名共同瓜分10元奖金
     link: /builder
     linkText: 查看计划
 
