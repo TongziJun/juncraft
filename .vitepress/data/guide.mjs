@@ -1,9 +1,9 @@
-// JUNCRAFT 官网游玩教程 · 单一数据源
+// JUNCRAFT 官网游戏指南 · 单一数据源
 // 地址、端口、人数、游戏列表、指令都只在这里维护，页面组件统一从这里读取。
-// 依据：2026-12-31 对 servers/ 下当前运行配置与源码的核对。
+// 依据：2027-01-02 对 servers/ 下当前运行配置与源码的核对。
 // 服务端有调整时，请同步更新本文件与 `verifiedAt`，再执行 npm run docs:build。
 
-export const verifiedAt = '2026-12-31'
+export const verifiedAt = '2027-01-02'
 
 export const serverAddress = '110.42.109.24'
 
@@ -112,8 +112,8 @@ export const games = [
     icon: '🐑',
     name: '躲猫猫 · 怪物',
     en: 'Hide and Seek | Mobs',
-    players: '2 人起',
-    minPlayers: 2,
+    players: '3 人起',
+    minPlayers: 3,
     groups: ['2'],
     tags: ['多人', '躲猫猫'],
     summary: '变成动物躲起来！6 种生物各有主动与被动技能，猎人稍后带着指南针出动。',
@@ -197,16 +197,25 @@ export const commands = [
   // 菜单与设置
   { cmd: '/menu', alias: '/cd', group: '菜单与设置', desc: '打开主菜单（手持「菌菜单」钟表同效）', note: '绝大多数功能都能从菜单按钮进入' },
   { cmd: '/clock', group: '菜单与设置', desc: '领取「菌菜单」钟表', note: '进服已自动发放；右键钟表打开菜单，不能丢弃' },
+  { cmd: '/bag', group: '菜单与设置', desc: '打开背包管理（多背包）', note: '也可从 /menu → 个人进入' },
   { cmd: '/cleanpack', group: '菜单与设置', desc: '一键整理背包与容器' },
   { cmd: '/gwhr', group: '菜单与设置', desc: '开关头顶信息显示' },
+  { cmd: '/headcontrol', group: '菜单与设置', desc: '开关大头动画效果' },
+  { cmd: '/scale [数值]', group: '菜单与设置', desc: '调整角色体型大小', note: '不带参数查看当前值；例如 /scale 1 恢复正常' },
   { cmd: '/changewt', group: '菜单与设置', desc: '花费金币改变天气', note: '费用以游戏内界面为准' },
   { cmd: '/cdk', group: '菜单与设置', desc: '输入 CDK 兑换码领取奖励' },
   { cmd: '/titleshop', group: '菜单与设置', desc: '打开称号商店：购买、佩戴称号' },
-  { cmd: '/web', group: '菜单与设置', desc: '注册 / 管理网页平台账号', note: 'WebHub：http://110.42.109.24:42009/；同一账号可登录网页地图 http://110.42.109.24:42007/' },
+  { cmd: '/web', group: '菜单与设置', desc: '注册 / 管理玩家面板账号', note: 'WebHub：http://110.42.109.24:42009/；同一账号可登录网页地图 http://110.42.109.24:42007/' },
   { cmd: '/notice', group: '菜单与设置', desc: '查看服务器公告', note: '进服会自动弹出；可在公告界面关闭自动弹出' },
-  { cmd: '/rules', group: '菜单与设置', desc: '领取《JUNCRAFT 玩家守则》书本', note: '也可以在 /menu → 设置 → 玩家守则 打开' },
+  { cmd: '/rules', group: '菜单与设置', desc: '领取《JUNCRAFT 玩家守则》书本', note: '也可以在 /menu → 帮助 → 玩家守则 打开' },
   { cmd: '/guide', group: '菜单与设置', desc: '打开游戏教程目录（领取章节书本）', note: '覆盖游戏内玩法；游戏外玩法给官网链接' },
   { cmd: '/spring', group: '菜单与设置', desc: '查看 2027 新春专栏与积分榜网址', note: '也可直接在浏览器打开 http://110.42.109.24:42005/' },
+
+  // 任务与活动
+  { cmd: '/ikdor', group: '任务与活动', desc: '打开每日任务系统', note: '也可从 /menu → 任务进入' },
+  { cmd: '/dt', group: '任务与活动', desc: '打开每日顶贴任务', note: '奖励与绑定流程见游戏内界面' },
+  { cmd: '/quiz', alias: '/history', group: '任务与活动', desc: '参加每日历史一题', note: '新春活动期间答对 +1 日常任务分，每天最多 1 分；与大厅 /quiz 是两个服务器各自的指令' },
+  { cmd: '/newyearawards', group: '任务与活动', desc: '查看 2027 新春活动限定称号奖励清单', note: '奖励由管理组按活动规则发放' },
 
   // 传送与位置
   { cmd: '/home', group: '传送与位置', desc: '打开家园菜单，前往个人传送点' },
@@ -239,12 +248,13 @@ export const commands = [
   { cmd: '/land list', group: '领地', desc: '查看我的领地列表' },
   { cmd: '/land help', group: '领地', desc: '查看领地指令帮助' },
 
-  // 公会（orgEX 2.2.0）
+  // 公会（orgEX 2.5.0）
   { cmd: '/org gui', group: '公会', desc: '打开公会主菜单', note: '别名：/guild gui' },
   { cmd: '/org my', group: '公会', desc: '打开我的公会管理' },
   { cmd: '/org gh', group: '公会', desc: '进入我的公会；未加入时浏览所有公会' },
   { cmd: '/dmayfly', alias: '/dmf', group: '玩法与社交', desc: '打开生存飞行：购买套餐、开关飞行、查看剩余时长', note: '公会领空关闭时，外来玩家不能在其他公会领地内飞行' },
   { cmd: '/dmayfly op', group: '玩法与社交', desc: 'OP：飞行套餐、可用世界与玩家剩余时长管理' },
+  { cmd: '/dahui', group: '公会', desc: '打开玩家大会：提交议案、联名与会期投票', note: '也可通过玩家面板「大会」参与' },
   { cmd: '/orgrank', group: '公会', desc: '查看公会排行榜' },
 
   // 网页地图
@@ -258,7 +268,8 @@ export const commands = [
   { cmd: '/smsc', group: '经济与商店', desc: '打开玩家市场' },
   { cmd: '/smss', group: '经济与商店', desc: '打开商品搜索' },
   { cmd: '/smpr', group: '经济与商店', desc: '打开求购页面' },
-  { cmd: '/wallet', group: '经济与商店', desc: '打开 LLMoney 钱包：余额、转账、红包' },
+  { cmd: '/moneysystem', group: '经济与商店', desc: '打开经济菜单：查看余额、转账', note: '转账规则与费用以游戏内界面为准' },
+  { cmd: '/redpacket', alias: '/hongbao /hb', group: '经济与商店', desc: '打开红包中心：发红包、抢红包', note: '支持免口令、口令与猜谜红包；120 秒有效，每人每个限领一次，最多 50 份，每人同时最多发 3 个' },
   { cmd: '/sign', group: '经济与商店', desc: '打开每日签到界面' },
   { cmd: '/ranking', group: '经济与商店', desc: '打开排行榜（财富、在线时长、挖掘等）' },
   { cmd: '/ranking money', group: '经济与商店', desc: '直接查看金币排行榜' },
@@ -266,15 +277,20 @@ export const commands = [
   // 玩法与社交
   { cmd: '/duel', group: '玩法与社交', desc: '打开决斗：发起或接受挑战，可下注' },
   { cmd: '/pvp', group: '玩法与社交', desc: '开启或关闭 PVP' },
-
-  // 2027 新春活动
-  { cmd: '/newyearawards', group: '新春活动', desc: '查看 2027 新春活动称号奖励清单与称号 ID' },
-  { cmd: '/newyearaward <玩家名> <称号ID>', group: '新春活动', desc: '给玩家发放活动限定称号奖励', note: '仅 GameMasters；也可用 xuid_<XUID> 指定离线玩家' },
+  { cmd: '/dance', alias: '/twist', group: '玩法与社交', desc: '开关扭扭舞动作特效', note: '开启后潜行会触发动作' },
+  { cmd: '/viewshare', group: '玩法与社交', desc: '打开视角分享菜单' },
+  { cmd: '/ai <操作>', group: '玩法与社交', desc: '使用 AI 助手：购买、召唤、跟随、停下与查看剩余时间', note: '完整操作可用 /ai 菜单查看' },
   { cmd: '/mail', group: '玩法与社交', desc: '打开邮件系统：玩家邮件、附件与系统邮件' },
   { cmd: '/friends', group: '玩法与社交', desc: '打开好友系统菜单', note: '好友上限 30 人' },
   { cmd: '/myblacklist', group: '玩法与社交', desc: '打开黑名单系统菜单', note: '黑名单上限 50 人' },
   { cmd: '/clean', group: '玩法与社交', desc: '发起 / 参与实体清理投票', note: '默认 30 秒投票；每 10 分钟也会定时清理' },
   { cmd: '/cleanadmin', group: '玩法与社交', desc: '管理员立即清理实体', note: '/cleanadmin analyse 打开实体占用分析面板' },
+
+  // 帮助与反馈
+  { cmd: '/report', group: '帮助与反馈', desc: '提交玩家举报' },
+  { cmd: '/feedback', group: '帮助与反馈', desc: '提交意见或问题反馈' },
+  { cmd: '/msgboard', group: '帮助与反馈', desc: '打开留言板' },
+  { cmd: '/chat', group: '帮助与反馈', desc: '打开聊天相关功能' },
 ]
 
 export const checklist = [

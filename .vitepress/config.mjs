@@ -1,5 +1,54 @@
 import { defineConfig } from 'vitepress'
 
+const guideSidebar = [
+  {
+    text: '开始游玩',
+    items: [
+      { text: '游戏指南总览', link: '/guide/' },
+      { text: '加入我们', link: '/join' },
+      { text: '大厅指南', link: '/guide/lobby' },
+      { text: '玩家面板', link: '/guide/webhub' },
+      { text: '一页速查卡', link: '/guide/cheatsheet' },
+      { text: '常见问题', link: '/guide/faq' }
+    ]
+  },
+  {
+    text: '生存服 · 玩法手册',
+    collapsed: false,
+    items: [
+      { text: '入门与主菜单', link: '/guide/survival/' },
+      { text: '指令速查', link: '/guide/survival/commands' },
+      { text: '金币、经济与商店', link: '/guide/survival/economy' },
+      { text: '领地系统', link: '/guide/survival/land' },
+      { text: '公会', link: '/guide/survival/guild' },
+      { text: '邮件系统', link: '/guide/survival/mail' },
+      { text: '好友与黑名单', link: '/guide/survival/social' },
+      { text: '决斗与其他玩法', link: '/guide/survival/activities' },
+      { text: '生存飞行', link: '/guide/survival/flight' },
+      { text: '实体清理', link: '/guide/survival/clean' },
+      { text: '网页地图', link: '/guide/survival/webmap' }
+    ]
+  },
+  {
+    text: '小游戏服 · 玩法图鉴',
+    collapsed: true,
+    items: [
+      { text: '总览与开局方式', link: '/guide/minigame/' },
+      { text: '跑酷', link: '/guide/minigame/games/parkour' },
+      { text: '扫雷', link: '/guide/minigame/games/minefield' },
+      { text: '邪恶之鸡', link: '/guide/minigame/games/evilchicken' },
+      { text: '坠落挑战', link: '/guide/minigame/games/dropper' },
+      { text: '鱿鱼游戏', link: '/guide/minigame/games/squidgame' },
+      { text: '躲猫猫 · 怪物', link: '/guide/minigame/games/hns-mobs' },
+      { text: '躲猫猫 · 小人国', link: '/guide/minigame/games/hnsl' },
+      { text: '弓箭大战', link: '/guide/minigame/games/boww' },
+      { text: '宾果', link: '/guide/minigame/games/bingo' },
+      { text: '谋杀之谜', link: '/guide/minigame/games/mm' },
+      { text: '黑手党', link: '/guide/minigame/games/mafia' }
+    ]
+  }
+]
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   lang: 'zh-CN',
@@ -31,14 +80,7 @@ export default defineConfig({
   themeConfig: {
     logo: '/images/logo-mark.png',
     nav: [
-      {
-        text: '开始游玩',
-        items: [
-          { text: '加入我们', link: '/join' },
-          { text: '游玩指南', link: '/features' },
-          { text: '教程总览', link: '/guide/' }
-        ]
-      },
+      { text: '游戏指南', link: '/guide/' },
       {
         text: '游戏服务',
         items: [
@@ -63,14 +105,17 @@ export default defineConfig({
       { text: '加入我们', link: '/join' }
     ],
 
-    sidebar: [
+    sidebar: {
+      '/guide/': guideSidebar,
+      '/join': guideSidebar,
+      '/': [
       {
         items: [{ text: '首页', link: '/' }, { text: '更新日志', link: '/updates' }]
       },
       {
         text: '游戏服务',
         items: [
-          { text: '游玩指南', link: '/features' },
+          { text: '三服特色', link: '/features' },
           { text: '加入我们', link: '/join' },
           { text: '新春庆典', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
           { text: '管理条例', link: '/tos' },
@@ -87,53 +132,7 @@ export default defineConfig({
           { text: '玩家举报', link: '/report' }
         ]
       },
-      {
-        text: '🎮 游玩教程',
-        collapsed: true,
-        items: [
-          { text: '教程总览', link: '/guide/' },
-          { text: '连接与进服', link: '/join' },
-          { text: '大厅指南', link: '/guide/lobby' },
-          {
-            text: '生存服',
-            collapsed: false,
-            items: [
-              { text: '生存服入门', link: '/guide/survival/' },
-              { text: '指令速查', link: '/guide/survival/commands' },
-              { text: '领地系统', link: '/guide/survival/land' },
-              { text: '公会', link: '/guide/survival/guild' },
-    { text: '生存飞行', link: '/guide/survival/flight' },
-              { text: '网页地图', link: '/guide/survival/webmap' },
-              { text: '金币与商店', link: '/guide/survival/economy' },
-              { text: '邮件系统', link: '/guide/survival/mail' },
-              { text: '好友与黑名单', link: '/guide/survival/social' },
-              { text: '实体清理', link: '/guide/survival/clean' },
-              { text: '决斗 · 更多', link: '/guide/survival/activities' }
-            ]
-          },
-          {
-            text: '小游戏服',
-            collapsed: false,
-            items: [
-              { text: '玩法总览', link: '/guide/minigame/' },
-              { text: '跑酷', link: '/guide/minigame/games/parkour' },
-              { text: '扫雷', link: '/guide/minigame/games/minefield' },
-              { text: '邪恶之鸡', link: '/guide/minigame/games/evilchicken' },
-              { text: '坠落挑战', link: '/guide/minigame/games/dropper' },
-              { text: '鱿鱼游戏', link: '/guide/minigame/games/squidgame' },
-              { text: '躲猫猫 · 怪物', link: '/guide/minigame/games/hns-mobs' },
-              { text: '躲猫猫 · 小人国', link: '/guide/minigame/games/hnsl' },
-              { text: '弓箭大战', link: '/guide/minigame/games/boww' },
-              { text: '宾果', link: '/guide/minigame/games/bingo' },
-              { text: '谋杀之谜', link: '/guide/minigame/games/mm' },
-              { text: '黑手党', link: '/guide/minigame/games/mafia' }
-            ]
-          },
-          { text: '常见问题', link: '/guide/faq' },
-          { text: '一页速查卡', link: '/guide/cheatsheet' },
-          { text: '网页平台', link: '/guide/webhub' }
-        ]
-      },
+      { text: '游戏指南', link: '/guide/' },
       {
         text: '信息公示',
         collapsed: true,
@@ -146,7 +145,7 @@ export default defineConfig({
         text: '附加内容',
         collapsed: true,
         items: [
-          { text: '网页平台入口', link: 'http://110.42.109.24:42009/', target: '_blank', rel: 'noreferrer' },
+          { text: '玩家面板入口', link: 'http://110.42.109.24:42009/', target: '_blank', rel: 'noreferrer' },
           { text: '网页地图入口', link: 'http://110.42.109.24:42007/', target: '_blank', rel: 'noreferrer' },
           { text: '第七周目榜单', link: '/legacy' },
           { text: '赞助榜单', link: '/zanzhu' },
@@ -154,7 +153,8 @@ export default defineConfig({
           { text: '田园筑梦', link: '/builder' }
         ]
       }
-    ],
+      ]
+    },
 
     search: {
       provider: 'local',

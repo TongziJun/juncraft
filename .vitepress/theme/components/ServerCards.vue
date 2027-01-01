@@ -31,7 +31,7 @@ import CopyValue from './CopyValue.vue'
 <style scoped>
 .jf-servers {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   gap: 14px;
   margin: 22px 0;
 }

@@ -10,7 +10,7 @@ hero:
       text: 开始游玩
       link: /join
     - theme: alt
-      text: 游玩教程
+      text: 游戏指南
       link: /guide/
     - theme: alt
       text: 田园筑梦
@@ -51,7 +51,7 @@ features:
     title: 第一次来？从这里开始
     details: 从选择客户端版本、连接服务器，到熟悉第一套指令，按步骤完成。
     link: /guide/
-    linkText: 打开游玩教程
+    linkText: 打开游戏指南
 ---
 
 <div class="jc-home-intro">

@@ -3,7 +3,7 @@ title: 好友与黑名单
 description: JUNCRAFT 生存服 USocial 社交教程：/friends 好友申请与好友列表、好友私信；/myblacklist 黑名单管理。
 ---
 
-# 👥 好友与黑名单（USocial）
+# 好友与黑名单（USocial）
 
 <p class="jf-lead">
 想找固定队友？用 <code>/friends</code> 加好友、处理申请、发好友私信；
@@ -18,7 +18,7 @@ description: JUNCRAFT 生存服 USocial 社交教程：/friends 好友申请与�
   <span class="jf-pill jf-pill--soft">好友 30 · 黑名单 50</span>
 </div>
 
-## 🤝 好友系统 `/friends`
+## 好友系统 `/friends`
 
 输入 `/friends` 打开好友菜单：
 
@@ -34,7 +34,7 @@ description: JUNCRAFT 生存服 USocial 社交教程：/friends 好友申请与�
 - 申请发出后要等对方处理，对方拒绝不会扣东西；
 - 如果对方拉黑了你、或你的黑名单里有对方，好友申请可能无法发送。
 
-## 🚫 黑名单 `/myblacklist`
+## 黑名单 `/myblacklist`
 
 输入 `/myblacklist` 打开黑名单菜单：
 
@@ -44,7 +44,7 @@ description: JUNCRAFT 生存服 USocial 社交教程：/friends 好友申请与�
 - 黑名单上限 **50 人**；
 - 不能拉黑自己；同一个玩家不能重复添加。
 
-## ✅ 已启用的进阶功能
+## 已启用的进阶功能
 
 以下功能已接入 **UEssential**，当前可用：
 
@@ -53,18 +53,12 @@ description: JUNCRAFT 生存服 USocial 社交教程：/friends 好友申请与�
 
 进入游戏后以界面提示为准。
 
-## 🧷 常见问题
+## 常见问题
 
 - **找不到离线好友？** 在「添加好友」里选择全服离线搜索，输入至少 3 个字符的玩家名片段；也可以从在线玩家列表添加。
 - **怎么给好友送金币？** 打开好友详情，点击「赠送金币」；每天可向一位好友赠送 100 金币。
 - **被拉黑了会怎样？** 对方无法向你发送好友申请、也无法私信你；解除黑名单后恢复。
 - **黑名单 / 好友满了**：在菜单里删掉一些再添加。
 
-<p class="jf-next">
-  <a href="/guide/survival/">← 生存服入门</a>
-  <a href="/guide/survival/mail">邮件系统 →</a>
-  <a href="/guide/survival/clean">实体清理 →</a>
-  <a href="/guide/survival/commands">全部指令 →</a>
-</p>
 
 <GuideMeta />

@@ -13,11 +13,11 @@
 ├── .github/workflows/deploy.yml   # 自动构建与部署工作流
 ├── .vitepress/
 │   ├── config.mjs                 # 站点配置：标题、导航、侧边栏、搜索、页脚、404
-│   ├── data/guide.mjs             # 游玩教程单一数据源：三服、11 个游戏、指令表、新手清单
+│   ├── data/guide.mjs             # 游戏指南单一数据源：三服、11 个游戏、指令表、新手清单
 │   └── theme/
 │       ├── index.js               # 主题入口（注册全局组件）
 │       ├── style.css              # 新年主题：中国红 + 鎏金配色与节日元素
-│       ├── guide.css              # 游玩教程页面公共样式
+│       ├── guide.css              # 游戏指南页面公共样式
 │       └── components/
 │           ├── NewYearBanner.vue  # 全站顶部庆典横幅
 │           ├── Countdown.vue      # 庆典倒计时组件
@@ -26,6 +26,7 @@
 │           ├── CommandTable.vue   # 可搜索/分类筛选/复制的指令表
 │           ├── GameCards.vue      # 小游戏图鉴（按人数分组筛选）
 │           ├── ServerCards.vue    # 三服服务器卡片
+│           ├── GuideDirectory.vue # 指南首页分类目录
 │           ├── GuideChecklist.vue # 新手清单（localStorage 本地进度）
 │           └── GuideMeta.vue      # 页脚「核对日期」说明
 ├── public/                        # 静态资源（原样拷贝到站点根目录）
@@ -39,11 +40,12 @@
 ├── rank.md                        # 小游戏积分榜页面
 ├── player-rules.md                # 玩家大会订立的《玩家规则》公示页（独立于管理条例）
 ├── join.md                        # 服务器连接指南（110.42.109.24:42001）
-├── guide/                         # 🎮 游玩教程（20 页）
-│   ├── index.md                   # 教程总览 / 新手清单
+├── guide/                         # 游戏指南（28 页）
+│   ├── index.md                   # 游戏指南总览 / 路线卡 / 分类目录
 │   ├── lobby.md                   # 大厅指南
-│   ├── survival/                  # 生存服 5 页：index / commands / land / economy / activities
+│   ├── survival/                  # 生存服 11 页（入门、指令、经济、领地、公会、社交、玩法等）
 │   ├── minigame/                  # 小游戏总览 + games/ 下 11 个玩法详情页
+│   ├── webhub.md                  # 玩家面板（WebHub）
 │   ├── faq.md                     # 常见问题（现象→原因→解决）
 │   └── cheatsheet.md              # 一页速查卡
 ├── notice.md, tos.md, optos.md    # 公告与规范
@@ -76,27 +78,27 @@
 
 **新增页面**：新建 `xxx.md`，再到 `config.mjs` 的 `nav` / `sidebar` 里加一项即可。
 
-## 游玩教程维护（改服务端后请看这里）
+## 游戏指南维护（改服务端后请看这里）
 
-教程页在 `guide/`，由两部分组成：
+指南页在 `guide/`，由两部分组成：
 
 1. **数据**：`.vitepress/data/guide.mjs` 里的 `servers`（三服地址/端口/人数）、`games`（11 个游戏与人数分组）、
    `commands`（生存服指令表）、`checklist`（新手清单）。端口、游戏名单、指令等优先改这里，
    相关页面与组件会自动跟着变。
 2. **页面**：`guide/` 下的 Markdown。改了服务端玩法/价格/规则后，同步改对应页面里的说明文字。
 
-**核对日期**：`guide.mjs` 顶部的 `verifiedAt`（当前 `2026-12-31`）会显示在几乎每个教程页底部的 `<GuideMeta />` 里。
+**核对日期**：`guide.mjs` 顶部的 `verifiedAt`（当前 `2027-01-02`）会显示在每个指南页底部的 `<GuideMeta />` 里。
 每次核对完服务端配置后记得更新它。
 
-**已知的「暂未开放」项（写作时别写成可用）**：按 2026-12-31 的 `survival/plugins/YEssential/Config/config.json`，
-`/hub` 回城模块仍是关闭的；`/rtp`、`/tpa`、`/notice`、`/rp` 已开启并已写进教程与 `guide.mjs` 的 `commands`。
+**容易写错的当前入口**：`/hub`、`/wallet`、`/rp` 已停用；回大厅用 `/servers` 的跨服菜单，经济用 `/moneysystem`，红包用 `/redpacket`。
+玩家互传统一走 `/tpa`，PVP 用 `/pvp`。修改玩法说明时，先对照 `servers/` 下的当前配置与源码，再同步 `guide.mjs` 与对应页面。
 
 **不要公开的内容**：管理指令（如 `/fear:startgame`、`fear:dev`、`fear:reloadmap`、`/backup`、`/restore`）、
 内部端口（9001 / 8787 / 8788 / 9010）、ConnectKey/Token、服务器文件路径、rank-service 接入文档。
 `config.mjs` 的 `srcExclude` 已把 `rank-service/**` 排除在站点构建外。
 
 **新增小游戏**：在 `guide.mjs` 的 `games` 里加一条（`id`、`name`、`en`、`players`、`minPlayers`、`groups`、`tags`、
-`summary`、`path`），新建 `guide/minigame/games/<id>.md`，并在 `config.mjs` 的 sidebar 里加链接。
+`summary`、`path`），新建 `guide/minigame/games/<id>.md`，并在 `config.mjs` 的 `guideSidebar` 里加链接。
 
 **新增/修改组件**：组件在 `.vitepress/theme/components/`，注册在 `.vitepress/theme/index.js` 的 `enhanceApp` 里，
 页面里直接写 `<CopyValue text="..." />` 这样的标签即可。

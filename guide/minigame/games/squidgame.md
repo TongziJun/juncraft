@@ -3,7 +3,7 @@ title: 鱿鱼游戏（SquidGames）小游戏教程
 description: JUNCRAFT FearCube 鱿鱼游戏 SquidGames 教程：一二三木头人与玻璃桥两个关卡、3 条生命规则与通关技巧。
 ---
 
-# 🦑 鱿鱼游戏 · SquidGames
+# 鱿鱼游戏 · SquidGames
 
 <p class="jf-lead">两个经典关卡：<strong>一二三木头人</strong> 和 <strong>玻璃桥</strong>。你共有 3 条命，别被淘汰。</p>
 
@@ -14,7 +14,7 @@ description: JUNCRAFT FearCube 鱿鱼游戏 SquidGames 教程：一二三木头�
   <span class="jf-pill jf-pill--soft">3 条生命</span>
 </div>
 
-## ⚡ 30 秒上手
+## 30 秒上手
 
 1. 「选择游戏」→ **1 人组** → **SquidGames**；
 2. 候场时用「为地图投票」选择要玩的关卡：
@@ -23,7 +23,7 @@ description: JUNCRAFT FearCube 鱿鱼游戏 SquidGames 教程：一二三木头�
 3. 开局后按关卡规则前进；被淘汰会扣掉一条命（共 3 条），命用完就出局；
 4. 抵达终点/通过玻璃桥即可获胜。
 
-## 🎯 两个关卡怎么玩
+## 两个关卡怎么玩
 
 ### 一二三木头人
 
@@ -37,24 +37,18 @@ description: JUNCRAFT FearCube 鱿鱼游戏 SquidGames 教程：一二三木头�
 - 踩到会碎的玻璃会掉下去并扣命；记住前面踩过的安全位置；
 - 通过玻璃桥到达对岸即通关；保留全部 3 条命通过是最难的成就之一。
 
-## 🎯 规则与胜负
+## 规则与胜负
 
 - **生命**：共 **3 条命**，每次失败扣 1 条；用完后显示「你已经用完了所有生命」并淘汰；
 - **淘汰**：被淘汰后本局失败，下一局重新开始；
 - **胜利**：按所选关卡的终点判定（第一个/完成者）；
 - 一局只玩你投票选中的那个关卡（两个关卡二选一）。
 
-## 💡 小贴士
+## 小贴士
 
 - 木头人关卡：宁可慢一点，听到倒数/提示就停；屏幕上会有动作提示；
 - 玻璃桥：留意前面先走的人踩碎的位置，那就是「错误答案」；
 - 走玻璃桥时别东张西望——判定的不只是移动；
 - 剩最后一条命时更别急；最难的「玻璃预言家」要求**保留全部 3 条命并第一个通过玻璃桥**。
-
-<p class="jf-next">
-  <a href="/guide/minigame/">← 小游戏总览</a>
-  <a href="/guide/minigame/games/dropper">上一个：坠落挑战 →</a>
-  <a href="/guide/minigame/games/hns-mobs">下一个：躲猫猫 · 怪物 →</a>
-</p>
 
 <GuideMeta />

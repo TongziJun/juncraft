@@ -50,7 +50,7 @@ description: JUNCRAFT 服务器连接指南：填写地址与端口、三步进�
 
 <div class="jg-mini-note">
   <strong>关于新春积分榜</strong>
-  <p>小游戏、生存、大厅三处积分会汇总到 <a href="http://110.42.109.24:42005/" target="_blank" rel="noopener noreferrer">2027 新春专栏</a> 并自动更新。积分只用于活动排名，不是服务器货币。若大厅提示维护或传送失败，请到官方群反馈。</p>
+  <p>新春赛事积分与大厅、每日任务积分会汇总到 <a href="http://110.42.109.24:42005/" target="_blank" rel="noopener noreferrer">2027 新春专栏</a> 并自动更新；常规小游戏对局不计分，赛事只在官方活动窗口统计。具体口径见<a href="/guide/minigame/#points">新春积分说明</a>。积分只用于活动排名，不是服务器货币。若大厅提示维护或传送失败，请到官方群反馈。</p>
 </div>
 
 ## 常见问题 {#faq}
@@ -93,7 +93,7 @@ description: JUNCRAFT 服务器连接指南：填写地址与端口、三步进�
 
 <div class="jg-help-grid">
   <a class="jg-help-card" href="https://qm.qq.com/q/e5Hpz4ElZC" target="_blank" rel="noopener noreferrer"><span>玩家交流</span><strong>官方 QQ 群</strong><small>837940467 · 点击加入 ↗</small></a>
-  <a class="jg-help-card" href="http://110.42.109.24:42009/" target="_blank" rel="noopener noreferrer"><span>网页服务</span><strong>玩家面板</strong><small>游戏内输入 /web 注册 ↗</small></a>
+  <a class="jg-help-card" href="http://110.42.109.24:42009/" target="_blank" rel="noopener noreferrer"><span>网页服务</span><strong>玩家面板（WebHub）</strong><small>游戏内输入 /web 注册 ↗</small></a>
   <a class="jg-help-card" href="http://110.42.109.24:42008/" target="_blank" rel="noopener noreferrer"><span>社区支持</span><strong>反馈举报</strong><small>问题与建议都有记录 ↗</small></a>
   <a class="jg-help-card" href="http://110.42.109.24:42008/penalties" target="_blank" rel="noopener noreferrer"><span>公开公示</span><strong>处罚公示</strong><small>查看管理组的处罚记录 ↗</small></a>
   <a class="jg-help-card" href="http://110.42.109.24:42005/" target="_blank" rel="noopener noreferrer"><span>活动专栏</span><strong>2027 新春庆典</strong><small>积分排行与活动内容 ↗</small></a>
@@ -101,7 +101,7 @@ description: JUNCRAFT 服务器连接指南：填写地址与端口、三步进�
 </div>
 
 <nav class="jg-next" aria-label="继续阅读">
-  <a href="/guide/"><span>CONTINUE READING</span><strong>游玩教程总览</strong><small>从连接到三服玩法 →</small></a>
+  <a href="/guide/"><span>CONTINUE READING</span><strong>游戏指南</strong><small>从连接到三服玩法 →</small></a>
   <a href="/guide/lobby"><span>NEXT STEP</span><strong>大厅指南</strong><small>传送、答题、签到 →</small></a>
   <a href="/guide/faq"><span>TROUBLESHOOTING</span><strong>连接问题排查</strong><small>版本不匹配、卡顿与报错 →</small></a>
 </nav>

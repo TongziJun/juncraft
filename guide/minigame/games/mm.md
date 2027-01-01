@@ -3,20 +3,20 @@ title: 谋杀之谜（Murder Mystery）小游戏教程
 description: JUNCRAFT FearCube 谋杀之谜 MM 教程：杀手/侦探/平民三种角色、5 张地图、侦探的弓与胜负条件、玩法技巧。
 ---
 
-# 🕵️ 谋杀之谜 · Murder Mystery
+# 谋杀之谜 · Murder Mystery
 
 <p class="jf-lead">你是杀手、侦探，还是只想活下去的平民？看身份、看走位、看谁在偷偷靠近你。</p>
 
 <div class="jf-tags">
-  <span class="jf-pill">2 人组 / 3 人组</span>
+  <span class="jf-pill">3 人起 · 2 / 3 人组有入口</span>
   <span class="jf-pill jf-pill--soft">推理</span>
   <span class="jf-pill jf-pill--soft">5 张地图</span>
   <span class="jf-pill jf-pill--soft">三种身份</span>
 </div>
 
-## ⚡ 30 秒上手
+## 30 秒上手
 
-1. 「选择游戏」→ **2 人组**（大厅的 3 人组里也有它）→ **Murder Mystery**；
+1. 「选择游戏」→ **2 人组或 3 人组**（两组列表里都有它）→ **Murder Mystery**；默认至少 **3 人**才能开局；
 2. 用「为地图投票」从 **5 张地图**里选一张，等开局；
 3. 开局后屏幕上会显示你的**角色**：
    - 🔪 **杀手**：消灭平民；
@@ -24,7 +24,7 @@ description: JUNCRAFT FearCube 谋杀之谜 MM 教程：杀手/侦探/平民三�
    - 👤 **平民**：躲避杀手、收集金币，活下来。
 4. 按角色目标行动，结算时看谁获胜。
 
-## 🎭 三种角色
+## 三种角色
 
 | 角色 | 目标与能力 |
 |:---|:---|
@@ -36,7 +36,7 @@ description: JUNCRAFT FearCube 谋杀之谜 MM 教程：杀手/侦探/平民三�
 - 结算会公布「杀手是谁」以及你的金币收集数量；
 - 如果侦探击杀了杀手，或平民活到了最后，则好人方获胜。
 
-## 🗺️ 5 张地图
+## 5 张地图
 
 | 地图 | 风格提示 |
 |:---|:---|
@@ -46,7 +46,7 @@ description: JUNCRAFT FearCube 谋杀之谜 MM 教程：杀手/侦探/平民三�
 | 图书馆 | 室内走廊与书架 |
 | 浮空塔 | 立体高塔 |
 
-## 💡 小贴士
+## 小贴士
 
 - **当平民**：别在狭窄通道里背对别人；发现有人跟着你，往人多的地方走；
 - **当侦探**：别轻易暴露自己有弓——先确认杀手身份再出手；
@@ -54,15 +54,9 @@ description: JUNCRAFT FearCube 谋杀之谜 MM 教程：杀手/侦探/平民三�
 - **当杀手**：优先处理侦探，其次是落单的平民；
 - 多收集金币也是乐趣；金币数量会在结算中显示。
 
-## ❓ 常见问题
+## 常见问题
 
-- **2 个人能玩吗？** 能。2 人组就能开；3 人组里也有它。
+- **2 个人能玩吗？** 默认不能。它在 2 人组和 3 人组列表都有入口，但默认最少人数为 **3 人**（可在设置界面调为 3–10 人）。
 - **为什么我死了不能复仇？** 本局的胜负已经不再由你决定，别给活着的玩家报身份（场外剧透违规）。
-
-<p class="jf-next">
-  <a href="/guide/minigame/">← 小游戏总览</a>
-  <a href="/guide/minigame/games/bingo">上一个：宾果 →</a>
-  <a href="/guide/minigame/games/mafia">下一个：黑手党 →</a>
-</p>
 
 <GuideMeta />

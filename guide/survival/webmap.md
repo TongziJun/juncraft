@@ -3,26 +3,26 @@ title: 网页地图
 description: JUNCRAFT 生存服网页地图（BDSLM_JS）教程：WebHub 账号登录、个人领地与公会领土范围切换、图例与详情查看。
 ---
 
-# 🗺 网页地图
+# 网页地图
 
 <p class="jf-lead">
 不用开游戏，在浏览器里也能查看 JUNCRAFT 生存服的卫星地图。网页地图现在支持 <strong>个人领地</strong> 与 <strong>公会领土</strong> 两种显示模式，并且<strong>直接使用 WebHub 账号登录</strong>。
 </p>
 
 <div class="jf-tags">
-  <span class="jf-pill">BDSLM_JS 1.5.0</span>
+  <span class="jf-pill">BDSLM_JS 1.6.0</span>
   <span class="jf-pill jf-pill--soft">WebHub 账号</span>
   <span class="jf-pill jf-pill--soft">个人领地</span>
   <span class="jf-pill jf-pill--soft">公会领土</span>
 </div>
 
-## 🌐 打开地图
+## 打开地图
 
 - 地图地址：**<http://110.42.109.24:42007/>**
 - 建议使用电脑浏览器；手机浏览器也可以打开。
 - 地图显示的是生存服世界 `JUNCRAFT` 的卫星图；领地/公会叠加层当前先显示**主世界**。
 
-## 🔐 账号与登录
+## 账号与登录
 
 网页地图的账号**与 WebHub 互通**，不是另一套独立密码。
 
@@ -30,9 +30,9 @@ description: JUNCRAFT 生存服网页地图（BDSLM_JS）教程：WebHub 账号�
 2. 打开网页地图，用**同一个用户名和密码**登录。
 3. 需要改密码也在游戏内 `/web` 操作，地图页不单独保存密码。
 
-> 还没有 WebHub 账号？先看 [网页平台教程](/guide/webhub)。
+> 还没有 WebHub 账号？先看 [玩家面板教程](/guide/webhub)。
 
-## 🎛 地图界面
+## 地图界面
 
 打开地图后，左上角是 **JUNCRAFT 地图面板**：
 
@@ -45,10 +45,11 @@ description: JUNCRAFT 生存服网页地图（BDSLM_JS）教程：WebHub 账号�
 ### 视角与缩放
 
 - 鼠标滚轮缩放、按住拖动地图；右上角还有默认的 `+ / −` 缩放按钮。
-- 地图原有的图层按钮、玩家位置、网页聊天、坐标网格等功能仍然保留。
+- 右上角保留 `+ / −` 缩放按钮；右下角的展开／收起按钮已移除，可用图层按钮按服务器配置直接显示。
+- 界面配色跟随 WebHub 当前选择的主题（深色、浅色、暖黄、薄荷绿、天蓝）；网页地图使用与 WebHub 相同的圆角、阴影和控件风格。
 - 地图数据每 **20 秒**自动刷新一次；无需手动刷新整个页面。
 
-## 📐 公会领土怎么算
+## 公会领土怎么算
 
 计算方式：
 
@@ -62,14 +63,14 @@ description: JUNCRAFT 生存服网页地图（BDSLM_JS）教程：WebHub 账号�
 
 详细玩法见 [公会](/guide/survival/guild)，领地创建与权限见 [领地系统](/guide/survival/land)。
 
-## 🛠 维护者 / 管理员
+## 维护者 / 管理员
 
 - 在游戏内输入 <CopyValue text="/slmrender" label="复制" /> 可手动重新渲染卫星图（GameMasters）。
 - 输入 <CopyValue text="/bdslm" label="复制" /> 可查看网页地图与 WebHub 账号说明。
 - 地图瓦片默认每 120 分钟自动重渲染一次；领地/公会叠加层由 `/api/juncraft/mapdata` 实时读取个人领地与公会数据，不必等重新渲染。
 - 地图配置位于 `plugins/BDSLM_JS/data/config.json`；修改后重启服务器生效。
 
-## ❓ 常见问题
+## 常见问题
 
 **登录提示用户名或密码不正确？**
 地图用的是 WebHub 账号，请确认已在游戏内 `/web` 注册，并且密码是 WebHub 密码，不是旧的地图独立密码。
@@ -79,3 +80,5 @@ description: JUNCRAFT 生存服网页地图（BDSLM_JS）教程：WebHub 账号�
 
 **地图上的领地没更新？**
 领地/公会叠加层每 20 秒刷新；地形卫星图由 Unmined 瓦片生成，默认每 120 分钟更新，管理员可用 `/slmrender` 手动渲染。
+
+<GuideMeta />
