@@ -5,9 +5,6 @@ hero:
   name: "JUNCRAFT"
   text: "在方块世界里，一起生活。"
   tagline: "基岩版游戏社区 · 大厅 / 生存 / 小游戏 / 网页平台"
-  image:
-    src: /images/logo-mark.png
-    alt: JUNCRAFT 官方标志
   actions:
     - theme: brand
       text: 开始游玩
