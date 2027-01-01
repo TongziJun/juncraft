@@ -41,18 +41,20 @@ export default defineConfig({
         ]
       },
       {
-        text: '服务器',
+        text: '游戏服务',
         items: [
           { text: '三服特色', link: '/features' },
-          { text: '田园筑梦', link: '/builder' },
-          { text: '网页平台', link: 'http://110.42.109.24:42009/', target: '_blank', rel: 'noreferrer' },
+          { text: '网页地图', link: 'http://110.42.109.24:42007/', target: '_blank', rel: 'noreferrer' },
+          { text: '玩家面板', link: 'http://110.42.109.24:42009/', target: '_blank', rel: 'noreferrer' },
+          { text: '田园筑梦', link: 'http://110.42.109.24:42005/builder/', target: '_blank', rel: 'noreferrer' },
           { text: '新春庆典', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' }
         ]
       },
       {
-        text: '社区',
+        text: '社区服务',
         items: [
-          { text: '社区与反馈', link: '/feedback-center' },
+          { text: '反馈举报', link: 'http://110.42.109.24:42008/', target: '_blank', rel: 'noreferrer' },
+          { text: '处罚公示', link: 'http://110.42.109.24:42008/penalties', target: '_blank', rel: 'noreferrer' },
           { text: '玩家守则', link: '/player-rules' },
           { text: '管理团队', link: '/team' },
           { text: '赞助榜单', link: '/zanzhu' }
@@ -67,7 +69,7 @@ export default defineConfig({
         items: [{ text: '首页', link: '/' }, { text: '更新日志', link: '/updates' }]
       },
       {
-        text: '服务器',
+        text: '游戏服务',
         items: [
           { text: '游玩指南', link: '/features' },
           { text: '加入我们', link: '/join' },
