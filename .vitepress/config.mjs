@@ -29,7 +29,7 @@ const guideSidebar = [
     ]
   },
   {
-    text: '小游戏服 · 玩法图鉴',
+    text: '小游戏 · 玩法手册',
     collapsed: true,
     items: [
       { text: '总览与开局方式', link: '/guide/minigame/' },
