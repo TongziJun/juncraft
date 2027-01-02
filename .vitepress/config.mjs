@@ -4,11 +4,9 @@ const guideSidebar = [
   {
     text: '开始游玩',
     items: [
-      { text: '游戏指南总览', link: '/guide/' },
       { text: '加入我们', link: '/join' },
-      { text: '大厅指南', link: '/guide/lobby' },
+      { text: '游戏指南', link: '/guide/' },
       { text: '玩家面板', link: '/guide/webhub' },
-      { text: '一页速查卡', link: '/guide/cheatsheet' },
       { text: '常见问题', link: '/guide/faq' }
     ]
   },
