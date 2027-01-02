@@ -1,12 +1,12 @@
 ---
 title: 好友与黑名单
-description: JUNCRAFT 生存服 USocial 社交教程：/friends 好友申请与好友列表、好友私信、WebHub 网页端添加好友；/myblacklist 黑名单管理。
+description: JUNCRAFT 生存服 USocial 社交教程：/friends 好友申请与好友列表、好友私信、WebHub 网页端添加好友与私聊；/myblacklist 黑名单管理。
 ---
 
 # 好友与黑名单（USocial）
 
 <p class="jf-lead">
-想找固定队友？用 <code>/friends</code> 加好友、处理申请、发好友私信，也可以登录 WebHub 在网页端搜索添加；
+想找固定队友？用 <code>/friends</code> 加好友、处理申请、发好友私信，也可以登录 WebHub 在网页端搜索添加好友并私聊；
 不想被某人打扰，就用 <code>/myblacklist</code> 拉黑。<br>
 这是 <strong>USocial</strong> 提供的好友与黑名单系统。
 </p>
@@ -42,8 +42,9 @@ description: JUNCRAFT 生存服 USocial 社交教程：/friends 好友申请与�
 - **搜索**：在线玩家可用名字片段搜索；离线玩家至少输入 3 个字符，沿用全服玩家档案搜索。结果只显示玩家名、在线状态与好友状态，不下发 XUID。
 - **添加**：点「添加」发送好友申请；如果对方已经向你发过申请，则会直接同意并成为好友。
 - **处理**：在「待处理申请」中同意或拒绝，在「我的好友」中查看好友在线状态。
+- **私聊**：点击好友右侧「私聊」，在网页上查看历史消息并发送新私信；网页与游戏内 `/friends` 共用同一份聊天记录，保留 7 天。好友在线时会在游戏内收到私信提示。
 - 网页端与游戏内共用同一份好友关系，同样受 **30 人上限**、黑名单与隐私设置限制。
-- 好友私信和每日赠币仍在游戏内输入 `/friends` 操作；WebHub 只提供搜索、添加、处理和查看好友。
+- 每日赠币仍在游戏内输入 `/friends` 操作。
 
 ## 黑名单 `/myblacklist`
 
