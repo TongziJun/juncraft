@@ -24,6 +24,8 @@ const groups = [
     description: '先站稳脚跟，再慢慢把这里变成自己的世界。',
     links: [
       { title: '生存服入门', desc: '新手礼包、主菜单与第一次生存路线 · /menu', link: '/guide/survival/' },
+      { title: '生存服模组指南', desc: '农耕、厨房、远征、宴席、酒馆、家具与投影', link: '/guide/survival/mods/' },
+      { title: '模组配方查询', desc: '按成品、材料和制作站查摆法与用途', link: '/guide/survival/mods/recipes' },
       { title: '金币、经济与商店', desc: '官方商店、玩家市场、回收、经济菜单与红包', link: '/guide/survival/economy' },
       { title: '领地系统', desc: '圈地、费用、信任成员与权限', link: '/guide/survival/land' },
       { title: '生存指令速查', desc: '按功能分组的全部指令，可搜索、可复制', link: '/guide/survival/commands' }
@@ -38,7 +40,7 @@ const groups = [
       { title: '邮件系统', desc: '给玩家写信、寄金币与物品、撤回与系统邮件', link: '/guide/survival/mail' },
       { title: '好友与黑名单', desc: '好友申请、私信、每日赠送与屏蔽管理', link: '/guide/survival/social' },
       { title: '决斗与其他玩法', desc: '决斗、铁块电梯、互传、红包与公告', link: '/guide/survival/activities' },
-      { title: '生存飞行', desc: '飞行套餐、按时扣费与公会领空规则', link: '/guide/survival/flight' },
+      { title: '生存飞行', desc: '套餐、自选分钟数与公会领空规则', link: '/guide/survival/flight' },
       { title: '实体清理', desc: '投票清理机制、保护范围与常见问题', link: '/guide/survival/clean' }
     ]
   },

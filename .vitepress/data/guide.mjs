@@ -208,7 +208,7 @@ export const commands = [
   { cmd: '/web', group: '菜单与设置', desc: '注册 / 管理玩家面板账号', note: 'WebHub：http://110.42.109.24:42009/；同一账号可登录网页地图 http://110.42.109.24:42007/' },
   { cmd: '/notice', group: '菜单与设置', desc: '查看服务器公告', note: '进服会自动弹出；可在公告界面关闭自动弹出' },
   { cmd: '/rules', group: '菜单与设置', desc: '领取游戏内《JUNCRAFT 玩家守则》书本', note: '也可以在 /menu → 帮助 → 玩家守则 打开' },
-  { cmd: '/guide', group: '菜单与设置', desc: '打开游戏教程目录（领取章节书本）', note: '覆盖游戏内玩法；游戏外玩法给官网链接' },
+  { cmd: '/guide', group: '菜单与设置', desc: '打开游戏教程目录（领取章节书本）', note: '可领取模组生存、经济与飞行等章节书本' },
   { cmd: '/spring', group: '菜单与设置', desc: '查看 2027 新春专栏与积分榜网址', note: '也可直接在浏览器打开 http://110.42.109.24:42005/' },
 
   // 任务与活动
@@ -252,7 +252,7 @@ export const commands = [
   { cmd: '/org gui', group: '公会', desc: '打开公会主菜单', note: '别名：/guild gui' },
   { cmd: '/org my', group: '公会', desc: '打开我的公会管理' },
   { cmd: '/org gh', group: '公会', desc: '进入我的公会；未加入时浏览所有公会' },
-  { cmd: '/dmayfly', alias: '/dmf', group: '玩法与社交', desc: '打开生存飞行：购买套餐、开关飞行、查看剩余时长', note: '公会领空关闭时，外来玩家不能在其他公会领地内飞行' },
+  { cmd: '/dmayfly', alias: '/dmf', group: '玩法与社交', desc: '打开生存飞行：按套餐或自选分钟购买、开关飞行、查余时', note: '公会领空关闭时，外来玩家不能在其他公会领地内飞行' },
   { cmd: '/dmayfly op', group: '玩法与社交', desc: 'OP：飞行套餐、可用世界与玩家剩余时长管理' },
   { cmd: '/dahui', group: '公会', desc: '打开玩家大会：提交议案、联名与会期投票', note: '也可通过玩家面板「大会」参与' },
   { cmd: '/orgrank', group: '公会', desc: '查看公会排行榜' },

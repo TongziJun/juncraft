@@ -30,6 +30,21 @@ const guideSidebar = [
     ]
   },
   {
+    text: '生存服 · 模组指南',
+    collapsed: false,
+    items: [
+      { text: '游玩路线与第一餐', link: '/guide/survival/mods/' },
+      { text: '模组配方查询', link: '/guide/survival/mods/recipes' },
+      { text: '水稻、玉米与沃土', link: '/guide/survival/mods/farming' },
+      { text: '砧板、炉灶与烹饪', link: '/guide/survival/mods/kitchen' },
+      { text: '海鲜、下界与末地', link: '/guide/survival/mods/expedition' },
+      { text: '大餐与摆盘', link: '/guide/survival/mods/feast' },
+      { text: '森罗酒馆', link: '/guide/survival/mods/tavern' },
+      { text: '家具与木工', link: '/guide/survival/mods/furniture' },
+      { text: '投影与辅助建造', link: '/guide/survival/mods/projection' }
+    ]
+  },
+  {
     text: '小游戏 · 玩法手册',
     collapsed: true,
     items: [

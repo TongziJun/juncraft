@@ -24,6 +24,8 @@ description: JUNCRAFT 官网游戏指南：从连接大厅开始，按玩法整�
 
 ## 按玩法找教程 {#library}
 
+第一次接触生存服附加包？从[一块牛肉做两份肉饼](/guide/survival/mods/)开始，也可以直接[按材料反查配方](/guide/survival/mods/recipes)。
+
 <GuideDirectory />
 
 ## 小游戏图鉴 {#minigames}
