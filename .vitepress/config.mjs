@@ -19,6 +19,7 @@ const guideSidebar = [
       { text: '金币、经济与商店', link: '/guide/survival/economy' },
       { text: '领地系统', link: '/guide/survival/land' },
       { text: '公会', link: '/guide/survival/guild' },
+      { text: '第八周目 · 长夜远征', link: '/guide/survival/zhoumu' },
       { text: '邮件系统', link: '/guide/survival/mail' },
       { text: '好友与黑名单', link: '/guide/survival/social' },
       { text: '决斗与其他玩法', link: '/guide/survival/activities' },

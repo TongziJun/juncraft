@@ -6,7 +6,7 @@ description: JUNCRAFT 菌工艺生存服新手指南：真实新手礼包、主�
 # 生存服入门
 
 <p class="jf-lead">
-<strong>菌工艺 · 生存服</strong>（<code>110.42.109.24:42010</code>）是 JUNCRAFT 的长期生存世界。这里有原版生存、领地保护、公会、官方商店、玩家市场、邮件、好友、每日任务与春节活动。
+<strong>菌工艺 · 生存服</strong>（<code>110.42.109.24:42010</code>）是 JUNCRAFT 的长期生存世界。这里有原版生存、领地保护、公会、官方商店、玩家市场、邮件、好友、每日任务、周目进程与春节活动。
 </p>
 
 <div class="jf-tags">
@@ -42,22 +42,26 @@ description: JUNCRAFT 菌工艺生存服新手指南：真实新手礼包、主�
 
 | 入口 | 能做什么 | 对应教程 |
 |:---|:---|:---|
-| **个人** | 签到、经济（余额与转账）、称号管理、邮件、好友、死亡记录、背包管理、黑名单 | [经济与商店](/guide/survival/economy) |
+| **个人** | 签到、经济（余额与转账）、称号管理、邮件、好友、死亡记录、背包管理、黑名单、生存飞行 | [生存飞行](/guide/survival/flight) · [经济与商店](/guide/survival/economy) |
 | **任务** | 打开每日任务系统 `/ikdor`；游戏内还可用 `/dt` 查看每日顶贴任务 | [指令速查](/guide/survival/commands) |
 | **传送** | 我的家园、公共传送、玩家传送 `/tpa`、随机传送 `/tpr`、返回死亡点、作品鉴赏、跨服传送 | [传送与位置](#travel) |
 | **领地** | 圈地、领地信息、市场与租赁 | [领地系统](/guide/survival/land) |
 | **公会** | 建立或加入公会、成员管理、公会方针与升级任务、领空、GDP | [公会](/guide/survival/guild) |
 | **玩家大会** | `/dahui` 提交议案、联名与会期投票；也可通过 WebHub「大会」参与 | [玩家大会参与指南](/tos#player-congress) |
 | **商店** | `/sm` 官方商店、玩家市场与搜索 | [金币与商店](/guide/survival/economy) |
-| **排行** | 财富、挖掘、在线时长等榜单 | [金币与商店](/guide/survival/economy) |
+| **排行** | 财富、挖掘、在线时长等榜单；`/zhoumu` 查看第八周目进程 | [周目指南](/guide/survival/zhoumu) |
 | **称号** | 打开称号商店，购买与佩戴称号 | [其他玩法](/guide/survival/activities) |
-| **玩法** | 决斗、红包、扭扭舞、视角分享、AI 助手等 | [其他玩法](/guide/survival/activities) |
+| **玩法** | 决斗、红包、扭扭舞、视角分享、AI 助手、投影等 | [其他玩法](/guide/survival/activities) |
 | **帮助** | 玩家举报、反馈、游戏内「玩家守则」、游戏教程、留言板与聊天等 | [常见问题](/guide/faq) |
-| **设置** | 整理背包、公告、菜单钟表、天气控制、礼包兑换、网页账号、实体清理、服务器状态、大头动画、体型大小；管理员另有管理入口 | [便利指令](/guide/survival/activities#便利与个性化) |
+| **设置** | 整理背包、公告、菜单钟表、天气控制、礼包兑换、连锁采集、网页账号、实体清理、服务器状态、大头动画、体型大小；管理员另有管理入口 | [便利指令](/guide/survival/activities#便利与个性化) |
 
 - 签到在「个人」中，输入 `/sign` 也可以直接打开；PVP 没有菜单按钮，请直接使用 `/pvp`。
 - 玩家间传送已经统一为 `/tpa`，原「传送 → 在线玩家」直传入口不再提供。
 - 普通玩家看不到「设置 → 管理」，这是按权限开放的管理入口。完整指令表见[生存指令速查](/guide/survival/commands)。
+- **生存飞行**：`/menu` →「个人」→「生存飞行」，或直接输入 `/dmayfly` / `/dmf`；详见[生存飞行](/guide/survival/flight)。
+- **连锁采集**：`/menu` →「设置」→「连锁采集」，或输入 `/fm` 打开 FastMiner 设置面板。
+- **整理背包**：`/menu` →「设置」→「整理背包」，或输入 `/cleanpack`。
+- **投影**：`/menu` →「玩法」→「投影」，打开投影控制面板。
 
 ## 第一次生存路线 {#first-day}
 
@@ -66,7 +70,8 @@ description: JUNCRAFT 菌工艺生存服新手指南：真实新手礼包、主�
 3. **找地方安家**：走远一点选好位置，用 `/land` 圈地。主世界 2D 领地基础价格为 **10 金币/格**，先攒够预算再购买；详见[领地系统](/guide/survival/land)。
 4. **设置回家方式**：`/home` 打开家园菜单，`/warp` 查看公共传送点；死亡后可尝试 `/back` 返回。
 5. **做每日内容**：`/sign` 签到，生存服 `/quiz`（别名 `/history`）参加每日历史一题，`/ikdor` 查看每日任务，`/dt` 查看每日顶贴任务；`/ranking` 看排行榜。
-6. **想回大厅**：输入 `/servers`，选择「大厅」。
+6. **查看周目进程**：输入 `/zhoumu`，或在 WebHub 打开「榜单 → 第八周目榜单」，查看全服共同推进的 8 阶段目标；详见[第八周目 · 长夜远征](/guide/survival/zhoumu)。
+7. **想回大厅**：输入 `/servers`，选择「大厅」。
 
 ## 传送与位置 {#travel}
 
@@ -85,12 +90,14 @@ description: JUNCRAFT 菌工艺生存服新手指南：真实新手礼包、主�
 - **领地**：`/land` 打开 ULand 菜单；木锄选点、购买后受保护，可用 `/land trust <玩家名>` 添加信任成员。详见[领地系统](/guide/survival/land)。
 - **PVP**：直接输入 `/pvp` 切换自身 PVP 状态；个人菜单中没有该按钮。
 - **死亡记录**：死亡后可用 `/back` 回死亡点，相关入口在 `/menu` →「个人」。
-- **每日任务与活动**：`/ikdor` 每日委托；`/quiz` 在新春活动期间每日一题；大厅还可 `/checkin` 签到与 `/quiz` 答题。当前新春积分口径见[小游戏服总览的新春积分说明](/guide/minigame/#points)。
+- **每日任务与活动**：`/ikdor` 每日委托；`/quiz` 在新春活动期间每日一题；大厅还可 `/checkin` 签到与 `/quiz` 答题。活动期内所有正常结算的小游戏对局也按 10:1 换算新春积分、每个真实 XUID 每天最多 30 分，详见[新春积分说明](/guide/minigame/#points)。
+- **周目进程**：`/zhoumu` 查看第八周目 · 长夜远征的当前阶段、全服目标与总进度；周目圆满不会重置世界或个人数据，详见[周目指南](/guide/survival/zhoumu)。
 - **规则**：进服即视为同意[《游戏规则》](/tos)；发现违规或纠纷请保留截图，在游戏内使用 `/report`、`/feedback`，或前往官方群反馈。
 
 ## 继续阅读
 
 - [指令速查](/guide/survival/commands) · [金币、经济与商店](/guide/survival/economy) · [任务与活动入口](#first-day)
+- [第八周目 · 长夜远征](/guide/survival/zhoumu) · [玩家面板](/guide/webhub)
 - [领地系统](/guide/survival/land) · [公会](/guide/survival/guild) · [生存飞行](/guide/survival/flight)
 - [邮件系统](/guide/survival/mail) · [好友与黑名单](/guide/survival/social) · [实体清理](/guide/survival/clean)
 - [决斗与其他玩法](/guide/survival/activities) · [网页地图](/guide/survival/webmap) · [行为日志查询](/guide/survival/logs) · [玩家面板](/guide/webhub)

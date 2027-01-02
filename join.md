@@ -50,7 +50,7 @@ description: JUNCRAFT 服务器连接指南：填写地址与端口、三步进�
 
 <div class="jg-mini-note">
   <strong>关于新春积分榜</strong>
-  <p>新春赛事积分与大厅、每日任务积分会汇总到 <a href="http://110.42.109.24:42005/" target="_blank" rel="noopener noreferrer">2027 新春专栏</a> 并自动更新；常规小游戏对局不计分，赛事只在官方活动窗口统计。具体口径见<a href="/guide/minigame/#points">新春积分说明</a>。积分只用于活动排名，不是服务器货币。若大厅提示维护或传送失败，请到官方群反馈。</p>
+  <p>小游戏、大厅与每日任务积分会汇总到 <a href="http://110.42.109.24:42005/" target="_blank" rel="noopener noreferrer">2027 新春专栏</a> 并自动更新。活动期内所有正常结算的小局按 FearCube 原生结算分 10:1 换算，每个真实 XUID 每天最多 30 分；赛事榜按小游戏分核定现金名次，综合榜仅展示汇总。具体口径见<a href="/guide/minigame/#points">新春积分说明</a>。积分只用于活动排名，不是服务器货币，也不能与金币互兑换。若大厅提示维护或传送失败，请到官方群反馈。</p>
 </div>
 
 ## 常见问题 {#faq}
