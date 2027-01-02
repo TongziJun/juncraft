@@ -15,6 +15,9 @@ hero:
     - theme: alt
       text: 田园筑梦
       link: /builder
+    - theme: alt
+      text: 宣传帖子
+      link: https://klpbbs.com/thread-128339-1-1.html
 
 features:
   - icon: "01"
