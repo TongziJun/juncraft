@@ -49,6 +49,7 @@ const groups = [
     links: [
       { title: '玩家面板（WebHub）', desc: '游戏内 /web 注册，使用网页上的领地、商店与公会服务', link: '/guide/webhub' },
       { title: '网页地图', desc: '查看个人领地与公会成员领地的版图总和', link: '/guide/survival/webmap' },
+      { title: '行为日志查询', desc: '使用 WebHub 账号查看全服行为记录或切换到我的记录', link: '/guide/survival/logs' },
       { title: '常见问题', desc: '连接失败、版本不匹配、卡顿和人数不足', link: '/guide/faq' },
       { title: '一页速查卡', desc: '地址、端口与常用指令，适合手机收藏', link: '/guide/cheatsheet' }
     ]

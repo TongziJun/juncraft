@@ -26,7 +26,8 @@ const guideSidebar = [
       { text: '决斗与其他玩法', link: '/guide/survival/activities' },
       { text: '生存飞行', link: '/guide/survival/flight' },
       { text: '实体清理', link: '/guide/survival/clean' },
-      { text: '网页地图', link: '/guide/survival/webmap' }
+      { text: '网页地图', link: '/guide/survival/webmap' },
+      { text: '行为日志查询', link: '/guide/survival/logs' }
     ]
   },
   {

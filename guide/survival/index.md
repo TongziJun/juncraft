@@ -93,6 +93,6 @@ description: JUNCRAFT 菌工艺生存服新手指南：真实新手礼包、主�
 - [指令速查](/guide/survival/commands) · [金币、经济与商店](/guide/survival/economy) · [任务与活动入口](#first-day)
 - [领地系统](/guide/survival/land) · [公会](/guide/survival/guild) · [生存飞行](/guide/survival/flight)
 - [邮件系统](/guide/survival/mail) · [好友与黑名单](/guide/survival/social) · [实体清理](/guide/survival/clean)
-- [决斗与其他玩法](/guide/survival/activities) · [网页地图](/guide/survival/webmap) · [玩家面板](/guide/webhub)
+- [决斗与其他玩法](/guide/survival/activities) · [网页地图](/guide/survival/webmap) · [行为日志查询](/guide/survival/logs) · [玩家面板](/guide/webhub)
 
 <GuideMeta />
