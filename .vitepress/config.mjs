@@ -84,7 +84,6 @@ export default defineConfig({
       {
         text: '游戏服务',
         items: [
-          { text: '三服特色', link: '/features' },
           { text: '网页地图', link: 'http://110.42.109.24:42007/', target: '_blank', rel: 'noreferrer' },
           { text: '玩家面板', link: 'http://110.42.109.24:42009/', target: '_blank', rel: 'noreferrer' },
           { text: '田园筑梦', link: 'http://110.42.109.24:42005/builder/', target: '_blank', rel: 'noreferrer' },
@@ -96,7 +95,7 @@ export default defineConfig({
         items: [
           { text: '反馈举报', link: 'http://110.42.109.24:42008/', target: '_blank', rel: 'noreferrer' },
           { text: '处罚公示', link: 'http://110.42.109.24:42008/penalties', target: '_blank', rel: 'noreferrer' },
-          { text: '玩家守则', link: '/player-rules' },
+          { text: '游戏规则', link: '/tos' },
           { text: '管理团队', link: '/team' },
           { text: '赞助榜单', link: '/zanzhu' }
         ]
@@ -115,11 +114,9 @@ export default defineConfig({
       {
         text: '游戏服务',
         items: [
-          { text: '三服特色', link: '/features' },
           { text: '加入我们', link: '/join' },
           { text: '新春庆典', link: 'http://110.42.109.24:42005/', target: '_blank', rel: 'noreferrer' },
-          { text: '管理条例', link: '/tos' },
-          { text: '玩家规则', link: '/player-rules' },
+          { text: '游戏规则', link: '/tos' },
           { text: '管理规范', link: '/optos' },
           { text: '管理团队', link: '/team' }
         ]

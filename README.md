@@ -33,12 +33,13 @@
 │   ├── images/                    # 站点图片（本地化，不依赖外部图床）
 │   ├── rank/data.json             # 积分榜数据（默认静态快照，可换成外部接口）
 │   ├── die.html                   # 旧「停服公告」地址 → /event 的重定向
+│   ├── features.html              # 旧「三服特色」地址 → 游戏指南三服介绍
+│   ├── player-rules.html          # 旧「玩家规则」地址 → 游戏规则玩家大会指南
 │   ├── CNAME                      # 自定义域名
 │   └── .nojekyll                  # 关闭 Jekyll 处理
 ├── index.md                       # 首页（庆典主题）
 ├── event.md                       # ⭐ 庆典活动页：流程 / 规则 / 奖励
 ├── rank.md                        # 小游戏积分榜页面
-├── player-rules.md                # 玩家大会订立的《玩家规则》公示页（独立于管理条例）
 ├── join.md                        # 服务器连接指南（110.42.109.24:42001）
 ├── guide/                         # 游戏指南（28 页）
 │   ├── index.md                   # 游戏指南总览 / 路线卡 / 分类目录
@@ -48,7 +49,7 @@
 │   ├── webhub.md                  # 玩家面板（WebHub）
 │   ├── faq.md                     # 常见问题（现象→原因→解决）
 │   └── cheatsheet.md              # 一页速查卡
-├── notice.md, tos.md, optos.md    # 公告与规范
+├── notice.md, tos.md, optos.md    # 公告、游戏规则与管理规范
 ├── lj.md, team.md, picture.md     # 链接公示 / 管理团队 / 往昔影像
 ├── zanzhu.md, builder.md          # 赞助榜 / 田园筑梦建筑激励计划
 ├── rank-service/                  # 积分服务壳子（Node.js）：服务端 + LSE 队列同步代理 + 接入文档

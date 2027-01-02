@@ -97,7 +97,7 @@ description: JUNCRAFT 服务器连接指南：填写地址与端口、三步进�
   <a class="jg-help-card" href="http://110.42.109.24:42008/" target="_blank" rel="noopener noreferrer"><span>社区支持</span><strong>反馈举报</strong><small>问题与建议都有记录 ↗</small></a>
   <a class="jg-help-card" href="http://110.42.109.24:42008/penalties" target="_blank" rel="noopener noreferrer"><span>公开公示</span><strong>处罚公示</strong><small>查看管理组的处罚记录 ↗</small></a>
   <a class="jg-help-card" href="http://110.42.109.24:42005/" target="_blank" rel="noopener noreferrer"><span>活动专栏</span><strong>2027 新春庆典</strong><small>积分排行与活动内容 ↗</small></a>
-  <a class="jg-help-card" href="/tos"><span>社区规则</span><strong>管理条例</strong><small>玩家规则与管理规范 →</small></a>
+  <a class="jg-help-card" href="/tos"><span>社区规则</span><strong>游戏规则</strong><small>玩家大会、处罚与申诉 →</small></a>
 </div>
 
 <nav class="jg-next" aria-label="继续阅读">

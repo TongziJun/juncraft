@@ -20,8 +20,8 @@ features:
   - icon: "01"
     title: 三种节奏，一个社区
     details: 大厅集合互动，生存服建设经营，小游戏服随时开一局。
-    link: /features
-    linkText: 看看三服特色
+    link: /guide/#servers
+    linkText: 看看三服玩法
 
   - icon: "02"
     title: 把想象建在大地上
@@ -37,9 +37,9 @@ features:
 
   - icon: "04"
     title: 公开、清楚、可查
-    details: 玩家规则、管理规范、团队成员和处罚公示，都可以在官网查阅。
-    link: /player-rules
-    linkText: 查看玩家守则
+    details: 游戏规则、管理规范、团队成员和处罚公示，都可以在官网查阅。
+    link: /tos
+    linkText: 查看游戏规则
 
   - icon: "05"
     title: 每一次更新都有记录
@@ -82,7 +82,7 @@ features:
 </div>
 
 <div class="jc-home-links">
-  <a class="jc-home-link" href="/features"><span class="jc-home-link__label">探索大厅</span><h3>认识三服玩法</h3><p>先看各服的特色、节奏与适合的玩家。</p><span class="jc-home-link__arrow" aria-hidden="true">→</span></a>
+  <a class="jc-home-link" href="/guide/#servers"><span class="jc-home-link__label">探索玩法</span><h3>认识三服玩法</h3><p>先看各服的特色、节奏与适合的玩家。</p><span class="jc-home-link__arrow" aria-hidden="true">→</span></a>
   <a class="jc-home-link" href="/guide/survival/"><span class="jc-home-link__label">落地生存</span><h3>从生存服入门开始</h3><p>领地、公会、经济与常用指令，一站了解。</p><span class="jc-home-link__arrow" aria-hidden="true">→</span></a>
   <a class="jc-home-link" href="/guide/minigame/"><span class="jc-home-link__label">随时开局</span><h3>发现小游戏玩法</h3><p>跑酷、扫雷、坠落挑战等玩法与规则说明。</p><span class="jc-home-link__arrow" aria-hidden="true">→</span></a>
   <a class="jc-home-link" href="/feedback-center"><span class="jc-home-link__label">联系社区</span><h3>反馈、举报与进度查询</h3><p>问题和建议有迹可循，每一条工单都有后续。</p><span class="jc-home-link__arrow" aria-hidden="true">→</span></a>
@@ -92,10 +92,10 @@ features:
   <div>
     <span class="jc-eyebrow">TRANSPARENT COMMUNITY</span>
     <h2>安心游玩，明明白白。</h2>
-    <p>从进入服务器的那一刻起，规则对每个人都一样。你可以查看管理条例与玩家规则，也可以了解处罚依据和申诉反馈渠道。</p>
+    <p>从进入服务器的那一刻起，规则对每个人都一样。你可以在游戏规则中查看基础规范、玩家大会与申诉反馈渠道。</p>
   </div>
   <div class="jc-home-governance__links">
-    <a href="/tos">管理条例 <span aria-hidden="true">→</span></a>
+    <a href="/tos">游戏规则 <span aria-hidden="true">→</span></a>
     <a href="/optos">管理规范 <span aria-hidden="true">→</span></a>
     <a href="/team">管理团队 <span aria-hidden="true">→</span></a>
     <a href="http://110.42.109.24:42008/penalties" target="_blank" rel="noopener noreferrer">处罚公示 <span aria-hidden="true">↗</span></a>

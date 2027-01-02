@@ -46,6 +46,6 @@ description: JUNCRAFT 官网游戏指南：从连接大厅开始，按玩法整�
   <a href="https://qm.qq.com/q/e5Hpz4ElZC" target="_blank" rel="noopener noreferrer"><span>询问大家</span><strong>官方 QQ 群</strong><small>837940467 · 带上截图和报错文字 ↗</small></a>
 </div>
 
-<p class="gg-rules">进入服务器即视为同意 <a href="/tos">《管理条例》</a> 与 <a href="/player-rules">《玩家规则》</a>。发现违规或需要反馈，可前往<a href="http://110.42.109.24:42008/" target="_blank" rel="noopener noreferrer">反馈举报</a>。</p>
+<p class="gg-rules">进入服务器即视为同意<a href="/tos">《游戏规则》</a>，其中包含基础规则、玩家大会参与指南与申诉渠道。发现违规或需要反馈，可前往<a href="http://110.42.109.24:42008/" target="_blank" rel="noopener noreferrer">反馈举报</a>。</p>
 
 <GuideMeta />
