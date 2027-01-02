@@ -38,7 +38,7 @@ const groups = [
     links: [
       { title: '公会', desc: '建会入会、职称官职、升级任务与领空', link: '/guide/survival/guild' },
       { title: '邮件系统', desc: '给玩家写信、寄金币与物品、撤回与系统邮件', link: '/guide/survival/mail' },
-      { title: '好友与黑名单', desc: '好友申请、私信、每日赠送与屏蔽管理', link: '/guide/survival/social' },
+      { title: '社区相处', desc: '尊重他人、保护隐私与问题反馈建议', link: '/guide/survival/social' },
       { title: '决斗与其他玩法', desc: '决斗、铁块电梯、互传、红包与公告', link: '/guide/survival/activities' },
       { title: '生存飞行', desc: '套餐、自选分钟数与公会领空规则', link: '/guide/survival/flight' },
       { title: '实体清理', desc: '投票清理机制、保护范围与常见问题', link: '/guide/survival/clean' }

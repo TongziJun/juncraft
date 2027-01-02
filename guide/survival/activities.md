@@ -65,8 +65,6 @@ description: JUNCRAFT 生存服更多玩法：/duel 决斗、铁块电梯、随�
 | 指令 | 作用 |
 |:---|:---|
 | <CopyValue text="/mail" label="复制" /> | 邮件系统，详见[邮件教程](/guide/survival/mail) |
-| <CopyValue text="/friends" label="复制" /> | 好友与私信，详见[社交教程](/guide/survival/social) |
-| <CopyValue text="/myblacklist" label="复制" /> | 黑名单管理 |
 | <CopyValue text="/titleshop" label="复制" /> | 购买、佩戴称号 |
 | <CopyValue text="/pvp" label="复制" /> | 开启或关闭 PVP；该开关不在个人菜单里，请直接输入命令 |
 | <CopyValue text="/dance" label="复制" /> | 开启或关闭扭扭舞动作特效，别名 `/twist` |
@@ -91,6 +89,6 @@ description: JUNCRAFT 生存服更多玩法：/duel 决斗、铁块电梯、随�
 | <CopyValue text="/ai 菜单" label="复制" /> | 使用 AI 助手（购买、召唤、跟随等，以界面为准） |
 | <CopyValue text="/suicide" label="复制" /> | 快速回到出生点，会按死亡处理，慎用 |
 
-> 日常委托使用 `/ikdor`，每日顶贴任务使用 `/dt`；它们可在 `/menu` →「任务」进入。[建筑投影与木剑选区](./mods/projection)在 `/menu` →「玩法」→「投影」进入，进入后可查看投影状态、文件列表、材质统计与投影设置。称号奖励与活动内容见[2027 新春专栏](http://110.42.109.24:42005/)。
+> 日常委托使用 `/ikdor`，可在 `/menu` →「任务」进入。[建筑投影与木剑选区](./mods/projection)在 `/menu` →「玩法」→「投影」进入，进入后可查看投影状态、文件列表、材质统计与投影设置。称号奖励与活动内容见[2027 新春专栏](http://110.42.109.24:42005/)。
 
 <GuideMeta />

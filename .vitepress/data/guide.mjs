@@ -25,7 +25,7 @@ export const servers = [
     icon: '🌲',
     name: '菌工艺 · 生存服',
     subtitle: '生存世界 · 家园 · 经济',
-    desc: '老玩家的生存世界：新手礼包、领地、商店、菜单、邮件、好友与决斗都在这里。',
+    desc: '老玩家的生存世界：新手礼包、领地、商店、菜单、邮件与决斗都在这里。',
     port: 42010,
     limit: null,
     limitText: '以服内为准',
@@ -213,7 +213,6 @@ export const commands = [
 
   // 任务与活动
   { cmd: '/ikdor', group: '任务与活动', desc: '打开每日任务系统', note: '也可从 /menu → 任务进入' },
-  { cmd: '/dt', group: '任务与活动', desc: '打开每日顶贴任务', note: '奖励与绑定流程见游戏内界面' },
   { cmd: '/quiz', alias: '/history', group: '任务与活动', desc: '参加每日历史一题', note: '新春活动期间答对 +1 日常任务分，每天最多 1 分；与大厅 /quiz 是两个服务器各自的指令' },
   { cmd: '/newyearawards', group: '任务与活动', desc: '查看 2027 新春活动限定称号奖励清单', note: '奖励由管理组按活动规则发放' },
 
@@ -281,15 +280,12 @@ export const commands = [
   { cmd: '/viewshare', group: '玩法与社交', desc: '打开视角分享菜单' },
   { cmd: '/ai <操作>', group: '玩法与社交', desc: '使用 AI 助手：购买、召唤、跟随、停下与查看剩余时间', note: '完整操作可用 /ai 菜单查看' },
   { cmd: '/mail', group: '玩法与社交', desc: '打开邮件系统：玩家邮件、附件与系统邮件' },
-  { cmd: '/friends', group: '玩法与社交', desc: '打开好友系统菜单', note: '好友上限 30 人' },
-  { cmd: '/myblacklist', group: '玩法与社交', desc: '打开黑名单系统菜单', note: '黑名单上限 50 人' },
   { cmd: '/clean', group: '玩法与社交', desc: '发起 / 参与实体清理投票', note: '默认 30 秒投票；每 10 分钟也会定时清理' },
   { cmd: '/cleanadmin', group: '玩法与社交', desc: '管理员立即清理实体', note: '/cleanadmin analyse 打开实体占用分析面板' },
 
   // 帮助与反馈
   { cmd: '/report', group: '帮助与反馈', desc: '提交玩家举报' },
   { cmd: '/feedback', group: '帮助与反馈', desc: '提交意见或问题反馈' },
-  { cmd: '/msgboard', group: '帮助与反馈', desc: '打开留言板' },
   { cmd: '/chat', group: '帮助与反馈', desc: '打开聊天相关功能' },
 ]
 

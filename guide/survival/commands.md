@@ -16,8 +16,8 @@ description: JUNCRAFT 生存服指令大全：菜单、传送、领地 /land、�
 
 ::: tip 现在最常用的入口
 个人与经济：`/menu` · `/sign` · `/moneysystem` · `/redpacket` · `/sm`
-探索与社交：`/land` · `/org` · `/mail` · `/friends` · `/tpa` · `/tpr`
-每日内容：`/ikdor` · `/dt` · `/quiz`；帮助：`/report` · `/feedback` · `/guide`
+探索与社交：`/land` · `/org` · `/mail` · `/tpa` · `/tpr`
+每日内容：`/ikdor` · `/quiz`；帮助：`/report` · `/feedback` · `/guide`
 :::
 
 ## 指令表（可搜索）

@@ -33,9 +33,9 @@ description: JUNCRAFT 一页速查卡：三服地址端口、大厅与生存服�
 | 生存：跨服回大厅 | `/servers` → 选「大厅」 |
 | 生存：随机传送 / 玩家互传 | `/tpr` / `/tpa`（`/ac` 同意 · `/de` 拒绝） |
 | 生存：公告 / 红包 | `/notice` / `/redpacket`（别名 `/hongbao`、`/hb`） |
-| 生存：每日任务 / 每日历史一题 / 顶贴任务 | `/ikdor` / `/quiz`（别名 `/history`） / `/dt` |
+| 生存：每日任务 / 每日历史一题 | `/ikdor` / `/quiz`（别名 `/history`） |
 | 生存：决斗 | `/duel` |
-| 生存：邮件 / 好友 / 黑名单 | `/mail` / `/friends` / `/myblacklist` |
+| 生存：邮件 | `/mail` |
 | 生存：投票清理 / 管理员清理 | `/clean` / `/cleanadmin` |
 | 生存：玩家面板账号 / 网站 | `/web` / `http://110.42.109.24:42009/` |
 | 生存：查看第八周目进程 | `/zhoumu`，或 WebHub「榜单 → 第八周目榜单」；[周目说明](/guide/survival/zhoumu) |
